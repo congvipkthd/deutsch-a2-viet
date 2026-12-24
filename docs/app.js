@@ -13,15 +13,15 @@ const pc=p=>p==null?'<span class="pc" aria-label="chưa làm">–</span>':`<span
 /* ===== Học ===== */
 function home(){const u=nowUnit(),st=nextStep(u),d=due().length,e=openErr().length,all=C.units.every(passed);
  M.innerHTML=`<div class="top"><div class="in"><h1>${all?'Bạn đã học hết 13 bài':'Tiếng Đức A2'}</h1>
- <div class="shelf">${C.units.map(x=>{const p=unitP(x);return`<a href="#bai-${x.id}" class="${passed(x)?'done':x===u?'now':''}" style="height:${78+((x.id*37)%19)}%" aria-label="Bài ${x.id}: ${esc(x.vi)}, ${p}%"><i style="height:${p}%"></i><span lang="de">${esc(x.de.split(':')[0])}</span><b>${x.id}</b></a>`}).join('')}</div>
- <p style="margin:14px 0 2px;font-weight:700" lang="de">${u.id}. ${esc(u.de)}</p><p class="vi">${esc(u.vi)}. Phần tiếp theo: ${esc(st[1])}</p>
+ <p class="vi" style="margin:10px 0 6px">Đã đạt ${C.units.filter(passed).length}/13 bài</p><div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="13" aria-valuenow="${C.units.filter(passed).length}"><i style="width:${C.units.filter(passed).length/13*100}%"></i></div>
+ <p style="margin:18px 0 2px;font-weight:700;font-size:19px" lang="de">${u.id}. ${esc(u.de)}</p><p class="vi">${esc(u.vi)}. Phần tiếp theo: ${esc(st[1])}</p>
  <a class="btn" style="background:#171612;color:#ffd817" href="#bai-${u.id}-${st[0]}">Học tiếp</a></div></div>
  <div class="in"><div class="offl home"></div><div class="today"><a href="#on"><b>${d}</b>từ cần ôn hôm nay</a><a href="#on"><b>${e}</b>lỗi cần sửa</a></div>
  <h2>13 bài học</h2><div class="list">${C.units.map(x=>`<a class="li ${passed(x)?'on':''}" href="#bai-${x.id}"><span class="n">${x.id}</span><span><strong lang="de">${esc(x.de)}</strong><span class="vi">${esc(x.vi)}</span></span>${passed(x)?'<span class="pc ok">Đã đạt</span>':pc(unitP(x)||null)}</a>`).join('')}</div></div>`;off.paint()}
 
 function unit(u){snd.warm('u'+u.id);
  M.innerHTML=head(u.de,u.vi+'. '+u.can,'#hoc','Các bài học')+`<div class="in"><div class="list">${STEPS(u).map(([k,t,s])=>{const p=stepP(u,k);return`<a class="li ${p>=80?'on':''}" href="#bai-${u.id}-${k}"><span class="n">${{w:'W',g0:'G',g1:'G',l:'H',r:'L',s:'S',wr:'A',t:'T'}[k]}</span><span><strong>${t}</strong><span class="vi">${esc(s)}</span></span>${pc(p)}</a>`}).join('')}</div>
- <p class="sm" style="margin-top:14px">Làm bài kiểm tra đạt 80% thì cuốn sách trên kệ chuyển sang màu đen. Bạn có thể mở bài khác bất cứ lúc nào.</p></div>`}
+ <p class="sm" style="margin-top:14px">Làm bài kiểm tra đạt 80% thì bài này được đánh dấu Đã đạt. Bạn có thể mở bài khác bất cứ lúc nào.</p></div>`}
 
 function vocab(u){const back='#bai-'+u.id;snd.warm('u'+u.id);const fresh=u.w.filter(w=>!S.w[w.id]).length;
  M.innerHTML=head('Từ vựng',u.w.length+' từ của bài '+u.id,back,u.de)+`<div class="in"><button class="btn y" id="go">${fresh?'Luyện 12 từ':'Ôn 12 từ'}</button>

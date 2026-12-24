@@ -8,7 +8,7 @@ let fail=0;const ok=(c,m)=>{console.log(c?'ĐẠT ':'HỎNG',m);if(!c)fail++};
  const ctx=await br.newContext({viewport:{width:402,height:874},deviceScaleFactor:2,hasTouch:true,isMobile:true,permissions:['microphone']});const p=await ctx.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message+' '+(e.stack||'').split('\n')[1]));
  const shot=n=>OUT&&p.screenshot({path:OUT+'/'+n+'.png'});
  const go=async h=>{await p.evaluate(h=>{if(location.hash==='#'+h)render();else location.hash=h},h);await p.waitForTimeout(40)};
- await p.goto(B);await p.waitForSelector('.shelf');await shot('home');
+ await p.goto(B);await p.waitForSelector('.prog');await shot('home');
  /* 1. mọi màn hình: không lỗi, không tràn ngang, mọi câu Đức có dịch ngay dưới */
  const routes=['hoc','on','sua','thi','td','thi-1','thi-2'];for(let u=0;u<13;u++)for(const k of['','-w','-g0','-g1','-l','-r','-s','-wr','-t'])routes.push('bai-'+u+k);
  let wide=[],nov=[];for(const r of routes){await go(r);const x=await p.evaluate(()=>{const M=document.getElementById('main');const lone=[...M.querySelectorAll('.de')].filter(e=>!e.closest('details:not([open])')&&!e.querySelector('del')).filter(e=>{let n=e.nextElementSibling;while(n&&(n.matches('button,br')))n=n.nextElementSibling;return!(n&&n.matches('.vi'))});return{w:M.scrollWidth>M.clientWidth+1,n:lone.map(e=>e.textContent.slice(0,50))}});if(x.w)wide.push(r);if(x.n.length)nov.push(r+': '+x.n[0])}
@@ -60,7 +60,7 @@ let fail=0;const ok=(c,m)=>{console.log(c?'ĐẠT ':'HỎNG',m);if(!c)fail++};
  const code=await p.evaluate(()=>backup.out()),n1=await p.evaluate(()=>Object.keys(S.u).length);await p.reload();await p.waitForSelector('#main .in');ok(await p.evaluate(()=>Object.keys(S.u).length)===n1,'mở lại app vẫn còn '+n1+' điểm số');
  await p.evaluate(()=>{localStorage.clear()});await p.reload();await p.waitForSelector('#main .in');await go('td');await p.click('#bi');await p.fill('#bt',code);await p.click('#bg');ok(await p.evaluate(()=>Object.keys(S.u).length)===n1,'khôi phục từ mã sao lưu');
  /* 9. tắt mạng */
- await p.waitForFunction(()=>off.st==='ok',null,{timeout:60000});srv.closeAllConnections();srv.close();await ctx.setOffline(true);await p.close();const q=await ctx.newPage();q.on('pageerror',e=>errs.push(e.message));await q.goto(B);await q.waitForSelector('.shelf',{timeout:8000});ok(true,'mở app khi tắt mạng và tắt máy chủ');
+ await p.waitForFunction(()=>off.st==='ok',null,{timeout:60000});srv.closeAllConnections();srv.close();await ctx.setOffline(true);await p.close();const q=await ctx.newPage();q.on('pageerror',e=>errs.push(e.message));await q.goto(B);await q.waitForSelector('.prog',{timeout:8000});ok(true,'mở app khi tắt mạng và tắt máy chủ');
  const of=await q.evaluate(async()=>{let miss=0,n=0;const I=await snd.index();for(const k in I._f){n++;try{const b=await snd.pack(k);if(b.byteLength<1e5)miss++}catch(e){miss++}}let u=0;snd.tts=async()=>{u++};const r=await snd.play([{key:'der Nachbar'}],'u1');return{n,miss,u,r,font:document.fonts.check('700 16px "Be Vietnam Pro"')}});ok(!of.miss&&!of.u&&of.r,of.n+' gói âm thanh dùng được khi tắt mạng');
  await q.evaluate(()=>location.hash='bai-5-g0');await q.waitForTimeout(100);await q.click('#go');ok(!!await q.$('.q'),'làm bài tập khi tắt mạng');
  ok(!errs.length,'không có lỗi JavaScript '+errs.slice(0,3).join(' | '));
