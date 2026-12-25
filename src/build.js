@@ -44,8 +44,10 @@ if(require.main===module){for(const u of units){}
 /* Đóng gói vào docs/ (thư mục GitHub Pages phục vụ) */
 if(require.main===module){const path=require('path'),cr=require('crypto'),h=b=>cr.createHash('sha1').update(b).digest('hex').slice(0,8),W=__dirname+'/web/',A=__dirname+'/amthanh/',O=__dirname+'/../docs/';
  fs.rmSync(O,{recursive:true,force:true});fs.mkdirSync(O+'audio',{recursive:true});fs.cpSync(W,O,{recursive:true});fs.writeFileSync(O+'.nojekyll','');
+ // Trang xem video hướng dẫn cài: chỉ xem trên mạng, không nằm trong phần tải về của app
+ fs.cpSync(__dirname+'/cai-app',O+'cai-app',{recursive:true});
  const I={_f:{}};for(const f of fs.readdirSync(A+'idx')){const p=f.replace('.json',''),b=fs.readFileSync(A+p+'.mp3'),n=p+'.'+h(b)+'.mp3';fs.writeFileSync(O+'audio/'+n,b);I._f[p]=n;I[p]=Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(A+'idx/'+f,'utf8'))).map(([k,v])=>[k,v.slice(0,2)]))}
  fs.writeFileSync(O+'audio.json',JSON.stringify(I));
- const L=[];(function w(d){for(const f of fs.readdirSync(d)){const p=path.join(d,f);if(fs.statSync(p).isDirectory()){if(f!=='audio')w(p)}else if(!/^(sw\.js|\.nojekyll|OFL\.txt)$/.test(f))L.push(path.relative(O,p))}})(O);L.sort();
+ const L=[];(function w(d){for(const f of fs.readdirSync(d)){const p=path.join(d,f);if(fs.statSync(p).isDirectory()){if(f!=='audio'&&f!=='cai-app')w(p)}else if(!/^(sw\.js|\.nojekyll|OFL\.txt)$/.test(f))L.push(path.relative(O,p))}})(O);L.sort();
  const v=h(L.map(f=>f+h(fs.readFileSync(O+f))).join());fs.writeFileSync(O+'sw.js',fs.readFileSync(W+'sw.js','utf8').replace("'app-__VER__'",`'app-${v}'`).replace('FILES=__FILES__','FILES='+JSON.stringify(L)));
  console.log('docs/ phiên bản',v,L.length,'tệp,',Object.keys(I._f).length,'gói âm thanh');if(err)process.exit(1)}

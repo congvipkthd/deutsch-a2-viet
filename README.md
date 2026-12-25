@@ -6,6 +6,8 @@ App học tiếng Đức A2 cho người Việt: 13 bài học, 4 kỹ năng, s�
 
 ## Cài lên iPhone
 
+Xem video hướng dẫn: https://congvipkthd.github.io/deutsch-a2-viet/cai-app/
+
 1. Mở link trên bằng Safari.
 2. Bấm **Chia sẻ**, chọn **Thêm vào MH chính**.
 3. Mở app từ biểu tượng mới khi còn mạng và chờ thanh tải bài nghe chạy hết (khoảng 25 MB). Từ đó app chạy không cần mạng.
@@ -19,6 +21,7 @@ Tiến độ lưu trên máy. Vào **Tiến độ** để lấy mã sao lưu.
 | `src/noidung` | Bài học, bản dịch và đề thi |
 | `src/web` | Giao diện và chức năng (JavaScript thuần) |
 | `src/amthanh` | Giọng đọc và mã tạo giọng đọc |
+| `src/cai-app` | Trang xem video hướng dẫn cài (không nằm trong phần tải về của app) |
 | `docs` | Bản đã đóng gói, GitHub Pages phục vụ thư mục này |
 | `test` | Kiểm thử |
 
