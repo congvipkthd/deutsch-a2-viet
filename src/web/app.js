@@ -55,7 +55,7 @@ function read(u){const back='#bai-'+u.id,P='u'+u.id;snd.warm(P);
  $('#go').onclick=()=>quiz(M,u.r.q,{title:'Đọc',back:back+'-r',pack:P,onDone:p=>setScore(u.id+'.r',p)})}
 
 /* Ô nói: micro trong app nếu trình duyệt cho phép, nếu không thì dùng phím micro của bàn phím */
-const micHelp='Chạm vào ô, đổi bàn phím sang <b>Deutsch</b> rồi bấm phím micro của iPhone để nói. Chữ hiện ra là điều máy nghe được từ bạn. Thêm bàn phím tại Cài đặt, Cài đặt chung, Bàn phím.';
+const micHelp=DROID?'Chạm vào ô, đổi bàn phím sang <b>Deutsch</b> rồi bấm phím micro trên bàn phím để nói. Chữ hiện ra là điều máy nghe được từ bạn. Thêm tiếng Đức trong phần cài đặt của bàn phím Gboard, mục Ngôn ngữ.':'Chạm vào ô, đổi bàn phím sang <b>Deutsch</b> rồi bấm phím micro của iPhone để nói. Chữ hiện ra là điều máy nghe được từ bạn. Thêm bàn phím tại Cài đặt, Cài đặt chung, Bàn phím.';
 const micBtn=id=>mic.off?'':`<button type="button" class="btn o" data-mic="${id}">${I.mic} Bấm để nói</button>`;
 const recBtn=id=>rec.ok?`<button type="button" class="btn o" data-rec="${id}">Thu âm và nghe lại</button>`:'';
 function bindMic(root=M){$$('[data-rec]',root).forEach(b=>b.onclick=()=>rec.toggle(b,document.getElementById(b.dataset.rec)));$$('[data-mic]',root).forEach(b=>b.onclick=()=>{const t=document.getElementById(b.dataset.mic),was=t.value;snd.stop();b.innerHTML=mic.rec?b.innerHTML:I.mic+' Đang nghe. Bấm để dừng';
@@ -233,12 +233,12 @@ function progress(){const avg=k=>Math.round(C.units.reduce((a,u)=>a+(score(u.id+
  <h2>Bốn kỹ năng</h2>${Object.entries(sk).map(([n,p])=>`<div class="sk"><span>${n}</span><div class="bar"><i style="width:${p}%"></i></div><span class="pc">${p}%</span></div>`).join('')}
  <h2>Sẵn sàng thi A2 khi</h2>${R.map(([o,t])=>`<div class="chk ${o?'ok':''}"><i>${o?'✓':''}</i><span>${t}</span></div>`).join('')}
  <h2>Lưu tiến độ</h2><p id="sv"></p><div class="stk"><button class="btn o" id="bo">Sao chép mã sao lưu</button><button class="btn o" id="bi">Nhập mã sao lưu</button></div><div id="bx" style="margin-top:10px"></div>${off.on?'<h2>Dùng khi không có mạng</h2><div class="offl"></div>':''}</div>`;saved();off.paint();
- $('#bo').onclick=async()=>{const c=backup.out();try{await navigator.clipboard.writeText(c);toast('Đã sao chép. Dán vào Ghi chú để giữ.')}catch(e){$('#bx').innerHTML=`<textarea readonly aria-label="Mã sao lưu" rows="4">${esc(c)}</textarea>`}};
+ $('#bo').onclick=async()=>{const c=backup.out();try{await navigator.clipboard.writeText(c);toast(DROID?'Đã sao chép. Dán vào app ghi chú để giữ.':'Đã sao chép. Dán vào Ghi chú để giữ.')}catch(e){$('#bx').innerHTML=`<textarea readonly aria-label="Mã sao lưu" rows="4">${esc(c)}</textarea>`}};
  $('#bi').onclick=()=>{$('#bx').innerHTML='<textarea id="bt" rows="4" aria-label="Dán mã sao lưu" placeholder="Dán mã bắt đầu bằng A2."></textarea><button class="btn" id="bg" style="margin-top:8px">Khôi phục</button>';$('#bg').onclick=()=>{try{backup.in($('#bt').value);toast('Đã khôi phục tiến độ.');render()}catch(e){toast('Mã không đúng. Hãy dán lại toàn bộ mã.')}}}}
 const saved=()=>{const e=$('#sv');if(e)e.textContent=store.mode==='cloud'?'Tiến độ được lưu vào tài khoản của bạn, mở máy nào cũng thấy.':store.nolocal?'Trình duyệt đang chặn lưu trữ. Tắt chế độ duyệt web riêng tư rồi mở lại app.':'Tiến độ tự lưu trên máy này sau mỗi câu. Nếu bạn xóa app, tiến độ sẽ mất, nên thỉnh thoảng hãy sao lưu.'};
 
 /* ===== Ngoại tuyến ===== tải toàn bộ âm thanh vào máy, hiện tiến độ */
-const off={on:!window.claude?.use&&'serviceWorker'in navigator&&'caches'in window&&location.protocol!=='file:',st:'',n:0,all:14,app:matchMedia('(display-mode: standalone)').matches||navigator.standalone===true,
+const off={on:!APP&&!window.claude?.use&&'serviceWorker'in navigator&&'caches'in window&&location.protocol!=='file:',st:'',n:0,all:14,app:matchMedia('(display-mode: standalone)').matches||navigator.standalone===true,
  ios:/iPhone|iPad/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),
  async init(){if(!this.on)return;try{const had=!!navigator.serviceWorker.controller;await navigator.serviceWorker.register('sw.js');await navigator.serviceWorker.ready;
    navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had)toast('Đã có bản mới. Mở lại app để dùng.')});navigator.storage?.persist?.();if(this.ios&&!this.app)this.st='wait';else await this.pull()}catch(e){this.st='err'}this.paint()},

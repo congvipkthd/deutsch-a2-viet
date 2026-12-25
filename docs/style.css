@@ -17,6 +17,9 @@
 --red:light-dark(#c81e36,#ff7d8b);--reds:light-dark(#ffe9ec,#43191f);--ok:light-dark(#17723d,#6fd598);--oks:light-dark(#e3f5e9,#15341f);
 --der:light-dark(#1b57c4,#85b0ff);--die:light-dark(#c01f57,#ff8db4);--das:light-dark(#17723d,#6fd598)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* Trình duyệt cũ (Chrome trước bản 123, iOS trước 17.5) chưa có light-dark() */
+@supports not (color:light-dark(#fff,#000)){:root{--bg:#fff;--ink:#171612;--dim:#625e50;--line:#e4e0d2;--soft:#f6f4ec;--card:#fff;--y:#ffd817;--yi:#171612;--ys:#fff4b8;--red:#c81e36;--reds:#ffe9ec;--ok:#17723d;--oks:#e3f5e9;--der:#1b57c4;--die:#c01f57;--das:#17723d}
+@media (prefers-color-scheme:dark){:root{--bg:#15140f;--ink:#f6f3e6;--dim:#b3ad98;--line:#38352a;--soft:#211f17;--card:#1d1b14;--y:#f3c800;--yi:#171612;--ys:#3d3510;--red:#ff7d8b;--reds:#43191f;--ok:#6fd598;--oks:#15341f;--der:#85b0ff;--die:#ff8db4;--das:#6fd598}}}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
 [hidden]{display:none!important}

@@ -1,0 +1,61 @@
+plugins { id 'com.android.application' }
+
+// Khóa ký không nằm trong kho mã. Tệp khoa-ky.properties có: storeFile, storePassword, keyAlias, keyPassword
+def khoa = new Properties()
+def tepKhoa = rootProject.file('khoa-ky.properties')
+if (tepKhoa.exists()) tepKhoa.withInputStream { khoa.load(it) }
+
+android {
+    namespace 'io.github.congvipkthd.deutscha2'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'io.github.congvipkthd.deutscha2'
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName '1.0'
+    }
+    signingConfigs {
+        release {
+            if (tepKhoa.exists()) {
+                storeFile file(khoa.storeFile)
+                storePassword khoa.storePassword
+                keyAlias khoa.keyAlias
+                keyPassword khoa.keyPassword
+            }
+        }
+    }
+    buildTypes {
+        release { signingConfig tepKhoa.exists() ? signingConfigs.release : null }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+// Chép bản đã đóng gói trong docs/ vào APK, nên app có đủ bài học và âm thanh ngay khi cài
+abstract class ChepWeb extends DefaultTask {
+    @InputDirectory abstract DirectoryProperty getDocs()
+    @InputFile abstract RegularFileProperty getCau()
+    @OutputDirectory abstract DirectoryProperty getRa()
+    @javax.inject.Inject abstract FileSystemOperations getFs()
+    @TaskAction void chay() {
+        fs.sync {
+            from(docs) { exclude 'cai-app/**', 'sw.js', '.nojekyll', 'manifest.webmanifest' }
+            from(cau)
+            into ra.dir('web')
+        }
+        def html = ra.file('web/index.html').get().asFile
+        def cu = '<script src="lib.js"></script>', s = html.getText('UTF-8')
+        if (!s.contains(cu)) throw new GradleException('Không thấy lib.js trong index.html')
+        html.setText(s.replace(cu, '<script src="android.js"></script>\n' + cu), 'UTF-8')
+    }
+}
+def chepWeb = tasks.register('chepWeb', ChepWeb) {
+    docs = rootProject.file('../docs')
+    cau = file('src/main/web/android.js')
+}
+androidComponents.onVariants(androidComponents.selector().all()) { v ->
+    v.sources.assets.addGeneratedSourceDirectory(chepWeb, { it.ra })
+}

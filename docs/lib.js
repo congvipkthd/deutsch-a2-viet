@@ -1,4 +1,6 @@
 // lib.js: trạng thái học, lưu trữ, âm thanh, so sánh câu trả lời, nhận giọng nói, AI
+// APP: bản cài bằng tệp APK (vỏ Android chèn window.AndroidApp). DROID: mọi máy Android, kể cả mở bằng Chrome
+const APP=!!window.AndroidApp,DROID=APP||/Android/.test(navigator.userAgent);
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rnd=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -115,7 +117,7 @@ const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 const mic={off:!SR,rec:null,
  start(onText,onEnd){if(this.rec){this.rec.stop();return}const r=this.rec=new SR();r.lang='de-DE';r.interimResults=true;r.continuous=true;let base='';
   r.onresult=e=>{let s='';for(let i=0;i<e.results.length;i++)s+=e.results[i][0].transcript+' ';onText(s.replace(/\s+/g,' ').trim())};
-  r.onerror=e=>{if(['not-allowed','service-not-allowed','audio-capture'].includes(e.error)){this.off=true;toast('Micro trong app không dùng được ở đây. Hãy dùng phím micro trên bàn phím iPhone.')}else if(['network','language-not-supported'].includes(e.error)){this.off=true;toast('Nhận giọng nói cần mạng. Khi tắt mạng, dùng phím micro trên bàn phím hoặc thu âm để tự nghe lại.')}else if(e.error==='no-speech')toast('Chưa nghe thấy gì. Hãy nói gần máy hơn.')};
+  r.onerror=e=>{if(['not-allowed','service-not-allowed','audio-capture'].includes(e.error)){this.off=true;toast('Micro trong app không dùng được ở đây. Hãy dùng phím micro trên bàn phím'+(DROID?'.':' iPhone.'))}else if(['network','language-not-supported'].includes(e.error)){this.off=true;toast('Nhận giọng nói cần mạng. Khi tắt mạng, dùng phím micro trên bàn phím hoặc thu âm để tự nghe lại.')}else if(e.error==='no-speech')toast('Chưa nghe thấy gì. Hãy nói gần máy hơn.')};
   r.onend=()=>{this.rec=null;onEnd?.()};try{r.start()}catch(e){this.rec=null;this.off=true;onEnd?.()}},
  stop(){this.rec?.stop()}};
 
@@ -127,7 +129,7 @@ const ai={fn:null,state:'wait',
 /* Thu âm giọng người học: chạy hoàn toàn trên máy, không gửi đi đâu, không lưu lại */
 const rec={ok:!window.claude&&!!(navigator.mediaDevices?.getUserMedia&&window.MediaRecorder),r:null,
  async toggle(btn,out){if(this.r){this.r.stop();return}snd.stop();const lab=btn.textContent;let st;
-  try{st=await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){toast('Chưa được phép dùng micro. Vào Cài đặt của iPhone, mục Safari hoặc app này, bật Micro.');return}
+  try{st=await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){toast(APP?'Chưa được phép dùng micro. Vào Cài đặt, Ứng dụng, Đức A2, Quyền, bật Micro.':DROID?'Chưa được phép dùng micro. Bấm biểu tượng cạnh địa chỉ trang trong Chrome, chọn Quyền, bật Micro.':'Chưa được phép dùng micro. Vào Cài đặt của iPhone, mục Safari hoặc app này, bật Micro.');return}
   const ch=[],r=this.r=new MediaRecorder(st);r.ondataavailable=e=>e.data.size&&ch.push(e.data);
   r.onstop=()=>{this.r=null;st.getTracks().forEach(t=>t.stop());btn.textContent=lab;const old=$('audio',out);if(old)URL.revokeObjectURL(old.src);out.innerHTML='<p class="sm" style="margin:10px 0 4px">Bản thu của bạn. Nghe lại rồi so với câu mẫu.</p>';const a=document.createElement('audio');a.controls=true;a.src=URL.createObjectURL(new Blob(ch,{type:r.mimeType}));a.style.width='100%';out.append(a)};
   r.start();btn.textContent='Đang thu. Bấm để dừng';setTimeout(()=>r.state==='recording'&&r.stop(),120000)},
