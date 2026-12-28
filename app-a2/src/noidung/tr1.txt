@@ -1,0 +1,211 @@
+#0
+Anh ấy nói tiếng Đức rất tốt.
+Buổi sáng bạn dậy lúc mấy giờ?
+Mẹ tôi đi bằng xe buýt.
+Hôm nay các bạn rất mệt.
+Đứa bé đã ngủ rồi.
+Hôm nay tôi đi học.
+Tôi biết nói tiếng Đức.
+Tôi mua một quả táo.
+Chúng tôi không có thời gian.
+Đồ ăn không ngon.
+Bạn có thấy người đàn ông kia không?
+Tôi không có anh em trai.
+Tôi không có ô tô.
+Tôi nhìn thấy xe buýt.
+Marco đến từ đâu?|từ Ý;từ Tây Ban Nha;từ Việt Nam
+Marco đã sống ở Đức hai năm.
+Marco làm việc ở đâu?|ở một nhà hàng;ở bệnh viện;ở một trường học
+Khóa học bắt đầu lúc mấy giờ?|lúc 17:30;lúc 18:30;lúc 17:10
+Marco còn muốn mua một ly cà phê.
+Lan sống ở Leipzig bao lâu rồi?|một năm;24 năm;một tháng
+Tại sao Lan dậy sớm?|Công việc bắt đầu sớm.;Lớp học bắt đầu sớm.;Cô nấu ăn buổi sáng.
+Lan đi làm bằng ô tô.
+Cô ấy học tiếng Đức bao nhiêu lần?|hai lần một tuần;mỗi ngày;một lần một tuần
+Lan thích xem tivi.
+Bạn tên gì và đến từ đâu?|Tôi tên Minh, đến từ Việt Nam, từ Đà Nẵng.
+Bạn làm nghề gì?|Tôi là đầu bếp. Tôi làm ở một nhà hàng.
+Bạn làm gì cuối tuần?|Cuối tuần tôi gặp bạn bè và chúng tôi chơi bóng đá.
+Chào Marco,\nmình là Lan từ Việt Nam. Mình đang học nghề ở bệnh viện. Ngày mai sau giờ học mình cùng uống cà phê nhé?\nThân mến\nLan
+#1
+Anna đến thăm bà của cô ấy.
+Paul chơi với con trai của anh ấy.
+Đó là ô tô của chúng tôi.
+Tôi yêu chồng tôi.
+Chúng tôi đi đến nhà ông bà.
+Các con ơi, áo khoác của các con đâu?
+Lisa gọi điện với anh trai của cô ấy.
+Tôi đến thăm chú tôi.
+Hôm qua chúng tôi đã đi xem phim.
+Tôi đã viết một lá thư.
+Anh ấy đã ở nhà.
+Bạn đã xem bộ phim đó chưa?
+Họ đã kết hôn vào tháng Năm.
+Tôi đã đến lúc tám giờ.
+Tôi đã đi Berlin.
+Chúng tôi đã mua một ngôi nhà.
+Ai đã kết hôn?|chị của Mai;em họ của Mai;dì của Mai
+Người phụ nữ cạnh chú là ai?|con gái chú;vợ chú;chị của chú
+Có khoảng tám mươi khách.
+Tại sao bố mẹ không đến?|Vé máy bay quá đắt.;Họ bị ốm.;Họ phải làm việc.
+Người chú sống ở Việt Nam.
+Bố mẹ của Jonas vẫn còn là vợ chồng.
+Karl là ai?|chồng mới của mẹ;bố của Jonas;ông của Jonas
+Mùa hè này Emma làm gì?|Em vào lớp một.;Em kết hôn.;Em chuyển nhà.
+Emma trầm tính hơn Jonas.
+Cuối tuần trước họ đã làm gì?|đến thăm bà;đến thăm bố;đến thăm Karl
+Hãy kể về gia đình bạn.|Gia đình tôi đông người. Tôi có hai chị em gái và một anh trai. Bố mẹ tôi sống ở Việt Nam và có một cửa hàng nhỏ.
+Bạn thân nhất của bạn trông thế nào?|Bạn thân nhất của tôi tên Linh. Cô ấy nhỏ nhắn, mảnh mai và có tóc dài. Cô ấy rất vui tính.
+Cuối tuần trước bạn đã làm gì cùng gia đình?|Thứ Bảy chúng tôi cùng nấu ăn. Chủ nhật tôi gọi điện cho bố mẹ.
+Jonas thân mến,\ncảm ơn e-mail của bạn. Gia đình mình không đông: mình có một anh trai. Anh sống với bố mẹ ở Huế và làm giáo viên. Tháng Hai cả nhà đã cùng đón Tết. Rất vui!\nThân mến\nHoa
+#2
+Bạn đã đi mua đồ chưa?
+Người thợ máy đã sửa xe.
+Tôi đã để quên túi.
+Hôm nay bạn dậy lúc mấy giờ?
+Bà đã kể cho chúng tôi một câu chuyện.
+Khóa học đã bắt đầu lúc chín giờ.
+Tôi đã dậy lúc bảy giờ.
+Chúng tôi đã đến thăm bà.
+Hôm qua tôi bị ốm.
+Chúng tôi đã không đói.
+Hồi nhỏ cậu ấy không được đi xem phim một mình.
+Hôm qua tôi phải làm việc lâu.
+Cuối tuần bạn có ở nhà không?
+Bố mẹ tôi đã không muốn chuyển nhà.
+Hôm qua tôi mệt.
+Hôm qua anh ấy phải làm việc.
+Anh Phạm dậy lúc mấy giờ?|lúc tám giờ;lúc chín rưỡi;lúc mười giờ
+Chìa khóa ở đâu?|trong máy giặt;trên xe buýt;ở văn phòng
+Anh ấy đến chỗ làm bằng cách nào?|đi bộ;bằng xe buýt;bằng ô tô
+Cuộc họp đã bắt đầu rồi.
+Chị Keller rất giận và đuổi anh ấy về nhà.
+Bà Wagner lớn lên ở đâu?|ở một ngôi làng;ở München;ở Áo
+Bà đến trường bằng cách nào?|đi bộ;bằng xe buýt;bằng ô tô
+Buổi chiều bọn trẻ phải làm gì trước?|giúp bố mẹ;làm bài tập về nhà;chơi bóng đá
+Gia đình có tivi ở nhà.
+Bà Wagner thấy tiếc vì các cháu ít thời gian.
+Sinh hoạt hằng ngày của bạn thế nào?|Tôi dậy lúc sáu giờ và ăn sáng nhanh. Từ tám giờ đến năm giờ tôi làm việc. Buổi tối tôi nấu ăn và học tiếng Đức.
+Hôm qua bạn đã làm gì?|Hôm qua tôi dậy sớm. Sau đó tôi làm việc. Buổi tối tôi gọi điện cho gia đình.
+Tuổi thơ của bạn thế nào?|Tuổi thơ của tôi rất đẹp. Chúng tôi sống ở làng và có nhiều con vật. Lúc nào tôi cũng được chơi ngoài trời.
+Anna thân mến,\nxin lỗi bạn nhé! Hôm qua mình phải làm việc lâu và quên mất cuộc hẹn. Thứ Bảy bạn rảnh không? Mình mời bạn đi ăn.\nThân mến\nMinh
+#3
+Con mèo nằm dưới gầm giường.
+Hôm nay chúng tôi đi xem phim.
+Bức tranh treo trên tường.
+Tôi đặt cái ghế cạnh cái tủ.
+Cái đèn đứng trên kệ.
+Giữa các cửa sổ có một ghế sofa.
+Tôi đi vào bếp.
+Ô tô đỗ trước nhà.
+Tôi nên đặt ghế sofa ở đâu?
+Điện thoại nằm trên bàn.
+Cô ấy đặt em bé lên giường.
+Những quyển sách ở trên kệ.
+Anh ấy đã trải tấm thảm trước ghế sofa.
+Tôi nằm trên ghế sofa.
+Tôi đặt bình hoa lên bàn.
+Căn hộ tổng cộng bao nhiêu tiền?|750 euro;620 euro;630 euro
+Trong nhà không có gì?|thang máy;ban công;phòng tắm
+Anh Nguyễn được mang mèo theo.
+Khi nào anh ấy xem căn hộ?|thứ Sáu lúc 17 giờ;thứ Năm lúc 18 giờ;thứ Sáu lúc 18 giờ
+Căn hộ ở tầng trệt.
+Gia đình Trần có hai con nhỏ và một con chó.|Tin B;Tin D;Tin A
+Sinh viên Eva không có đồ nội thất và muốn sống một mình.|Tin A;Tin C;Tin D
+Ben mới đến thành phố và không muốn sống một mình.|Tin C;Tin A;Tin B
+Ở tin D có thể dọn vào ngay.
+Ở tin C phải trả thêm tiền internet.
+Hãy miêu tả căn hộ của bạn.|Tôi sống trong một căn hộ nhỏ ở tầng hai. Nhà có hai phòng, một bếp và một phòng tắm. Phòng khách sáng và ấm cúng.
+Trong phòng bạn có gì?|Trong phòng tôi có một cái giường, một cái tủ và một bàn học. Trên tường treo một bức tranh.
+Bạn thích sống ở thành phố hay nông thôn hơn? Vì sao?|Tôi thích sống ở thành phố hơn, vì ở đó có nhiều cửa hàng và xe buýt.
+Kính gửi bà Berger,\ntừ hôm qua lò sưởi trong căn hộ của tôi bị hỏng và trời rất lạnh. Bà vui lòng cho thợ đến được không ạ? Hằng ngày tôi ở nhà từ 16 giờ.\nCảm ơn bà và trân trọng\nMinh Nguyễn
+#4
+Đó là một cái bánh ngon.
+Tôi uống một cốc bia lạnh.
+Chúng tôi ăn ở một nhà hàng nhỏ.
+Cô ấy gọi một bát súp nóng.
+Tôi muốn một tách trà xanh.
+Anh ấy mua trứng tươi.
+Đó là một nhà hàng tốt.
+Tôi không có cà chua tươi.
+Tôi thích uống nước hơn cola.
+Ông thấy món cá ngon không, ông Müller?
+Cho tôi một cân cà chua.
+Chúng tôi thấy cái bánh rất ngon.
+Trong tất cả các món, tôi thích ăn pizza nhất.
+Tôi thấy súp ngon.
+Tôi muốn một chai nước.
+Người phụ nữ uống gì?|nước ép táo;bia;nước lọc
+Tại sao cô ấy chọn lasagne?|Cô ấy không ăn thịt.;Món đó rẻ.;Cô ấy không thích súp.
+Chồng cô ấy ăn gì?|gà với cơm;súp khoai tây;lasagne rau
+Cô ấy muốn salad có hành.
+Người phụ nữ đã đặt bàn.
+Petra Lang bán gì?|phô mai và trứng;cà phê và bánh;hoa quả và rau
+Khi nào rau thường rẻ hơn?|ngay trước 13 giờ;lúc bảy giờ;vào thứ Tư
+Chợ rẻ hơn siêu thị.
+Mùa đông thứ Tư không có chợ.
+Nhiều người còn đến vì lý do gì?|Họ muốn trò chuyện.;Họ làm việc ở đó.;Họ tìm nông trại.
+Bữa sáng bạn ăn và uống gì?|Bữa sáng tôi thường ăn bánh mì nhỏ với phô mai và uống trà xanh. Cuối tuần tôi nấu súp.
+Món ăn yêu thích của bạn là gì?|Món tôi thích nhất là phở. Đó là một món súp Việt Nam với bánh phở và thịt. Tôi thấy rất ngon.
+Bạn thích mua ở siêu thị hay ở chợ hơn? Vì sao?|Tôi thích mua ở chợ hơn, vì rau ở đó tươi hơn.
+Chào Lukas,\nthứ Bảy mình nấu món Việt. 19 giờ bạn đến nhà mình nhé? Có súp gà. Bạn có thích ăn cay không?\nThân mến\nMai
+#5
+Tàu nhanh hơn xe buýt.
+Ô tô của tôi không mới bằng của bạn.
+Mùa hè trời ấm nhất.
+Áo sơ mi này đẹp hơn chiếc kia.
+Em gái tôi trẻ hơn tôi.
+Ai có nhiều tiền hơn, bạn hay tôi?
+Đức lớn hơn Thụy Sĩ.
+Tôi lớn tuổi hơn bạn.
+Tôi lấy chiếc áo măng tô đen.
+Bạn thích cái quần nào hơn?
+Đôi giày nâu đẹp.
+Chiếc váy mới hợp với bạn.
+Cô ấy đến với chiếc túi đỏ.
+Quý khách muốn chiếc áo len nào?
+Bộ vest mới đắt tiền.
+Tôi thích chiếc váy này.
+Tại sao người phụ nữ muốn đổi áo khoác?|Nó quá nhỏ.;Nó bị hỏng.;Nó quá đắt.
+Cô ấy cần cỡ nào?|40;38;42
+Cô ấy lấy màu nào?|xám;xanh dương;xanh lá
+Chiếc áo khoác mới đắt hơn.
+Người phụ nữ có mang theo hóa đơn.
+Vì sao Nadine thích mua quần áo cũ? Quan trọng nhất với cô là …|môi trường;kích cỡ;màu sắc
+Chiếc áo măng tô da giá bao nhiêu?|25 euro;300 euro;22 euro
+Nadine bán quần áo trên mạng.
+Nadine cũng mua giày cũ.
+Nadine làm gì?|Cô ấy học đại học.;Cô ấy làm ở trung tâm mua sắm.;Cô ấy may áo măng tô.
+Khi đi làm và lúc rảnh bạn thích mặc gì?|Khi đi làm tôi mặc quần đen và áo sơ mi trắng. Lúc rảnh tôi thích mặc quần jean và áo len thoải mái hơn.
+Bạn mua quần áo ở đâu? Vì sao ở đó?|Tôi thường mua trên mạng vì ở đó rẻ hơn. Nhưng giày thì tôi thích thử ở cửa hàng hơn.
+Hãy so sánh Việt Nam và Đức.|Ở Đức lạnh hơn ở Việt Nam. Đồ ăn ở Việt Nam rẻ hơn và cay hơn. Tàu ở Đức hiện đại hơn.
+Chào Sophie,\nmình cần một chiếc váy đẹp cho một đám cưới. Thứ Sáu lúc 16 giờ bạn đi vào phố cùng mình nhé? Bạn luôn tìm được những món đẹp nhất!\nThân mến\nLinh
+#6
+Đây là bệnh viện. Quý vị không được hút thuốc ở đây.
+Mai là Chủ nhật. Bạn không cần dậy sớm.
+Bác sĩ bảo tôi nên nằm nghỉ trên giường.
+Uống viên thuốc này đi!
+Làm ơn cẩn thận nhé!
+Các con, ăn nhiều hoa quả hơn đi!
+Uống nhiều vitamin C vào!
+Bạn không được hút thuốc, điều đó bị cấm.
+Tôi đi bác sĩ vì tôi bị sốt.
+Cô ấy không đến vì cô ấy ốm.
+Anh ấy mệt vì đã không ngủ.
+Tôi uống trà vì tôi bị ho.
+Tôi nằm trên giường vì tôi ốm.
+Tôi đi ngủ vì tôi mệt.
+Anh Lê đau từ khi nào?|ba ngày nay;từ hôm qua;từ thứ Hai
+Anh ấy nên uống thuốc bao nhiêu lần?|hai lần mỗi ngày;ba lần mỗi ngày;một lần mỗi ngày
+Anh ấy được cho thuốc kháng sinh.
+Anh ấy nên nghỉ đến khi nào?|đến thứ Sáu;đến thứ Hai;đến ngày mai
+Nếu không đỡ, thứ Hai anh ấy nên quay lại.
+Tại sao nhiều người đau lưng?|Họ ngồi quá nhiều.;Họ bơi quá nhiều.;Họ ngủ quá nhiều.
+Môn thể thao nào đặc biệt tốt?|bơi;chạy bộ;bóng đá
+Nên đi thang máy thì hơn.
+Khi nào nên mua nệm mới?|sau khoảng mười năm;mỗi năm;sau hai tuần
+Nếu đau nặng kéo dài thì nên đi bác sĩ.
+Bạn làm gì cho sức khỏe?|Tôi ăn nhiều rau và uống ít cà phê. Hai lần mỗi tuần tôi đi bơi, vì tốt cho lưng.
+Lần gần nhất bạn ốm là khi nào? Bạn bị gì?|Mùa đông tôi bị ốm. Tôi bị cảm và sốt. Tôi phải nằm giường ba ngày.
+Bạn của bạn ngủ không ngon. Hãy cho lời khuyên.|Buổi tối bạn không nên uống cà phê. Đi ngủ sớm hơn và cất điện thoại đi!
+Kính gửi cô Hoffmann,\ntiếc là hôm nay em không đến lớp được vì em bị ốm. Em bị sốt và phải nằm nghỉ đến thứ Năm. Cô có thể gửi bài tập về nhà cho em được không ạ?\nCảm ơn cô và trân trọng\nLan Trần

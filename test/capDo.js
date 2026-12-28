@@ -2,7 +2,7 @@
 // Phần 1: mọi màn hình, bài tập, kiểm tra cuối bài. Phần 2: âm thanh, viết, nói, đề thi thử, tắt mạng.
 const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');
 const LV=process.argv[2]||'B1',PART=process.argv[3]||'12',OUT=process.argv[4],PORT=8200+(LV==='B2'?10:0)+PART.length*3+(+PART[0]);
-const D=path.join(__dirname,'../docs'),T={html:'text/html',js:'text/javascript',css:'text/css',json:'application/json',mp3:'audio/mpeg',woff2:'font/woff2',png:'image/png',webmanifest:'application/manifest+json'};
+const D=path.join(__dirname,'../docs/igel'),T={html:'text/html',js:'text/javascript',css:'text/css',json:'application/json',mp3:'audio/mpeg',woff2:'font/woff2',png:'image/png',webmanifest:'application/manifest+json'};
 const srv=http.createServer((q,r)=>{let p=decodeURI(q.url.split('?')[0]);if(p.endsWith('/'))p+='index.html';const f=path.join(D,p);if(!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':T[f.split('.').pop()]||'application/octet-stream'});fs.createReadStream(f).pipe(r)});
 let fail=0;const ok=(c,m)=>{console.log(c?'ĐẠT ':'HỎNG',LV,m);if(!c)fail++};
 (async()=>{await new Promise(r=>srv.listen(PORT,r));const br=await chromium.launch({channel:'chrome',args:['--autoplay-policy=no-user-gesture-required']});
