@@ -12,7 +12,7 @@ concurrency:
 jobs:
   thu:
     runs-on: xcode-27
-    timeout-minutes: 40
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - name: Chọn và khởi động máy giả lập
@@ -41,18 +41,36 @@ jobs:
           done
           grep -E "error:|Test Case|Executed" xcode.log || tail -60 xcode.log
           exit 1
-      - name: Chụp màn hình
+      - name: Chụp trên nhiều cỡ iPhone
         run: |
           mkdir anh
-          xcrun simctl install "$SIM" dd/Build/Products/Debug-iphonesimulator/IgelDeutsch.app
-          xcrun simctl launch "$SIM" io.github.congvipkthd.igeldeutsch
-          sleep 12
-          xcrun simctl io "$SIM" screenshot anh/trang-chu.png
-      - name: Dựng bản cho iPhone (chưa ký)
+          APP=dd/Build/Products/Debug-iphonesimulator/IgelDeutsch.app
+          xcrun simctl shutdown "$SIM"
+          RT=$(xcrun simctl list runtimes -j | jq -r '[.runtimes[]|select(.isAvailable and (.identifier|test("iOS")))]|sort_by(.version|split(".")|map(tonumber))|last.identifier')
+          for ten in "iPhone SE (3rd generation)" "iPhone 13 mini" "iPhone 17" "iPhone 18 Pro Max" "iPhone Duo"; do
+            ID=$(xcrun simctl create "thu $ten" "$ten" "$RT") || { echo "Không có $ten"; continue; }
+            xcrun simctl boot "$ID" && xcrun simctl bootstatus "$ID" -b > /dev/null
+            xcrun simctl install "$ID" "$APP"
+            xcrun simctl launch "$ID" io.github.congvipkthd.igeldeutsch
+            sleep 15
+            xcrun simctl io "$ID" screenshot "anh/$(echo "$ten" | tr -d '()' | tr ' ' '-').png"
+            xcrun simctl delete "$ID"
+          done
+          ls -l anh
+      - name: Dựng file cài .ipa (chưa ký)
         run: |
+          set -o pipefail
           xcodebuild build -project ios/IgelDeutsch.xcodeproj -scheme IgelDeutsch -configuration Release \
             -destination 'generic/platform=iOS' -derivedDataPath dr CODE_SIGNING_ALLOWED=NO 2>&1 | tail -4
-          du -sm dr/Build/Products/Release-iphoneos/IgelDeutsch.app
+          mkdir -p Payload && cp -R dr/Build/Products/Release-iphoneos/IgelDeutsch.app Payload/
+          zip -qry IgelDeutsch.ipa Payload
+          lipo -archs Payload/IgelDeutsch.app/IgelDeutsch
+          ls -l IgelDeutsch.ipa
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ipa
+          path: IgelDeutsch.ipa
       - uses: actions/upload-artifact@v4
         if: always()
         with:

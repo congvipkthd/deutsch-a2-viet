@@ -26,6 +26,7 @@ Cài lên iPhone: xem video https://congvipkthd.github.io/deutsch-a2-viet/cai-ap
 ```sh
 node app-a2/src/build.js                           # app A2: tạo lại docs/ (không đụng docs/igel)
 node src/build.js                                  # Igel: tạo lại docs/igel/
+NODE_PATH=$(npm root -g) node test/manHinh.js      # mọi màn hình trên 10 cỡ máy, màu trên iOS cũ
 node test/suaLoi.js                                # độ chính xác của bộ sửa lỗi
 NODE_PATH=$(npm root -g) node test/chayThu.js      # chạy thử toàn app, cần Playwright và Chrome
 NODE_PATH=$(npm root -g) node test/capDo.js B1     # (hoặc B2) mọi bài và đề thi của một trình độ
