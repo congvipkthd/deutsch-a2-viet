@@ -10,10 +10,10 @@ S.w  từ vựng {id:{b:hộp 0-5, d:ngày ôn, t}}      S.u điểm phần họ
 S.e  sổ lỗi sai {key:{it,given,r:số lần sửa đúng,t}} S.x lần thi {id:{exam,t,s:{L,H,S,P}...}}
 S.dr bản nháp {key:{v,t}}   S.d số câu mỗi ngày   S.cur bài thi đang làm
 S.m số giây học mỗi ngày   S.b sổ từ {id:{on,t}}   S.p lịch {id:{d,tm,k,min,ok,del,t}}   S.cf cài đặt {tên:{v,t}} */
-const KEY='deA2.v1',blank=()=>({w:{},u:{},e:{},x:{},dr:{},d:{},m:{},b:{},p:{},cf:{},cur:null});
+const KEY='igel.v1',A2='deA2.v1'/* app A2 riêng, chỉ đọc */,blank=()=>({w:{},u:{},e:{},x:{},dr:{},d:{},m:{},b:{},p:{},cf:{},cur:null});
 let S=blank();
 const store={cloud:null,mode:'local',ready:false,
- load(){try{const j=JSON.parse(localStorage.getItem(KEY));if(j)S=merge(blank(),j)}catch(e){}},
+ load(){try{const g=k=>JSON.parse(localStorage.getItem(k)),j=g(KEY)||g(A2);if(j){S=merge(blank(),j);if(!g(KEY))this.save()}}catch(e){}},
  save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){this.nolocal=true}
   if(this.cloud&&this.ready){clearTimeout(this.t);this.t=setTimeout(()=>this.push(),1500)}},
  async push(){if(this.busy){this.again=true;return}this.busy=true;const s=JSON.stringify(S);
@@ -31,8 +31,8 @@ function merge(a,b){const o=blank(),newer=(x,y)=>!x?y:!y?x:(y.t||0)>(x.t||0)?y:x
  for(const k of['d','m'])for(const id of new Set([...Object.keys(a[k]||{}),...Object.keys(b[k]||{})]))o[k][id]=Math.max(a[k]?.[id]||0,b[k]?.[id]||0);
  o.cur=newer(a.cur,b.cur)||null;return o}
 /* Sao lưu: mã văn bản chứa toàn bộ tiến độ */
-const backup={out(){const b=new TextEncoder().encode(JSON.stringify(S));let s='';for(const c of b)s+=String.fromCharCode(c);return'A2.'+btoa(s)},
- in(t){t=t.trim();if(!t.startsWith('A2.'))throw 0;const b=Uint8Array.from(atob(t.slice(3)),c=>c.charCodeAt(0));const j=JSON.parse(new TextDecoder().decode(b));if(!j.w||!j.u)throw 0;S=merge(S,j);store.save()}};
+const backup={out(){const b=new TextEncoder().encode(JSON.stringify(S));let s='';for(const c of b)s+=String.fromCharCode(c);return'IG.'+btoa(s)},
+ in(t){t=t.trim();if(!/^(A2|IG)\./.test(t))throw 0;const b=Uint8Array.from(atob(t.slice(3)),c=>c.charCodeAt(0));const j=JSON.parse(new TextDecoder().decode(b));if(!j.w||!j.u)throw 0;S=merge(S,j);if(j.igel)S=merge(S,j.igel);store.save()}};
 const setScore=(id,p)=>{p=Math.round(p);const c=S.u[id];if(!c||p>=c.p)S.u[id]={p,t:Date.now()};store.save()};
 const score=id=>S.u[id]?.p??null;
 const tick=()=>{const k=day();S.d[k]=(S.d[k]||0)+1};

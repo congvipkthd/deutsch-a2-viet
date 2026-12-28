@@ -2,7 +2,7 @@ import Foundation
 
 /// Đoạn mã chạy trước mã của trang. Trang web giữ nguyên, không cần biết mình đang ở trong app.
 enum Scripts {
-    static let key = "deA2.v1" // trùng KEY trong src/web/lib.js
+    static let key = "igel.v1" // trùng KEY trong src/web/lib.js
 
     static func start(saved: String?) -> String {
         let data = try! JSONSerialization.data(withJSONObject: [saved ?? ""])

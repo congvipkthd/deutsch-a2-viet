@@ -77,7 +77,7 @@ final class IgelDeutschTests: XCTestCase {
     }
 
     func testTienDoConKhiLocalStorageBiDon() async throws {
-        _ = try await js("setScore('201.g0',88);localStorage.removeItem('deA2.v1');return 1")
+        _ = try await js("setScore('201.g0',88);localStorage.removeItem('igel.v1');return 1")
         try await Task.sleep(nanoseconds: 500_000_000)
         XCTAssertNotNil(ProgressFile(name: fileName).read())
         window.isHidden = true

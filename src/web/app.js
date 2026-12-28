@@ -337,7 +337,7 @@ function progress(){const lv=lvNow(),LU=unitsOf(lv),LX_=examsOf(lv),NU=LU.length
  ${records()}<h2>Sẵn sàng thi ${lv} khi</h2>${R.map(([o,t])=>`<div class="chk ${o?'ok':''}"><i>${o?'✓':''}</i><span>${t}</span></div>`).join('')}
  <h2>Lưu tiến độ</h2><p id="sv"></p><div class="stk"><button class="btn o" id="bo">Sao chép mã sao lưu</button><button class="btn o" id="bi">Nhập mã sao lưu</button></div><div id="bx" style="margin-top:10px"></div>${off.on?'<h2>Dùng khi không có mạng</h2><div class="offl"></div>':''}</div>`;saved();off.paint();
  $('#bo').onclick=async()=>{const c=backup.out();try{await navigator.clipboard.writeText(c);toast('Đã sao chép. Dán vào Ghi chú để giữ.')}catch(e){$('#bx').innerHTML=`<textarea readonly aria-label="Mã sao lưu" rows="4">${esc(c)}</textarea>`}};
- $('#bi').onclick=()=>{$('#bx').innerHTML='<textarea id="bt" rows="4" aria-label="Dán mã sao lưu" placeholder="Dán mã bắt đầu bằng A2."></textarea><button class="btn" id="bg" style="margin-top:8px">Khôi phục</button>';$('#bg').onclick=()=>{try{backup.in($('#bt').value);toast('Đã khôi phục tiến độ.');render()}catch(e){toast('Mã không đúng. Hãy dán lại toàn bộ mã.')}}}}
+ $('#bi').onclick=()=>{$('#bx').innerHTML='<textarea id="bt" rows="4" aria-label="Dán mã sao lưu" placeholder="Dán mã bắt đầu bằng IG. hoặc A2."></textarea><button class="btn" id="bg" style="margin-top:8px">Khôi phục</button>';$('#bg').onclick=()=>{try{backup.in($('#bt').value);toast('Đã khôi phục tiến độ.');render()}catch(e){toast('Mã không đúng. Hãy dán lại toàn bộ mã.')}}}}
 const saved=()=>{const e=$('#sv');if(e)e.textContent=store.mode==='cloud'?'Tiến độ được lưu vào tài khoản của bạn, mở máy nào cũng thấy.':store.nolocal?'Trình duyệt đang chặn lưu trữ. Tắt chế độ duyệt web riêng tư rồi mở lại app.':'Tiến độ tự lưu trên máy này sau mỗi câu. Nếu bạn xóa app, tiến độ sẽ mất, nên thỉnh thoảng hãy sao lưu.'};
 
 /* ===== Ngoại tuyến ===== tải toàn bộ âm thanh vào máy, hiện tiến độ */
@@ -345,7 +345,7 @@ const off={on:!window.claude?.use&&'serviceWorker'in navigator&&'caches'in windo
  ios:/iPhone|iPad/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),
  async init(){if(!this.on)return;try{const had=!!navigator.serviceWorker.controller;await navigator.serviceWorker.register('sw.js');await navigator.serviceWorker.ready;
    navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had)toast('Đã có bản mới. Mở lại app để dùng.')});navigator.storage?.persist?.();if(this.ios&&!this.app)this.st='wait';else await this.pull()}catch(e){this.st='err'}this.paint()},
- async pull(){if(this.busy)return;this.busy=true;this.st='run';this.paint();try{const I=await snd.index(),c=await caches.open('amthanh'),F=Object.values(I._f).map(f=>new URL('audio/'+f,location.href).href);this.all=F.length;this.n=0;
+ async pull(){if(this.busy)return;this.busy=true;this.st='run';this.paint();try{const I=await snd.index(),c=await caches.open('amthanh-igel'),F=Object.values(I._f).map(f=>new URL('audio/'+f,location.href).href);this.all=F.length;this.n=0;
    for(const u of F){if(!await c.match(u)){const r=await fetch(u);if(!r.ok)throw 0;await c.put(u,r)}this.n++;this.paint()}
    for(const k of await c.keys())if(!F.includes(k.url))await c.delete(k);this.st='ok'}catch(e){this.st='err'}this.busy=false;this.paint()},
  paint(){$$('.offl').forEach(e=>{const home=e.classList.contains('home');if(!this.on){e.innerHTML='';return}

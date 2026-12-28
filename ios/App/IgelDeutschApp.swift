@@ -1,7 +1,7 @@
 import SwiftUI
 import AVFoundation
 
-/// Vỏ iOS của Igel Deutsch. Toàn bộ bài học nằm trong thư mục `web` của app (chép từ docs/ khi dựng),
+/// Vỏ iOS của Igel Deutsch. Toàn bộ bài học nằm trong thư mục `web` của app (chép từ docs/igel/ khi dựng),
 /// nên app chạy ngay từ lần mở đầu mà không cần mạng.
 @main
 struct IgelDeutschApp: App {

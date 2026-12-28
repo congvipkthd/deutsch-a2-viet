@@ -1,0 +1,182 @@
+#7
+Tôi hy vọng bạn sớm tìm được việc.
+Anh ấy nói thứ Hai anh ấy phải làm việc.
+Tôi thấy công việc này thú vị.
+Thật vui vì bạn ở đây.
+Tôi biết khóa học bắt đầu lúc chín giờ.
+Tôi nghĩ anh ấy không đến.
+Tôi nghĩ anh ấy bị ốm.
+Tôi học tiếng Đức được một năm rồi.
+Ba ngày trước tôi đã đi bác sĩ.
+Mười phút nữa tàu chạy.
+Văn phòng mở cửa từ thứ Hai đến thứ Sáu.
+Sinh nhật tôi vào tháng Tám.
+Chúng ta gặp nhau lúc bảy rưỡi.
+Tôi sống ở Berlin được hai năm rồi.
+Một tháng trước tôi đã ở Wien.
+Ở Việt Nam anh Vũ đã làm gì?|Anh là đầu bếp.;Anh là sinh viên.;Anh điều hành một khách sạn.
+Anh ấy ở Đức bao lâu rồi?|một năm;ba năm;hai tháng
+Khi nào anh ấy không làm việc được?|tối thứ Tư;cuối tuần;thứ Sáu
+Anh ấy có thể bắt đầu vào ngày 1 tháng 3.
+Anh ấy được nhận việc ngay.
+Điều gì quan trọng nhất với Thomas?|Anh có thể giúp mọi người.;Anh kiếm được nhiều tiền.;Anh có nhiều ngày nghỉ.
+Thomas không bao giờ làm ca đêm.
+Tại sao Thomas đổi nghề?|Công việc cũ nhàm chán.;Anh bị thất nghiệp.;Anh không có sếp.
+Selin làm việc một mình trong tiệm may.
+Lúc đầu điều gì khó khăn với Selin?|Ít khách đến.;Cô có quá nhiều ngày nghỉ.;Sếp nghiêm khắc.
+Bạn làm công việc gì? Hãy kể.|Tôi làm điều dưỡng ở bệnh viện. Công việc của tôi bắt đầu lúc sáu giờ. Công việc vất vả nhưng đồng nghiệp của tôi tử tế.
+Trong công việc điều gì quan trọng với bạn?|Tôi thấy đồng nghiệp tốt rất quan trọng. Lương cũng quan trọng vì tôi giúp đỡ gia đình.
+Hồi nhỏ bạn muốn làm nghề gì?|Hồi nhỏ tôi muốn làm phi công vì tôi thích đi máy bay. Bây giờ tôi là thợ máy và hài lòng.
+Kính gửi ông Schneider,\ncảm ơn ông rất nhiều vì lời mời. Thứ Sáu tôi rất vui được đến. Tiếc là 20 giờ tôi mới có mặt được, vì tôi còn có hẹn với bác sĩ. Tôi đến nhà hàng bằng cách nào thì tốt nhất ạ?\nTrân trọng\nHùng Vũ
+#8
+Mùa hè chúng tôi bay về Việt Nam.
+Anh ấy đi Thụy Sĩ.
+Hôm nay tôi phải đi bác sĩ.
+Bạn có đi biển cùng không?
+Sáu giờ tôi về nhà.
+Cô ấy đang ở tiệm cắt tóc.
+Tôi đi về nhà.
+Chúng tôi đi Thổ Nhĩ Kỳ.
+Hãy đi qua cầu.
+Chúng tôi đi xuyên qua công viên.
+Nếu ngày mai trời mưa, chúng tôi ở lại khách sạn.
+Hãy đi đến ngã tư.
+Hãy đi ngang qua tòa thị chính.
+Khi bạn đến nơi, gọi cho tôi nhé.
+Khi có kỳ nghỉ, tôi đi du lịch.
+Người phụ nữ chọn chuyến tàu nào?|chuyến lúc 9 giờ 50;chuyến lúc 8 giờ 40;chuyến lúc 13 giờ 30
+Tại sao bà chọn chuyến đắt hơn?|Bà không muốn đổi tàu.;Buổi tối tàu nhanh hơn.;Bà không có thời gian.
+Bà mua vé khứ hồi.
+Tàu chạy từ đường ray nào?|đường ray 7;đường ray 9;đường ray 14
+Với chuyến tàu này bà đến đúng giờ.
+Tại sao họ đến muộn như vậy?|Tàu bị trễ.;Họ lỡ tàu.;Bị tắc đường.
+Tối thứ Bảy họ đã xem nhạc kịch.
+Sáng thứ Bảy họ đã làm gì?|đi thuyền;đi chợ;đi xe đạp
+Tại sao Chủ nhật họ dậy sớm?|Chợ cá bắt đầu sớm.;Tàu chạy sớm.;Khách sạn ồn.
+Họ muốn đến Hamburg lần nữa.
+Hãy kể về chuyến đi gần nhất của bạn.|Năm ngoái tôi đi Praha với bạn bè. Chúng tôi ở một khách sạn nhỏ và thăm nhiều thắng cảnh. Thật tuyệt!
+Bạn đến chỗ làm hoặc lớp học bằng gì?|Tôi đi xe buýt. Tôi đổi xe ở nhà ga rồi đi tàu điện. Mất ba mươi phút.
+Bạn thích đi biển hay lên núi hơn? Vì sao?|Tôi thích đi biển hơn vì tôi thích bơi. Trên núi quá lạnh với tôi.
+Chào Felix,\ntiếc là tàu của mình trễ 40 phút. Mình vẫn đang ở Hannover và 18 giờ 30 mới đến. Mình gặp nhau ở quán cà phê cạnh nhà ga nhé?\nHẹn gặp sau!\nMinh
+#9
+Tôi giúp bố tôi trong bếp.
+Chúng tôi tặng cậu bé một quả bóng.
+Cái túi này của bạn à?
+Hôm nay sinh nhật anh ấy. Bạn đã chúc mừng anh ấy chưa?
+Bạn đưa tôi lọ muối được không?
+Tôi dẫn khách đi xem thành phố.
+Tôi cảm ơn bạn về món quà.
+Bạn giúp tôi được không?
+Tôi không có tiền, vì vậy tôi không đi cùng được.
+Anh ấy ốm. Tuy vậy anh ấy vẫn đi làm.
+Bạn có hứng nấu ăn cùng tôi không?
+Hôm nay là ngày ba tháng Mười.
+Sinh nhật tôi là ngày hai mươi tháng Sáu.
+Tôi mệt, vì vậy tôi đi ngủ.
+Trời mưa, tuy vậy chúng tôi vẫn ra ngoài.
+Họ ăn mừng gì?|sinh nhật;đám cưới;ngày kỷ niệm ở chỗ làm
+Nếu trời đẹp, bữa tiệc ở đâu?|ở công viên;ở nhà Hanna;ở nhà Emre
+Emre được tặng quà gì?|ba lô;bánh;mười euro
+Khách gặp nhau lúc mấy giờ?|lúc ba giờ;lúc bốn giờ;lúc mười giờ
+Hanna mua đồ uống.
+Ngày 14/6 hàng xóm nên đỗ xe ở đâu?|ở Schulstraße;ở Lindenstraße;cạnh nhà thể thao
+Khách phải mang theo gì?|đĩa và dao nĩa;đồ uống;vé vào cửa
+Việc dọn dẹp diễn ra tối thứ Bảy.
+Nếu trời mưa thì không có lễ hội.
+Khi nào có nhạc?|lúc 19 giờ;lúc 15 giờ;lúc 22 giờ
+Bạn làm gì trong thời gian rảnh?|Lúc rảnh tôi chơi cầu lông và nghe nhạc. Cuối tuần tôi gặp bạn bè và chúng tôi cùng nấu ăn.
+Lễ nào quan trọng ở nước bạn? Các bạn mừng lễ thế nào?|Ở Việt Nam Tết là quan trọng nhất. Cả gia đình tụ họp. Chúng tôi ăn nhiều và trẻ con được lì xì.
+Bạn đã mừng sinh nhật gần nhất thế nào?|Tôi mời bạn bè và chúng tôi ăn cùng nhau. Họ tặng tôi một quyển sách.
+Emre thân mến,\ncảm ơn bạn nhiều vì lời mời! Tiếc là mình không đến được vì thứ Bảy mình phải làm việc. Chủ nhật bạn có rảnh uống cà phê không?\nChúc mừng sinh nhật!\nLan
+#10
+Chúng tôi mong đến buổi lễ.
+Bạn thấy không khỏe à?
+Tôi đánh răng.
+Anh ấy đã rất bực mình.
+Các bạn có quan tâm đến âm nhạc không?
+Tôi phải nhanh lên!
+Tôi quan tâm đến thể thao.
+Chúng tôi quen nhau ở lớp học.
+Khi tôi còn nhỏ, chúng tôi sống ở nông thôn.
+Khi bị ốm, tôi uống trà.
+Tôi đã quên đóng cửa.
+Dậy sớm thật khó.
+Anh ấy cố gắng hút thuốc ít hơn.
+Hôm qua khi tôi về nhà, không có ai ở đó.
+Hôm nay tôi không đến được.
+Tôi không có hứng nấu ăn.
+Nam sợ điều gì?|phần nói;phần đọc;phần nghe
+Tại sao ngày mai Nam không được?|Cậu ấy phải làm việc.;Cậu ấy có kỳ thi.;Cậu ấy bị ốm.
+Họ luyện tập ở đâu?|ở nhà cô bạn;ở thư viện;ở nhà Nam
+Trước kỳ thi của mình, cô bạn đã ngủ ngon.
+Họ gặp nhau thứ Tư lúc 18 giờ.
+Ai học từ bằng giấy nhỏ?|Amira;Pedro;Thu
+Pedro học được nhiều nhất ở đâu?|ở câu lạc bộ thể thao;ở khóa học tiếng;ở nhà
+Amira viết từ không kèm mạo từ.
+Mỗi ngày Thu học năm từ mới.
+Chủ nhật Thu làm gì?|Cô ôn lại các từ.;Cô không xem phim bộ.;Cô chơi bóng đá.
+Tại sao bạn học tiếng Đức?|Tôi học tiếng Đức vì muốn học nghề ở Đức. Mục tiêu của tôi là thi đỗ vào mùa hè.
+Thời đi học của bạn thế nào?|Thời đi học của tôi đẹp nhưng vất vả. Môn tôi thích nhất là tiếng Anh. Khi mười hai tuổi, ngày nào chúng tôi cũng học đến năm giờ.
+Kế hoạch tương lai của bạn là gì?|Năm sau tôi muốn bắt đầu học nghề. Sau này tôi muốn có một nhà hàng nhỏ.
+Kính gửi Quý vị,\ntôi tên Nam Lê và đã học tiếng Đức được một năm. Tôi muốn học một khóa A2 buổi tối, vì ban ngày tôi đi làm. Khóa tiếp theo bắt đầu khi nào và giá bao nhiêu ạ?\nTrân trọng\nNam Lê
+#11
+Bạn có biết tàu có đúng giờ không?
+Bạn cho tôi biết khi nào xe buýt chạy được không?
+Bạn có thể giúp tôi được không?
+Tôi không biết điện thoại của tôi ở đâu.
+Anh ấy hỏi ngày mai chúng tôi có thời gian không.
+Tôi không biết anh ấy sống ở đâu.
+Bạn có biết bộ phim đó hay không?
+Tôi đợi một câu trả lời.
+Bạn có quan tâm đến công nghệ không?
+Bạn đang đợi gì? – Đợi xe buýt.
+Cô ấy vui vì món quà cô ấy đã nhận.
+Bạn có hay nghĩ đến gia đình không?
+Anh ấy sợ con chó.
+Tôi đợi bạn.
+Tôi nghĩ đến mẹ tôi.
+Cái gì bị hỏng?|máy tính bảng;điện thoại;tivi
+Lỗi là gì?|Màn hình vẫn đen.;Pin hết.;Âm thanh quá nhỏ.
+Chị Đỗ phải trả tiền sửa.
+Chị Đỗ làm gì?|Chị mang máy đến cửa hàng.;Chị gửi máy qua bưu điện.;Chị mua máy mới.
+Chị ấy nên mang theo hóa đơn.
+Bao nhiêu học sinh làm được cả tuần?|15;24;9
+Tại sao Can mua đồng hồ báo thức?|Em không có điện thoại để báo thức.;Em thích ngủ lâu.;Bố mẹ em muốn vậy.
+Với Leonie ngày đầu tiên thật dễ dàng.
+Nhiều học sinh ngủ ngon hơn.
+Bây giờ Leonie làm khác điều gì?|Buổi tối điện thoại ở trong bếp.;Em không dùng điện thoại nữa.;Em đọc hai quyển sách mỗi tuần.
+Bạn dùng điện thoại bao lâu một lần và để làm gì?|Tôi dùng điện thoại mỗi ngày. Tôi nhắn tin, nghe nhạc và học tiếng Đức bằng một ứng dụng.
+Bạn có thích xem tivi không? Xem gì?|Tôi hiếm khi xem tivi. Tôi thích xem phim bộ trên mạng hơn vì ở đó không có quảng cáo.
+Ưu điểm và nhược điểm của internet là gì?|Một ưu điểm là người ta tìm thông tin nhanh. Một nhược điểm là nhiều người lên mạng quá lâu.
+Kính gửi Quý vị,\nngày 3 tháng 5 tôi đã đặt mua một chiếc điện thoại ở cửa hàng. Hôm qua máy đến nơi nhưng màn hình bị hỏng. Tôi muốn nhận một máy mới. Quý vị có thể viết cho tôi biết phải gửi điện thoại đến đâu không?\nTrân trọng\nLinh Đỗ
+#12
+Đây là mẫu đơn mà quý vị phải điền.
+Người đàn ông đứng kia là sếp tôi.
+Bộ phim chúng tôi đã xem rất hay.
+Những chiếc chìa khóa để ở đây đâu rồi?
+Bạn có biết người phụ nữ ngồi cạnh Paul không?
+Quyển hộ chiếu tôi làm mất còn mới.
+Đó là người phụ nữ đã giúp tôi.
+Người đàn ông tôi quen đến từ Wien.
+Tôi tiết kiệm tiền để mua ô tô.
+Tôi tắt đèn để em bé ngủ được.
+Ngày mai trời sẽ nắng.
+Tôi đến cơ quan để gia hạn hộ chiếu.
+Chúng tôi sẽ sớm đến thăm bạn.
+Mùa thu trời mát hơn.
+Tôi đi Bonn để thăm dì tôi.
+Ngày mai anh ấy sẽ đến.
+Người đàn ông muốn gì?|đăng ký địa chỉ mới;làm hộ chiếu mới;thuê căn hộ
+Anh ấy viết gì ở mục năm?|địa chỉ cũ;tên chủ nhà;số hộ chiếu
+Còn thiếu gì?|giấy xác nhận của chủ nhà;hộ chiếu;mẫu đơn
+Khi nào anh ấy quay lại?|thứ Năm;ngày mai;trưa nay
+Cơ quan mở cửa đến 18 giờ mỗi ngày.
+Thứ Bảy thời tiết đẹp nhất ở đâu?|ở miền Nam;ở miền Bắc;cả nước như nhau
+Thời tiết Chủ nhật thế nào?|Có giông.;Trời nắng.;Trời có tuyết.
+Buổi sửa đồ diễn ra bao lâu một lần?|mỗi tháng một lần;mỗi tuần;mỗi ngày
+Phải đăng ký trước.
+Phải trả tiền gì?|chỉ linh kiện mới;công của người giúp;không gì cả, kể cả linh kiện
+Hôm nay thời tiết thế nào? Bạn thích thời tiết nào?|Hôm nay trời nhiều mây và mát. Tôi thích trời nắng vì khi đó tôi có thể ở ngoài trời.
+Bạn làm gì cho môi trường?|Tôi phân loại rác và đi xe đạp. Khi mua sắm tôi không lấy túi ni lông.
+Năm năm nữa bạn sẽ làm gì?|Năm năm nữa tôi sẽ nói tốt tiếng Đức. Tôi sẽ làm việc ở bệnh viện và có căn hộ riêng.
+Kính gửi bà Lehmann,\ntiếc là thứ Hai lúc 9 giờ tôi không đến được vì tôi phải làm việc. Bà có thể cho tôi một lịch hẹn mới vào buổi chiều không ạ? Tôi cũng muốn biết tôi cần những giấy tờ gì.\nTrân trọng\nHùng Vũ

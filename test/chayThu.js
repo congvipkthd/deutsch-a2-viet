@@ -1,6 +1,6 @@
 // Chạy thử toàn app trong Chrome với khung iPhone 17 (402x874). Dùng: node test/chayThu.js [thư mục ảnh]. Phần chung và A2 ở đây, từng cấp độ B1/B2 ở test/capDo.js
 const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');
-const D=path.join(__dirname,'../docs'),OUT=process.argv[2],T={html:'text/html',js:'text/javascript',css:'text/css',json:'application/json',mp3:'audio/mpeg',woff2:'font/woff2',png:'image/png',webmanifest:'application/manifest+json'};
+const D=path.join(__dirname,'../docs/igel'),OUT=process.argv[2],T={html:'text/html',js:'text/javascript',css:'text/css',json:'application/json',mp3:'audio/mpeg',woff2:'font/woff2',png:'image/png',webmanifest:'application/manifest+json'};
 const srv=http.createServer((q,r)=>{let p=decodeURI(q.url.split('?')[0]).replace('/deutsch-a2-viet','');if(p.endsWith('/'))p+='index.html';const f=path.join(D,p);if(!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':T[f.split('.').pop()]||'application/octet-stream'});fs.createReadStream(f).pipe(r)});
 let fail=0;const ok=(c,m)=>{console.log(c?'ĐẠT ':'HỎNG',m);if(!c)fail++};
 (async()=>{await new Promise(r=>srv.listen(8123,r));const B='http://localhost:8123/deutsch-a2-viet/';
