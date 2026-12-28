@@ -1,0 +1,118 @@
+#210|Politik und Gesellschaft|Chính trị và xã hội|Hiểu các cuộc tranh luận chính trị, nêu điều kiện và lập trường.
+@w
+die Bevölkerung|dân số, người dân|Die Bevölkerung wird immer älter.|Dân số ngày càng già.
+die Demokratie, -n|nền dân chủ|Demokratie lebt vom Mitmachen.|Dân chủ sống nhờ sự tham gia.
+der Abgeordnete, -n|nghị sĩ|Der Abgeordnete beantwortet Fragen der Bürger.|Nghị sĩ trả lời câu hỏi của người dân.
+das Parlament, -e|quốc hội|Das Parlament hat das Gesetz verabschiedet.|Quốc hội đã thông qua đạo luật.
+der Bundestag|quốc hội liên bang Đức|Der Bundestag tagt in Berlin.|Quốc hội liên bang họp ở Berlin.
+die Wahlbeteiligung|tỷ lệ đi bầu|Die Wahlbeteiligung lag bei achtzig Prozent.|Tỷ lệ đi bầu là tám mươi phần trăm.
+die Mehrheit, -en|đa số|Die Mehrheit stimmte dagegen.|Đa số bỏ phiếu chống.
+die Minderheit, -en|thiểu số|Minderheiten brauchen besonderen Schutz.|Các nhóm thiểu số cần được bảo vệ đặc biệt.
+die Gerechtigkeit|công bằng, công lý|Viele kämpfen für mehr Gerechtigkeit.|Nhiều người đấu tranh vì công bằng.
+die Gleichberechtigung|bình đẳng giới, bình quyền|Die Gleichberechtigung ist noch nicht erreicht.|Bình đẳng vẫn chưa đạt được.
+die Armut|sự nghèo khó|Armut betrifft auch arbeitende Menschen.|Nghèo khó ảnh hưởng cả đến người đang đi làm.
+der Reichtum|sự giàu có|Der Reichtum ist ungleich verteilt.|Sự giàu có được phân chia không đều.
+die Herausforderung, -en|thách thức|Das ist eine große Herausforderung.|Đó là một thách thức lớn.
+die Diskriminierung|sự phân biệt đối xử|Diskriminierung ist gesetzlich verboten.|Phân biệt đối xử bị luật cấm.
+der Zusammenhalt|sự gắn kết|Der Zusammenhalt im Ort ist stark.|Sự gắn kết trong làng rất mạnh.
+die Sicherheit|an ninh, sự an toàn|Mehr Licht sorgt für mehr Sicherheit.|Nhiều ánh sáng hơn mang lại an toàn hơn.
+die Kriminalität|tội phạm|Die Kriminalität ist gesunken.|Tội phạm đã giảm.
+politisch|thuộc chính trị|Politisch sind sie selten einer Meinung.|Về chính trị họ hiếm khi cùng ý kiến.
+gesetzlich|theo luật|Der Mindesturlaub ist gesetzlich geregelt.|Số ngày nghỉ tối thiểu được luật quy định.
+benachteiligt|bị thiệt thòi|Benachteiligte Kinder bekommen kostenlos Nachhilfe.|Trẻ thiệt thòi được học thêm miễn phí.
+wahlberechtigt|có quyền bầu cử|Wahlberechtigt ist man ab achtzehn.|Từ mười tám tuổi có quyền bầu cử.
+verabschieden|thông qua (luật)|Das neue Gesetz wurde gestern verabschiedet.|Luật mới được thông qua hôm qua.
+abstimmen über|biểu quyết về|Wir stimmen über den Vorschlag ab.|Chúng ta biểu quyết về đề xuất.
+gewährleisten|bảo đảm|Der Staat muss die Versorgung gewährleisten.|Nhà nước phải bảo đảm việc cung ứng.
+kandidieren|ứng cử|Sie kandidiert zum ersten Mal.|Cô ấy ứng cử lần đầu.
+sich beteiligen an|tham gia vào|Viele beteiligen sich an der Aktion.|Nhiều người tham gia hoạt động.
+befürworten|tán thành|Ich befürworte diesen Plan.|Tôi tán thành kế hoạch này.
+ablehnen|từ chối, phản đối|Der Vorschlag wurde abgelehnt.|Đề xuất bị bác bỏ.
+durchführen|tiến hành|Die Gemeinde führt eine Befragung durch.|Xã tiến hành một cuộc khảo sát.
+erhöhen|tăng, nâng lên|Die Stadt erhöht die Parkgebühren.|Thành phố tăng phí đỗ xe.
+senken|hạ xuống|Die Regierung will die Steuern senken.|Chính phủ muốn giảm thuế.
+beseitigen|loại bỏ|Vorurteile lassen sich schwer beseitigen.|Định kiến khó loại bỏ.
+@g Câu điều kiện không có wenn
+Văn viết có thể bỏ **wenn** và đưa **động từ lên đầu câu**.
+: Có wenn | Không có wenn
+: Wenn es regnet, … | Regnet es, …
+: Wenn Sie Fragen haben sollten, … | Sollten Sie Fragen haben, …
+: Wenn ich mehr Zeit hätte, … | Hätte ich mehr Zeit, …
+Các từ khác: **falls** (nếu), **vorausgesetzt, dass** (với điều kiện), **im Falle + Genitiv** (trong trường hợp).
+> Sollten Sie Fragen haben, rufen Sie uns an. | Nếu quý vị có câu hỏi, hãy gọi cho chúng tôi.
+> Hätte ich mehr Zeit, würde ich mich engagieren. | Nếu có nhiều thời gian hơn tôi sẽ tham gia hoạt động xã hội.
+@q
+c|___ Sie krank werden, melden Sie sich sofort.|Sollten;Wenn sollten;Falls Sie|Không có wenn: động từ sollten lên đầu.|Nếu bị ốm, xin báo ngay.
+c|___ ich das gewusst, wäre ich gekommen.|Hätte;Wäre;Wenn|Điều không có thật trong quá khứ: Hätte ich gewusst.|Nếu biết điều đó tôi đã đến.
+c|Ich helfe gern, ___, dass ich Zeit habe.|vorausgesetzt;falls;sollte|vorausgesetzt, dass: với điều kiện.|Tôi sẵn lòng giúp, với điều kiện tôi có thời gian.
+g|___ das Wetter schlecht sein, findet das Fest drinnen statt. (sollen, số ít)|Sollte|Sollte das Wetter schlecht sein.|Nếu thời tiết xấu lễ hội sẽ tổ chức trong nhà.
+g|Im ___ eines Brandes benutzen Sie die Treppe.|Falle;Fall|im Falle + Genitiv.|Trong trường hợp hỏa hoạn hãy dùng cầu thang bộ.
+o|Nếu quý vị có câu hỏi, hãy gọi cho chúng tôi.|Sollten Sie Fragen haben, rufen Sie uns an.|Sollten đứng đầu câu, haben cuối vế một.
+o|Nếu có nhiều thời gian hơn tôi sẽ tham gia hoạt động xã hội.|Hätte ich mehr Zeit, würde ich mich engagieren.|Không có wenn nên Hätte đứng đầu.
+f|Sollten Sie krank sind, bleiben Sie zu Hause.|Sollten Sie krank sein, bleiben Sie zu Hause.|Sau sollten dùng Infinitiv: sein.|Nếu bị ốm, xin ở nhà.
+f|Wäre ich reich, ich würde spenden viel.|Wäre ich reich, würde ich viel spenden.|Sau vế điều kiện động từ đứng trước, Infinitiv cuối câu.|Nếu giàu tôi sẽ quyên góp nhiều.
+@g Passiv: von, durch và câu không có chủ ngữ
+: Tác nhân | Giới từ | Ví dụ
+: người, tổ chức | von + Dativ | von der Regierung
+: phương tiện, nguyên nhân | durch + Akkusativ | durch den Sturm
+Động từ không có tân ngữ Akkusativ vẫn có thể bị động, khi đó **không có chủ ngữ** hoặc dùng **es** ở vị trí 1.
+Động từ đi với Dativ giữ Dativ: **Ihm** wird geholfen.
+> Es wird viel diskutiert. | Người ta tranh luận nhiều.
+> Den Familien muss geholfen werden. | Các gia đình cần được giúp đỡ.
+@q
+c|Das Gesetz wurde ___ Parlament beschlossen.|vom;durch;beim|Tổ chức thực hiện: von dem = vom.|Đạo luật được quốc hội thông qua.
+c|Das Dorf wurde ___ ein Erdbeben zerstört.|durch;von;bei|Nguyên nhân: durch + Akkusativ.|Ngôi làng bị phá hủy bởi động đất.
+c|___ alten Menschen muss geholfen werden.|Den;Die;Der|helfen + Dativ, số nhiều: Den.|Người già cần được giúp đỡ.
+g|Hier ___ nicht geraucht. (werden)|wird|Bị động không có chủ ngữ: wird.|Ở đây không được hút thuốc.
+g|___ Patientin wurde sofort geholfen. (die, Dativ)|Der|helfen + Dativ: der Patientin.|Nữ bệnh nhân được giúp ngay.
+o|Người ta tranh luận nhiều.|Es wird viel diskutiert.|es đứng ở vị trí 1, diskutiert cuối câu.
+o|Các gia đình cần được giúp đỡ.|Den Familien muss geholfen werden.|Dativ số nhiều: den Familien.
+f|Die Kinder werden geholfen.|Den Kindern wird geholfen.|helfen giữ Dativ và động từ ở số ít: wird.|Bọn trẻ được giúp đỡ.
+f|Der Baum wurde von den Blitz getroffen.|Der Baum wurde vom Blitz getroffen.|von + Dativ: von dem = vom.|Cái cây bị sét đánh.
+@l Diskussion: Wählen ab sechzehn
+N: Sollen Jugendliche schon mit sechzehn an allen Wahlen teilnehmen dürfen? Bei mir sind die Schülersprecherin Lena Roth und der Politologe Erik Sommer.|Thanh thiếu niên mười sáu tuổi có nên được tham gia mọi cuộc bầu cử không? Cùng tôi có đại diện học sinh Lena Roth và nhà chính trị học Erik Sommer.
+F: Unbedingt. Wir müssen mit den Entscheidungen von heute am längsten leben. Außerdem dürfen wir arbeiten und Steuern zahlen, aber nicht mitbestimmen.|Nhất định rồi. Chúng em phải sống lâu nhất với những quyết định hôm nay. Ngoài ra chúng em được đi làm, đóng thuế nhưng không được cùng quyết định.
+N: Herr Sommer, fehlt jungen Leuten nicht das nötige Wissen?|Anh Sommer, chẳng phải người trẻ thiếu kiến thức cần thiết sao?
+M: Dieses Argument höre ich ständig, es lässt sich aber nicht belegen. In Österreich wählt man seit 2007 ab sechzehn, und die Jugendlichen sind dort nicht schlechter informiert als andere.|Tôi nghe lập luận này suốt nhưng không có bằng chứng. Ở Áo từ năm 2007 được bầu từ mười sáu tuổi, và thanh niên ở đó không kém hiểu biết hơn người khác.
+N: Also sind Sie auch dafür?|Vậy anh cũng ủng hộ?
+M: Mit einer Einschränkung: Politik müsste in der Schule viel gründlicher unterrichtet werden. Eine Stunde pro Woche genügt nicht.|Với một điều kiện: chính trị phải được dạy kỹ hơn nhiều ở trường. Mỗi tuần một tiết là không đủ.
+F: Da bin ich ganz Ihrer Meinung. Bei uns fällt das Fach sogar oft aus.|Em hoàn toàn đồng ý. Ở trường em môn này thậm chí hay bị bỏ tiết.
+N: Kritiker befürchten, Jugendliche ließen sich leicht beeinflussen.|Người phê bình lo thanh thiếu niên dễ bị ảnh hưởng.
+F: Mein Großvater glaubt jedes Video, das er geschickt bekommt. Das hat mit dem Alter wenig zu tun.|Ông em tin mọi video được gửi đến. Điều đó ít liên quan đến tuổi tác.
+M: Erwiesen ist übrigens etwas anderes: Wer früh zum ersten Mal wählt, tut es später regelmäßiger.|Điều đã được chứng minh lại khác: ai đi bầu lần đầu sớm thì sau này đi bầu đều đặn hơn.
+@q
+c|Womit begründet Lena Roth ihre Forderung?|Junge Leute betrifft die Zukunft besonders.;Junge Leute wissen mehr.;Es gibt zu wenig Wähler.|Wir müssen mit den Entscheidungen von heute am längsten leben.|Lena Roth lập luận yêu cầu của mình thế nào?|Tương lai liên quan nhất đến người trẻ.;Người trẻ biết nhiều hơn.;Có quá ít cử tri.
+t|Die Erfahrungen aus Österreich sprechen gegen ein Wahlrecht ab sechzehn.|F|die Jugendlichen sind dort nicht schlechter informiert als andere.|Kinh nghiệm từ Áo cho thấy không nên cho bầu từ mười sáu tuổi.
+c|Was verlangt Herr Sommer zusätzlich?|mehr Politikunterricht;einen Wissenstest;ein höheres Alter|Politik müsste in der Schule viel gründlicher unterrichtet werden.|Anh Sommer yêu cầu thêm điều gì?|dạy chính trị nhiều hơn;bài kiểm tra kiến thức;độ tuổi cao hơn
+c|Warum erwähnt Lena ihren Großvater?|Auch Ältere lassen sich beeinflussen.;Er wählt nie.;Er ist gegen die Idee.|glaubt jedes Video. Das hat mit dem Alter wenig zu tun.|Vì sao Lena nhắc đến ông mình?|Người lớn tuổi cũng dễ bị ảnh hưởng.;Ông không bao giờ đi bầu.;Ông phản đối ý tưởng.
+t|Wer früh wählt, geht später häufiger zur Wahl.|R|Wer früh zum ersten Mal wählt, tut es später regelmäßiger.|Ai đi bầu sớm thì sau này đi bầu thường xuyên hơn.
+@r Per Los in die Politik
+Eines Morgens fand die Busfahrerin Sandra Kühn einen Brief der Regierung in ihrer Post und hielt ihn zunächst für einen Scherz.|Một buổi sáng, nữ tài xế xe buýt Sandra Kühn nhận được thư của chính phủ và lúc đầu tưởng là trò đùa.
+Man lud sie ein, mit 159 anderen Menschen über die Ernährung der Zukunft zu beraten. Ausgewählt worden war sie durch ein Losverfahren.|Người ta mời chị cùng 159 người khác bàn về dinh dưỡng trong tương lai. Chị được chọn bằng cách bốc thăm.
+Solche Bürgerräte sollen die Gesellschaft im Kleinen abbilden: Alter, Geschlecht, Schulabschluss und Herkunft werden berücksichtigt.|Các hội đồng công dân như vậy phản ánh xã hội thu nhỏ: tuổi, giới tính, bằng cấp và xuất thân đều được tính đến.
+An neun Wochenenden hörten die Teilnehmer Fachleute an, stritten in kleinen Gruppen und stimmten schließlich über Empfehlungen ab.|Trong chín cuối tuần người tham gia nghe chuyên gia, tranh luận theo nhóm nhỏ và cuối cùng biểu quyết các khuyến nghị.
+„Neben mir saß ein Metzger, gegenüber eine Veganerin“, erzählt Kühn. „Am Anfang dachte ich, das gibt Krieg. Am Ende haben sie zusammen gekocht.“|„Bên cạnh tôi là một người bán thịt, đối diện là một người ăn chay“, chị Kühn kể. „Lúc đầu tôi nghĩ sẽ có chiến tranh. Cuối cùng họ nấu ăn cùng nhau.“
+Verbindlich sind die Ergebnisse allerdings nicht. Das Parlament muss sie lediglich zur Kenntnis nehmen.|Tuy nhiên kết quả không có tính bắt buộc. Quốc hội chỉ phải ghi nhận.
+Genau das bemängelt der Jurist Paul Ehlers: Würden Vorschläge ignoriert, wachse die Enttäuschung, statt dass Vertrauen entstehe.|Đó chính là điều luật gia Paul Ehlers phê bình: nếu các đề xuất bị phớt lờ thì sự thất vọng tăng lên thay vì hình thành lòng tin.
+Andere sehen es umgekehrt. Entscheiden dürften in einer Demokratie nur gewählte Vertreter, sonst bestimme am Ende der Zufall.|Người khác nhìn ngược lại. Trong nền dân chủ chỉ đại biểu được bầu mới được quyết định, nếu không cuối cùng may rủi sẽ định đoạt.
+Kühn selbst hat die Erfahrung verändert. Früher habe sie über Politiker nur geschimpft, sagt sie. Im nächsten Jahr kandidiert sie für den Stadtrat.|Bản thân chị Kühn đã thay đổi nhờ trải nghiệm này. Trước đây chị chỉ mắng các chính trị gia, chị nói. Sang năm chị ứng cử vào hội đồng thành phố.
+@q
+c|Wie wurde Sandra Kühn ausgewählt?|zufällig;wegen ihres Berufs;durch eine Bewerbung|durch ein Losverfahren.|Sandra Kühn được chọn thế nào?|ngẫu nhiên;vì nghề nghiệp;qua đơn đăng ký
+c|Was zeigt das Beispiel mit dem Metzger?|Gegner konnten sich annähern.;Die Gruppe zerstritt sich.;Fleisch wurde verboten.|Am Ende haben sie zusammen gekocht.|Ví dụ về người bán thịt cho thấy gì?|Những người đối lập có thể xích lại gần.;Nhóm cãi nhau tan vỡ.;Thịt bị cấm.
+t|Das Parlament muss die Empfehlungen umsetzen.|F|Verbindlich sind die Ergebnisse allerdings nicht.|Quốc hội phải thực hiện các khuyến nghị.
+c|Was befürchtet Herr Ehlers?|Bürger könnten enttäuscht werden.;Die Räte kosten zu viel.;Die Teilnehmer sind schlecht informiert.|Würden Vorschläge ignoriert, wachse die Enttäuschung.|Ông Ehlers lo điều gì?|Người dân có thể thất vọng.;Các hội đồng quá tốn kém.;Người tham gia thiếu thông tin.
+t|Frau Kühn möchte nun selbst politisch aktiv werden.|R|Im nächsten Jahr kandidiert sie für den Stadtrat.|Giờ chị Kühn muốn tự mình hoạt động chính trị.
+@s Thảo luận: „Mọi người có nên bắt buộc đi bầu không?“ Nêu ý kiến, lập luận, đáp lại và kết luận.
+Sollte die Beteiligung weiter sinken, haben wir ein Problem.|Nếu tỷ lệ tham gia giảm nữa, chúng ta có vấn đề.
+Ich befürworte diesen Vorschlag aus zwei Gründen.|Tôi tán thành đề xuất này vì hai lý do.
+Dagegen spricht, dass niemand gezwungen werden sollte.|Điều phản bác là không ai nên bị ép buộc.
+Den Betroffenen muss schnell geholfen werden.|Những người bị ảnh hưởng cần được giúp nhanh.
+@sq
+Warum gehen manche Menschen nicht wählen?|Viele haben das Gefühl, dass ihre Stimme nichts verändert. Andere finden sich in keiner Partei wieder oder verstehen die Programme nicht. Man könnte dem entgegenwirken, indem Politik einfacher erklärt wird. Auch Wahlen per Brief erleichtern vielen die Teilnahme.|Vì sao một số người không đi bầu?|Nhiều người có cảm giác lá phiếu của mình không thay đổi gì. Người khác không thấy mình ở đảng nào hoặc không hiểu chương trình. Có thể khắc phục bằng cách giải thích chính trị đơn giản hơn. Bầu qua thư cũng giúp nhiều người dễ tham gia hơn.
+Welche gesellschaftliche Herausforderung ist für Sie die wichtigste?|Für mich ist es die wachsende Ungleichheit. Kinder aus armen Familien haben deutlich schlechtere Chancen, auch wenn sie begabt sind. Deshalb würde ich vor allem in Kindergärten und Schulen investieren. Wäre die Bildung gerechter, ließen sich viele andere Probleme leichter lösen.|Thách thức xã hội nào quan trọng nhất với bạn?|Với tôi đó là sự bất bình đẳng ngày càng tăng. Trẻ em nhà nghèo có cơ hội kém hơn hẳn, dù có năng khiếu. Vì vậy tôi sẽ đầu tư trước hết vào nhà trẻ và trường học. Nếu giáo dục công bằng hơn thì nhiều vấn đề khác dễ giải quyết hơn.
+Sind Männer und Frauen in Ihrer Heimat gleichberechtigt?|Vor dem Gesetz ja, im Alltag jedoch nicht ganz. Die meisten Frauen arbeiten Vollzeit und erledigen trotzdem den größten Teil der Hausarbeit. In den Städten ändert sich das langsam. Meine Brüder zum Beispiel kochen regelmäßig, was für meinen Großvater undenkbar gewesen wäre.|Ở quê bạn nam và nữ có bình đẳng không?|Trước pháp luật thì có, nhưng trong đời thường thì chưa hẳn. Phần lớn phụ nữ làm toàn thời gian mà vẫn làm phần lớn việc nhà. Ở thành phố điều đó đang dần thay đổi. Ví dụ các anh em trai tôi thường xuyên nấu ăn, điều mà với ông tôi là không thể tưởng tượng.
+@wr Diễn đàn: „Sollte es ein Pflichtjahr für junge Menschen geben?“ (một năm làm việc xã hội bắt buộc) Viết bài khoảng 150 từ.|Nêu ý kiến về năm phục vụ bắt buộc;Đưa ra lý do;Nêu các khả năng khác để khuyến khích tham gia xã hội;Nói về ưu điểm của các khả năng đó|140|180
+Nach der Schule habe ich freiwillig ein Jahr in einem Altenheim gearbeitet. Diese Zeit hat mich stark geprägt. Trotzdem lehne ich ein Pflichtjahr für alle ab.|Sau khi học xong phổ thông tôi tình nguyện làm một năm ở viện dưỡng lão. Thời gian đó ảnh hưởng lớn đến tôi. Dù vậy tôi phản đối năm phục vụ bắt buộc cho tất cả.
+Erstens sollte der Staat niemandem vorschreiben, wie er sein Leben gestaltet. Zweitens ist mit Menschen, die zur Hilfe gezwungen werden, weder den Kranken noch dem Personal geholfen. Pflege verlangt Geduld und echtes Interesse. Das habe ich täglich gesehen, wenn jemand nur auf den Feierabend wartete.|Thứ nhất, nhà nước không nên quy định ai phải sống thế nào. Thứ hai, những người bị ép phải giúp đỡ thì không giúp ích gì cho người bệnh lẫn nhân viên. Chăm sóc đòi hỏi kiên nhẫn và quan tâm thật sự. Tôi thấy điều đó hằng ngày khi có người chỉ chờ hết giờ làm.
+Es gibt meiner Meinung nach bessere Wege, das Engagement zu fördern. Man könnte den Freiwilligendienst ordentlich bezahlen und die Zeit bei der Vergabe von Studienplätzen anrechnen. Auch kurze Einsätze von wenigen Wochen wären denkbar.|Theo tôi có những cách tốt hơn để khuyến khích sự dấn thân. Có thể trả công tử tế cho việc tình nguyện và tính thời gian đó khi xét chỗ học đại học. Những đợt ngắn vài tuần cũng khả thi.
+Der große Vorteil solcher Angebote liegt darin, dass die Teilnehmer motiviert sind. Außerdem hätten auch Jugendliche aus ärmeren Familien die Möglichkeit mitzumachen, sofern sie genug Geld zum Leben bekommen. Wie steht ihr zu dieser Frage?|Ưu điểm lớn của những hình thức này là người tham gia có động lực. Ngoài ra thanh niên từ gia đình nghèo hơn cũng có thể tham gia, miễn là họ nhận đủ tiền để sống. Các bạn nghĩ gì về câu hỏi này?

@@ -1,0 +1,235 @@
+#22|Đề thi thử 2
+@L Vier Personen berichten, wie sie ohne eigenes Auto leben. Auf welche der Personen treffen die Aussagen zu? Die Personen können mehrmals gewählt werden.|Bốn người kể họ sống không có ô tô riêng thế nào. Mỗi câu đúng với ai? Mỗi người có thể được chọn nhiều lần.|let=abcd
+a) Thea, 41|a) Thea, 41 tuổi
+Verkauft haben wir den Wagen nicht aus Überzeugung, sondern weil die Reparatur mehr gekostet hätte, als er wert war. Eigentlich wollten wir einen neuen suchen, aber dann verging Monat um Monat, und keiner vermisste etwas.|Chúng tôi bán xe không phải vì lý tưởng, mà vì tiền sửa còn đắt hơn giá trị chiếc xe. Thật ra chúng tôi định tìm xe mới, nhưng tháng này qua tháng khác và chẳng ai thấy thiếu gì.
+Mit dem gesparten Geld waren wir im Sommer drei Wochen in Norwegen, mit dem Zug natürlich. Nur meine Schwiegermutter klagt, weil wir sie seltener besuchen.|Với tiền tiết kiệm được, mùa hè chúng tôi đi Na Uy ba tuần, tất nhiên bằng tàu. Chỉ mẹ chồng tôi than phiền vì chúng tôi ít đến thăm hơn.
+b) Rainer, 56|b) Rainer, 56 tuổi
+Ich wohne in einem Dorf, in dem der Bus zweimal am Tag fährt, einmal davon leer. Mein Arzt hat mir nach dem Herzinfarkt mehr Bewegung verordnet, also habe ich mir ein Elektrorad gekauft.|Tôi sống ở một làng mà xe buýt chạy ngày hai chuyến, một chuyến trống không. Sau cơn nhồi máu cơ tim bác sĩ bảo tôi vận động nhiều hơn, nên tôi mua một chiếc xe đạp điện.
+Jetzt fahre ich jeden Tag vierzehn Kilometer zur Arbeit. Im Winter ist das hart, und zweimal bin ich auf Eis gestürzt. Mein Nachbar hält mich für verrückt, aber meine Werte sind so gut wie vor zwanzig Jahren.|Giờ mỗi ngày tôi đạp mười bốn cây số đi làm. Mùa đông thì vất vả, và hai lần tôi ngã trên băng. Hàng xóm cho là tôi điên, nhưng các chỉ số của tôi tốt như hai mươi năm trước.
+c) Nadja, 27|c) Nadja, 27 tuổi
+Einen Führerschein habe ich nie gemacht. In Hamburg braucht man ihn nicht, dachte ich. Beruflich wird das nun zum Problem: Eine Stelle als Fotografin habe ich nicht bekommen, weil ich zu den Terminen nicht selbst fahren kann.|Tôi chưa bao giờ thi bằng lái. Tôi nghĩ ở Hamburg không cần. Giờ trong nghề điều đó thành vấn đề: tôi không nhận được một chỗ làm nhiếp ảnh vì không thể tự lái đến các buổi chụp.
+Deshalb nehme ich seit März Fahrstunden, auch wenn meine Freunde aus der Umweltgruppe das nicht verstehen. Ein eigenes Auto will ich trotzdem nicht.|Vì vậy từ tháng Ba tôi học lái, dù bạn bè trong nhóm môi trường không hiểu. Nhưng tôi vẫn không muốn có ô tô riêng.
+d) Cem, 35|d) Cem, 35 tuổi
+Bei uns teilen sich fünf Familien zwei Autos. Jeder trägt sich in einen Kalender ein, und abgerechnet wird nach Kilometern. Am Anfang gab es Ärger, weil jemand den Tank immer leer zurückließ.|Chỗ chúng tôi năm gia đình dùng chung hai ô tô. Ai cũng ghi vào lịch và tính tiền theo cây số. Lúc đầu có chuyện bực mình vì có người luôn để bình xăng cạn.
+Seitdem haben wir feste Regeln, und es läuft. Das Schönste ist etwas, womit ich nicht gerechnet hatte: Aus Nachbarn, die sich nur grüßten, sind Freunde geworden.|Từ đó chúng tôi có quy định rõ ràng và mọi việc ổn. Điều đẹp nhất là điều tôi không ngờ tới: những hàng xóm chỉ chào nhau đã trở thành bạn bè.
+@q
+m|Wer hat auf das Auto aus gesundheitlichen Gründen verzichtet?|Ai bỏ ô tô vì lý do sức khỏe?|b|Mein Arzt hat mir mehr Bewegung verordnet.
+m|Wer hat durch den Verzicht neue Freunde gefunden?|Ai nhờ không có ô tô riêng mà có thêm bạn?|d|Aus Nachbarn sind Freunde geworden.
+m|Wer hat sich eher zufällig an das Leben ohne Auto gewöhnt?|Ai quen với cuộc sống không ô tô khá tình cờ?|a|dann verging Monat um Monat, und keiner vermisste etwas.
+m|Für wen hat das fehlende Auto berufliche Nachteile?|Với ai việc không lái xe gây bất lợi nghề nghiệp?|c|Eine Stelle habe ich nicht bekommen.
+m|Wer hatte bereits Unfälle?|Ai đã từng bị ngã?|b|zweimal bin ich auf Eis gestürzt.
+m|Wer benutzt gemeinsam mit anderen ein Fahrzeug?|Ai dùng chung xe với người khác?|d|teilen sich fünf Familien zwei Autos.
+m|Wer hat das gesparte Geld für eine Reise ausgegeben?|Ai dùng tiền tiết kiệm để đi du lịch?|a|Mit dem gesparten Geld waren wir drei Wochen in Norwegen.
+m|Wer lernt gerade Auto fahren?|Ai đang học lái xe?|c|nehme ich seit März Fahrstunden.
+m|Bei wem mussten anfangs Konflikte gelöst werden?|Lúc đầu ai phải giải quyết mâu thuẫn?|d|Am Anfang gab es Ärger. Seitdem haben wir feste Regeln.
+@L Sie lesen in einer Zeitschrift einen Artikel über Straßenmusik. Welche Sätze a bis h passen in die Lücken 1 bis 6? Zwei Sätze passen nicht.|Bạn đọc một bài tạp chí về nhạc đường phố. Câu nào a đến h hợp với chỗ trống 1 đến 6? Hai câu không phù hợp.|let=abcdefgh
+Konzert ohne Eintritt|Buổi hòa nhạc không cần vé
+Montagmorgen, acht Uhr, Hauptbahnhof Hannover. Lidia Moreno packt ihre Geige aus und spielt Bach. Die meisten Menschen hasten vorbei. (1) ___ Dann lässt er seine Bahn fahren und nimmt die nächste.|Sáng thứ Hai, tám giờ, ga chính Hannover. Lidia Moreno lấy đàn violin ra và chơi Bach. Phần lớn mọi người vội vã đi qua. (1) ___ Rồi ông để tàu chạy mất và đi chuyến sau.
+Moreno hat in Madrid Musik studiert und in einem Orchester gespielt. (2) ___ „Im Konzertsaal sieht man das Publikum kaum“, sagt sie. „Hier sehe ich jedes Gesicht.“|Moreno học nhạc ở Madrid và từng chơi trong dàn nhạc. (2) ___ „Trong phòng hòa nhạc hầu như không thấy khán giả“, chị nói. „Ở đây tôi thấy từng khuôn mặt.“
+Ganz frei ist sie allerdings nicht. Jede Stadt hat eigene Vorschriften. (3) ___ In Köln wiederum muss man nach zwanzig Minuten den Platz wechseln, damit die Anwohner nicht ständig dasselbe Lied hören.|Tuy nhiên chị không hoàn toàn tự do. Mỗi thành phố có quy định riêng. (3) ___ Còn ở Köln thì sau hai mươi phút phải đổi chỗ, để cư dân không phải nghe mãi một bài.
+Wie viel verdient man damit? Moreno zögert. An einem sonnigen Samstag kommen bis zu hundert Euro zusammen. (4) ___ Von der Straße allein könnte sie deshalb nicht leben, sie gibt nebenbei Unterricht.|Kiếm được bao nhiêu? Moreno ngập ngừng. Một thứ Bảy nắng đẹp có thể được đến một trăm euro. (4) ___ Vì vậy chỉ nhờ đường phố thì chị không sống nổi, chị dạy thêm.
+Schwierig ist inzwischen etwas anderes. Kaum jemand hat noch Münzen dabei. (5) ___ Seitdem halten manche ihr Handy davor und zahlen im Vorbeigehen.|Giờ khó khăn lại là chuyện khác. Hầu như chẳng ai còn mang tiền xu. (5) ___ Từ đó một số người giơ điện thoại lên và trả tiền khi đi ngang qua.
+Am meisten freut sie sich über Kinder. Sie bleiben einfach stehen, tanzen und stellen Fragen. (6) ___ Dann, sagt Moreno, spiele sie immer noch ein Stück, auch wenn der Zug nicht wartet.|Chị vui nhất với trẻ con. Chúng cứ đứng lại, nhảy múa và đặt câu hỏi. (6) ___ Khi đó, Moreno nói, chị luôn chơi thêm một bài, dù tàu không đợi.
+Sätze|Các câu
+a) An einem Regentag sind es manchmal nur vier.|a) Ngày mưa đôi khi chỉ được bốn euro.
+b) In München zum Beispiel muss man morgens vorspielen, um eine Genehmigung zu bekommen.|b) Ví dụ ở München buổi sáng phải chơi thử mới được cấp phép.
+c) Die Geige hatte sie von ihrem Großvater geerbt und später verkauft.|c) Chiếc violin chị thừa kế từ ông và sau này đã bán.
+d) Moreno hat deshalb ein kleines Schild mit einem Code aufgestellt.|d) Vì vậy Moreno đặt một tấm biển nhỏ có mã.
+e) Nur ein älterer Herr mit Aktentasche bleibt stehen.|e) Chỉ một ông lớn tuổi xách cặp dừng lại.
+f) Oft müssen die Eltern sie regelrecht wegziehen.|f) Bố mẹ thường phải kéo chúng đi.
+g) Warum steht sie dann auf der Straße?|g) Vậy sao chị lại đứng ngoài đường?
+h) Straßenmusik ist deshalb überall in Deutschland verboten.|h) Vì vậy nhạc đường phố bị cấm trên toàn nước Đức.
+@q
+m|Lücke 1|Chỗ trống 1|e|Dann lässt er seine Bahn fahren: er là ông lớn tuổi.
+m|Lücke 2|Chỗ trống 2|g|Câu hỏi được trả lời ngay sau đó: Hier sehe ich jedes Gesicht.
+m|Lücke 3|Chỗ trống 3|b|Ví dụ về quy định; câu sau nêu ví dụ khác: In Köln wiederum.
+m|Lücke 4|Chỗ trống 4|a|Đối lập với hundert Euro an einem sonnigen Samstag.
+m|Lücke 5|Chỗ trống 5|d|Không ai có tiền xu; Seitdem zahlen manche mit dem Handy.
+m|Lücke 6|Chỗ trống 6|f|sie là bọn trẻ đứng lại nghe.
+@L Sie lesen in der Zeitung einen Artikel über Nachtarbeit. Wählen Sie die richtige Lösung a, b oder c.|Bạn đọc một bài báo về làm đêm. Chọn đáp án đúng a, b hoặc c.
+Wenn die Stadt schläft|Khi thành phố ngủ
+Um halb drei nachts riecht es in der Backstube von Familie Harms nach Zimt. Bäckermeisterin Insa Harms steht hier seit sechsundzwanzig Jahren, während ihre Kundschaft träumt.|Hai rưỡi đêm, trong lò bánh của gia đình Harms thơm mùi quế. Thợ bánh cả Insa Harms đứng ở đây hai mươi sáu năm nay, trong khi khách hàng đang mơ.
+Etwa jeder zehnte Beschäftigte in Deutschland arbeitet regelmäßig in der Nacht: im Krankenhaus, im Lager, im Taxi, bei der Polizei. Ohne sie gäbe es morgens weder frische Brötchen noch saubere Büros.|Khoảng một phần mười người lao động ở Đức thường xuyên làm đêm: ở bệnh viện, kho hàng, taxi, cảnh sát. Không có họ thì buổi sáng không có bánh mì tươi lẫn văn phòng sạch.
+Der Körper gewöhnt sich daran allerdings nie ganz. „Die innere Uhr lässt sich nicht überreden“, erklärt der Schlafmediziner Jan Oltmann. Wer gegen sie lebe, habe ein höheres Risiko für Herzkrankheiten und Übergewicht.|Tuy nhiên cơ thể không bao giờ quen hẳn. „Đồng hồ bên trong không thể thuyết phục được“, bác sĩ giấc ngủ Jan Oltmann giải thích. Ai sống ngược với nó có nguy cơ cao hơn về bệnh tim và thừa cân.
+Dabei komme es weniger auf die Zahl der Nächte an als auf ihre Verteilung. Zwei Nachtschichten hintereinander seien erträglich, bei sieben brauche der Körper über eine Woche, um sich zu erholen.|Trong đó số đêm ít quan trọng hơn cách phân bố. Hai ca đêm liền thì chịu được, còn bảy ca thì cơ thể cần hơn một tuần để hồi phục.
+Insa Harms kennt die Schattenseiten. Schulaufführungen ihrer Söhne hat sie oft verpasst, im Kino schläft sie nach zehn Minuten ein. Trotzdem spricht sie von einem Geschenk: „Die Stille um drei Uhr hat sonst niemand. Da denke ich am klarsten.“|Insa Harms biết mặt trái. Chị thường lỡ các buổi diễn ở trường của con, trong rạp phim mười phút là ngủ. Dù vậy chị gọi đó là món quà: „Sự yên tĩnh lúc ba giờ không ai khác có được. Khi đó tôi suy nghĩ rõ ràng nhất.“
+Nachwuchs zu finden wird jedoch immer schwieriger. Auf ihre letzte Anzeige meldete sich ein einziger Bewerber, und der blieb vier Tage.|Nhưng tìm người trẻ ngày càng khó. Tin tuyển gần nhất của chị chỉ có một người ứng tuyển, và người đó ở lại bốn ngày.
+Deshalb hat Harms im Januar etwas gewagt, worüber Kollegen den Kopf schüttelten: Gebacken wird nun erst ab sechs Uhr, geöffnet um neun. Den Teig bereitet sie am Nachmittag vor und lässt ihn über Nacht im Kühlen reifen.|Vì vậy tháng Một chị Harms đã liều làm điều khiến đồng nghiệp lắc đầu: giờ sáu giờ mới bắt đầu nướng, chín giờ mở cửa. Chị chuẩn bị bột vào buổi chiều và để ủ lạnh qua đêm.
+Einige Stammkunden, die vor der Arbeit kamen, hat sie dadurch verloren. Andere loben, dass das Brot aromatischer schmecke. Und für die freie Stelle hat sie plötzlich elf Bewerbungen auf dem Tisch.|Vì thế chị mất một số khách quen thường đến trước giờ làm. Người khác khen bánh thơm ngon hơn. Và cho chỗ làm trống, trên bàn chị bỗng có mười một đơn ứng tuyển.
+„Nur ich selbst“, sagt sie und lacht, „wache immer noch um zwei Uhr auf.“|„Chỉ có tôi“, chị nói và cười, „vẫn thức dậy lúc hai giờ.“
+@q
+c|Was sagt der Text über Nachtarbeit in Deutschland?|Bài nói gì về làm đêm ở Đức?|Viele Bereiche hängen davon ab.;Sie nimmt stark ab.;Sie ist nur in Krankenhäusern erlaubt.|Nhiều lĩnh vực phụ thuộc vào nó.;Nó giảm mạnh.;Chỉ được phép ở bệnh viện.|Ohne sie gäbe es weder frische Brötchen noch saubere Büros.
+c|Was ist laut Herrn Oltmann entscheidend?|Theo ông Oltmann điều gì quyết định?|wie die Nachtschichten verteilt sind;wie alt die Beschäftigten sind;was man nachts isst|ca đêm được phân bố thế nào;người lao động bao nhiêu tuổi;ban đêm ăn gì|weniger auf die Zahl der Nächte als auf ihre Verteilung.
+c|Was gefällt Frau Harms an der Nacht?|Chị Harms thích gì ở ban đêm?|die Ruhe zum Nachdenken;der höhere Verdienst;die freie Zeit am Tag|sự yên tĩnh để suy nghĩ;thu nhập cao hơn;thời gian rảnh ban ngày|Die Stille um drei Uhr. Da denke ich am klarsten.
+c|Warum änderte sie die Arbeitszeiten?|Vì sao chị đổi giờ làm?|Sie fand kein Personal.;Sie wurde krank.;Die Kunden verlangten es.|Chị không tìm được nhân viên.;Chị bị bệnh.;Khách yêu cầu.|Nachwuchs zu finden wird immer schwieriger.
+c|Wie reagierten andere Bäcker zuerst?|Lúc đầu các thợ bánh khác phản ứng thế nào?|Sie waren skeptisch.;Sie machten es sofort nach.;Sie boten Hilfe an.|Họ hoài nghi.;Họ làm theo ngay.;Họ đề nghị giúp.|worüber Kollegen den Kopf schüttelten.
+c|Welche Folge hatte die Umstellung?|Việc thay đổi có hệ quả gì?|Es bewarben sich viel mehr Menschen.;Alle Stammkunden blieben.;Das Brot wurde billiger.|Nhiều người ứng tuyển hơn hẳn.;Mọi khách quen ở lại.;Bánh rẻ hơn.|hat sie plötzlich elf Bewerbungen auf dem Tisch.
+@L Sie lesen in einem Magazin Meinungen zum Thema „Soll man Fremde grundsätzlich duzen?“. Welche der Äußerungen a bis g passt zu den Überschriften 1 bis 6? Eine Äußerung passt nicht.|Bạn đọc các ý kiến về „Có nên gọi người lạ là du không?“. Ý kiến nào a đến g hợp với tiêu đề 1 đến 6? Một ý kiến không phù hợp.|let=abcdefg
+a) In unserer Firma duzen sich alle, vom Lehrling bis zur Direktorin. Mein Gehalt durfte ich trotzdem nicht mitbestimmen. Man soll sich vom netten Ton nicht täuschen lassen. Gregor, Essen|a) Ở công ty tôi ai cũng xưng du, từ thợ học việc đến nữ giám đốc. Nhưng lương của tôi thì tôi không được cùng quyết định. Đừng để giọng thân mật đánh lừa. Gregor, Essen
+b) Ich habe acht Jahre in Schweden gelebt, dort sagt man sogar zum Minister „du“. Niemand ist deswegen respektlos. Seit ich zurück bin, wirkt das „Sie“ auf mich wie eine Mauer. Heike, Lübeck|b) Tôi sống tám năm ở Thụy Điển, ở đó người ta nói „du“ cả với bộ trưởng. Không ai vì thế mà thiếu tôn trọng. Từ khi về, tiếng „Sie“ với tôi như một bức tường. Heike, Lübeck
+c) Mein erster Deutschkurs ist lange her, aber die Angst vor der falschen Anrede ist geblieben. Englischsprachige haben es gut! Eine Form weniger, und ich hätte hundert peinliche Momente gespart. Paulo, Mannheim|c) Khóa tiếng Đức đầu tiên của tôi đã lâu, nhưng nỗi sợ xưng hô sai vẫn còn. Người nói tiếng Anh sướng thật! Bớt một dạng là tôi đã tránh được trăm lần ngượng. Paulo, Mannheim
+d) Mit achtundsiebzig werde ich im Möbelhaus angesprochen, als wäre ich im Kindergarten. Ich möchte gefragt werden, bevor mich jemand duzt. Das ist doch nicht zu viel verlangt. Elfriede, Passau|d) Bảy mươi tám tuổi mà ở cửa hàng nội thất người ta nói với tôi như thể tôi ở mẫu giáo. Tôi muốn được hỏi trước khi ai đó gọi tôi là du. Thế đâu phải đòi hỏi quá. Elfriede, Passau
+e) Als Polizist bin ich froh über das „Sie“. Es schafft Distanz, gerade wenn ein Einsatz schwierig wird. Mit „Du“ wird aus einem Streit viel schneller etwas Persönliches. Marco, Halle|e) Là cảnh sát tôi mừng vì có „Sie“. Nó tạo khoảng cách, nhất là khi nhiệm vụ trở nên khó. Với „du“, tranh cãi dễ thành chuyện cá nhân hơn nhiều. Marco, Halle
+f) Unser Dorfladen verkauft jetzt auch Briefmarken. Das spart mir den Weg in die Stadt, und die Verkäuferin ist sehr hilfsbereit. Ingo, Emden|f) Cửa hàng làng tôi giờ bán cả tem. Tôi đỡ phải lên thành phố, và cô bán hàng rất sẵn lòng giúp. Ingo, Emden
+g) Meine Enkel siezen niemanden mehr, nicht einmal den Zahnarzt. Sprache verändert sich eben. In dreißig Jahren wird man das „Sie“ nur noch aus alten Filmen kennen. Lothar, Gera|g) Các cháu tôi không còn gọi ai là Sie, kể cả nha sĩ. Ngôn ngữ thay đổi mà. Ba mươi năm nữa người ta chỉ còn biết „Sie“ qua phim cũ. Lothar, Gera
+@q
+m|Die höfliche Form schützt in Konflikten|Dạng lịch sự bảo vệ ta khi có xung đột|e|Es schafft Distanz, gerade wenn ein Einsatz schwierig wird.
+m|Eine Regel mehr, die das Leben schwer macht|Thêm một quy tắc làm khó cuộc sống|c|Eine Form weniger, und ich hätte hundert peinliche Momente gespart.
+m|Die Form wird von selbst verschwinden|Dạng này sẽ tự biến mất|g|In dreißig Jahren nur noch aus alten Filmen.
+m|Erst fragen, dann duzen|Hỏi trước rồi mới xưng du|d|Ich möchte gefragt werden, bevor mich jemand duzt.
+m|Nähe in Worten bedeutet noch keine Gleichheit|Thân mật trong lời nói chưa phải là bình đẳng|a|Mein Gehalt durfte ich trotzdem nicht mitbestimmen.
+m|Andere Länder zeigen, dass es ohne geht|Nước khác cho thấy không cần nó cũng được|b|dort sagt man sogar zum Minister „du“. Niemand ist respektlos.
+@L Sie möchten in der Stadtbibliothek ein Konto eröffnen und lesen die Benutzungsordnung. Welche der Überschriften a bis g passen zu den Paragrafen 1 bis 3? Vier Überschriften werden nicht gebraucht.|Bạn muốn mở tài khoản ở thư viện thành phố và đọc quy định sử dụng. Tiêu đề nào a đến g hợp với điều 1 đến 3? Bốn tiêu đề không dùng đến.|let=abcdefg
+Überschriften|Các tiêu đề
+a) Anmeldung und Ausweis|a) Đăng ký và thẻ
+b) Beschädigung und Verlust|b) Hư hỏng và mất mát
+c) Benutzung der Computerplätze|c) Sử dụng máy tính
+d) Verhalten in den Lesesälen|d) Ứng xử trong phòng đọc
+e) Leihfristen und Verlängerung|e) Thời hạn mượn và gia hạn
+f) Öffnungszeiten an Feiertagen|f) Giờ mở cửa ngày lễ
+g) Kopien und Urheberrecht|g) Sao chép và bản quyền
+§ 1|§ 1
+Bücher werden für vier Wochen, Filme und Spiele für zwei Wochen ausgegeben. Sofern keine Vorbestellung vorliegt, kann dieser Zeitraum höchstens zweimal ausgedehnt werden, auch telefonisch oder online. Bei verspäteter Rückgabe entstehen Gebühren.|Sách được cho mượn bốn tuần, phim và trò chơi hai tuần. Nếu không có người đặt trước, thời gian này có thể kéo dài tối đa hai lần, cả qua điện thoại hoặc trực tuyến. Trả muộn sẽ phát sinh phí.
+§ 2|§ 2
+Die Medien sind sorgfältig zu behandeln. Mängel sind bereits bei der Ausleihe zu melden. Wer ein Medium nicht oder nur in unbrauchbarem Zustand zurückgibt, hat die Kosten der Neubeschaffung zu tragen. Eigene Reparaturen sind nicht gestattet.|Tài liệu phải được giữ gìn cẩn thận. Lỗi phải báo ngay khi mượn. Ai không trả hoặc trả trong tình trạng không dùng được phải chịu chi phí mua mới. Không được tự sửa.
+§ 3|§ 3
+Gespräche sind auf ein Minimum zu beschränken, Mobiltelefone lautlos zu stellen. Speisen und offene Getränke dürfen nicht mitgebracht werden. Den Anweisungen des Personals ist Folge zu leisten.|Hạn chế nói chuyện đến mức tối thiểu, để điện thoại im lặng. Không được mang đồ ăn và đồ uống mở nắp. Phải làm theo hướng dẫn của nhân viên.
+@q
+m|§ 1|§ 1|e|für vier Wochen, dieser Zeitraum kann ausgedehnt werden.
+m|§ 2|§ 2|b|nicht oder nur in unbrauchbarem Zustand zurückgibt.
+m|§ 3|§ 3|d|Gespräche, Telefone, Speisen: cách ứng xử trong phòng đọc.
+@H Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben.|Bạn nghe năm đoạn hội thoại và phát biểu, mỗi đoạn một lần. Mỗi đoạn có hai câu hỏi.|1
+@a
+M: Frau Nowak, die Wohnung nimmt Ihnen jemand ab?|Chị Nowak, có ai nhận lại căn hộ của chị chưa?
+F: Ja, ein junges Paar. Die beiden würden sogar die Küche übernehmen. Ich müsste dann nur noch die Wände streichen.|Rồi, một cặp trẻ. Họ còn nhận cả bếp. Vậy tôi chỉ phải sơn lại tường.
+M: Das können Sie sich sparen. Im Sommer wird ohnehin das ganze Haus renoviert.|Chị khỏi cần. Đằng nào mùa hè cả tòa nhà cũng được cải tạo.
+F: Wunderbar! Könnten Sie mir das bitte schriftlich geben? Bei meinem letzten Umzug gab es deswegen großen Ärger.|Tuyệt quá! Ông ghi bằng văn bản cho tôi được không? Lần chuyển nhà trước vì chuyện này mà rắc rối to.
+@a
+F: Guten Morgen, liebe Reisende. Hier spricht Ihre Zugchefin. Wie Sie bemerkt haben, stehen wir seit zwanzig Minuten. Grund ist diesmal nicht die Technik, sondern ein Schwan, der es sich auf den Gleisen bequem gemacht hat.|Chào buổi sáng quý khách. Trưởng tàu xin thông báo. Như quý vị nhận thấy, chúng ta đứng yên hai mươi phút rồi. Lần này lý do không phải kỹ thuật mà là một con thiên nga nằm thoải mái trên đường ray.
+F: Die Feuerwehr ist unterwegs. Ihre Anschlüsse in Frankfurt werden Sie vermutlich verpassen. Bitte steigen Sie dort nicht am Gleis um, sondern gehen Sie zuerst zum Informationsschalter in der Halle. Dort liegen neue Fahrpläne bereit.|Cứu hỏa đang đến. Có lẽ quý vị sẽ lỡ các chuyến nối ở Frankfurt. Ở đó xin đừng chuyển tàu ngay tại đường ray mà hãy đến quầy thông tin ở sảnh trước. Ở đó có sẵn lịch tàu mới.
+@a
+M: Wie findest du eigentlich den neuen Trainer?|Em thấy huấn luyện viên mới thế nào?
+F: Streng! Nach der ersten Stunde wollte ich kündigen. Ich konnte zwei Tage lang keine Treppen steigen.|Nghiêm khắc! Sau buổi đầu em muốn hủy. Hai ngày liền em không leo nổi cầu thang.
+M: Und jetzt?|Còn bây giờ?
+F: Jetzt habe ich zum ersten Mal seit Jahren keine Rückenschmerzen mehr. Er erklärt genau, wozu eine Übung gut ist. Das hat der alte nie gemacht.|Giờ lần đầu sau nhiều năm em không còn đau lưng. Anh ấy giải thích rõ bài tập có ích gì. Người cũ chưa bao giờ làm thế.
+M: Dann komme ich nächste Woche einmal mit. Eine Probestunde ist ja kostenlos.|Vậy tuần sau anh đi cùng một lần. Buổi thử miễn phí mà.
+@a
+F: Achtung, eine Mitteilung der Stadtwerke. In den Stadtteilen Nord und Hafen ist das Trinkwasser nach einem Rohrbruch vorübergehend verunreinigt. Kochen Sie das Wasser mindestens drei Minuten ab, bevor Sie es trinken oder damit Gemüse waschen.|Chú ý, thông báo của công ty cấp nước. Ở các khu Nord và Hafen, nước uống tạm thời bị nhiễm bẩn sau khi vỡ ống. Hãy đun sôi nước ít nhất ba phút trước khi uống hoặc rửa rau.
+F: Duschen und Wäschewaschen sind unbedenklich. Neue Informationen gibt es stündlich hier im Programm. Bitte wählen Sie nicht den Notruf, die Leitungen werden für Notfälle gebraucht.|Tắm và giặt đồ không có gì đáng lo. Thông tin mới được phát mỗi giờ trên chương trình này. Xin đừng gọi số khẩn cấp, đường dây cần cho trường hợp cấp cứu.
+@a
+M: Carla, hast du den Vertrag für die Bandproben unterschrieben?|Carla, em ký hợp đồng thuê phòng tập nhạc chưa?
+F: Noch nicht. Mir ist aufgefallen, dass wir den Raum für zwei Jahre mieten müssten. Das ist mir zu lang.|Chưa. Em nhận ra là mình phải thuê phòng hai năm. Với em thế là quá lâu.
+M: Stimmt, das hatte ich überlesen. Der Preis ist aber wirklich gut.|Đúng, anh đọc sót. Nhưng giá thì thật sự tốt.
+F: Schon. Ich rufe den Vermieter an und schlage erst einmal sechs Monate vor. Wenn er ablehnt, proben wir eben weiter in der Garage deiner Eltern.|Vâng. Em sẽ gọi chủ nhà và đề nghị trước mắt sáu tháng. Nếu ông ấy từ chối thì mình cứ tập tiếp trong gara của bố mẹ anh.
+@q
+t|Frau Nowak muss die Wohnung vor dem Auszug streichen.|Chị Nowak phải sơn căn hộ trước khi dọn đi.|F|Das können Sie sich sparen.
+c|Worum bittet Frau Nowak?|Chị Nowak xin điều gì?|um eine schriftliche Bestätigung;um mehr Zeit;um einen neuen Mieter|xác nhận bằng văn bản;thêm thời gian;người thuê mới|Könnten Sie mir das bitte schriftlich geben?
+t|Der Zug steht wegen eines technischen Defekts.|Tàu dừng vì lỗi kỹ thuật.|F|nicht die Technik, sondern ein Schwan.
+c|Was sollen die Reisenden in Frankfurt tun?|Hành khách nên làm gì ở Frankfurt?|zuerst zur Information gehen;direkt am Gleis umsteigen;im Zug sitzen bleiben|đến quầy thông tin trước;chuyển tàu ngay tại đường ray;ngồi lại trên tàu|gehen Sie zuerst zum Informationsschalter.
+t|Die Frau ist inzwischen mit dem Trainer zufrieden.|Giờ người phụ nữ hài lòng với huấn luyện viên.|R|keine Rückenschmerzen mehr. Er erklärt genau.
+c|Was hat der Mann vor?|Người đàn ông định làm gì?|das Training auszuprobieren;selbst Trainer zu werden;den Vertrag zu kündigen|tập thử;tự làm huấn luyện viên;hủy hợp đồng|Dann komme ich nächste Woche einmal mit.
+t|Mit dem Wasser darf man sich trotzdem duschen.|Dù vậy vẫn được tắm bằng nước này.|R|Duschen und Wäschewaschen sind unbedenklich.
+c|Wo erfährt man Neues?|Biết tin mới ở đâu?|im Radio;unter der Notrufnummer;im Rathaus|trên đài;ở số khẩn cấp;ở tòa thị chính|Neue Informationen gibt es stündlich hier im Programm.
+t|Carla stört vor allem der hohe Preis.|Carla khó chịu nhất vì giá cao.|F|für zwei Jahre mieten. Das ist mir zu lang.
+c|Was will Carla dem Vermieter vorschlagen?|Carla muốn đề nghị gì với chủ nhà?|eine kürzere Mietzeit;einen niedrigeren Preis;einen größeren Raum|thời gian thuê ngắn hơn;giá thấp hơn;phòng rộng hơn|schlage erst einmal sechs Monate vor.
+@H Sie hören im Radio ein Interview mit einem Wissenschaftler. Sie hören den Text zweimal. Wählen Sie die richtige Lösung a, b oder c.|Bạn nghe phỏng vấn một nhà khoa học trên đài, hai lần. Chọn đáp án đúng a, b hoặc c.|2
+@a
+F: Herr Doktor Paulsen, Sie untersuchen, warum Menschen lügen. Haben Sie heute schon gelogen?|Tiến sĩ Paulsen, ông nghiên cứu vì sao con người nói dối. Hôm nay ông đã nói dối chưa?
+M: Selbstverständlich. Meine Nachbarin hat gefragt, ob mir ihr Kuchen geschmeckt hat. Solche Lügen halten eine Gesellschaft zusammen.|Tất nhiên. Bà hàng xóm hỏi bánh của bà có ngon không. Những lời nói dối như thế gắn kết xã hội.
+F: Wie oft lügt man am Tag? Man liest von zweihundert Mal.|Mỗi ngày người ta nói dối bao nhiêu lần? Người ta đọc thấy hai trăm lần.
+M: Diese Zahl ist selbst eine Lüge! In Studien, bei denen Menschen Tagebuch führen, sind es durchschnittlich ein bis zwei. Die meisten sind an vielen Tagen völlig ehrlich, und eine kleine Gruppe lügt dafür ständig.|Chính con số đó là lời nói dối! Trong các nghiên cứu mà người ta ghi nhật ký thì trung bình một đến hai lần. Phần lớn nhiều ngày hoàn toàn trung thực, còn một nhóm nhỏ thì nói dối liên tục.
+F: Kann man Lügner am Blick erkennen?|Có nhận ra kẻ nói dối qua ánh mắt không?
+M: Leider nein. Das glauben sogar viele Polizisten. In Versuchen lagen sie kaum öfter richtig, als wenn sie eine Münze geworfen hätten. Hilfreicher ist es, nach Einzelheiten zu fragen. Wer lügt, erzählt meist wenig und vermeidet Dinge, die man überprüfen kann.|Tiếc là không. Đến nhiều cảnh sát cũng tin thế. Trong thí nghiệm họ đúng hầu như không nhiều hơn tung đồng xu. Hữu ích hơn là hỏi chi tiết. Kẻ nói dối thường kể ít và tránh những điều kiểm tra được.
+F: Ab wann lügen Kinder?|Trẻ em nói dối từ khi nào?
+M: Mit etwa drei Jahren. Eltern erschrecken dann, dabei ist es ein Zeichen geistiger Reife. Das Kind hat verstanden, dass andere nicht wissen, was es selbst weiß.|Khoảng ba tuổi. Bố mẹ khi đó hoảng hốt, trong khi đó là dấu hiệu trưởng thành về trí tuệ. Đứa trẻ đã hiểu rằng người khác không biết điều nó biết.
+F: Lügen wir im Internet mehr?|Trên mạng ta có nói dối nhiều hơn không?
+M: Überraschenderweise weniger, zumindest schriftlich. Eine E-Mail bleibt schließlich gespeichert. Am meisten wird am Telefon gelogen.|Ngạc nhiên là ít hơn, ít nhất là khi viết. Email rốt cuộc vẫn được lưu lại. Người ta nói dối nhiều nhất qua điện thoại.
+F: Was hat die Forschung bei Ihnen persönlich verändert?|Nghiên cứu đã thay đổi gì ở cá nhân ông?
+M: Ich stelle weniger Fragen, auf die ich nur eine höfliche Antwort bekommen kann. Wenn ich die Wahrheit hören will, frage ich: „Was könnte ich besser machen?“|Tôi ít đặt những câu hỏi mà chỉ có thể nhận câu trả lời lịch sự. Khi muốn nghe sự thật tôi hỏi: „Tôi có thể làm gì tốt hơn?“
+@q
+c|Was hält Herr Paulsen von kleinen höflichen Lügen?|Ông Paulsen nghĩ gì về những lời nói dối nhỏ lịch sự?|Sie sind nützlich.;Sie sind gefährlich.;Sie sind überflüssig.|Chúng có ích.;Chúng nguy hiểm.;Chúng thừa thãi.|Solche Lügen halten eine Gesellschaft zusammen.
+c|Was zeigen die Tagebuchstudien?|Các nghiên cứu qua nhật ký cho thấy gì?|Wenige Menschen lügen sehr viel.;Jeder lügt gleich oft.;Man lügt zweihundert Mal am Tag.|Ít người nói dối rất nhiều.;Ai cũng nói dối như nhau.;Mỗi ngày nói dối hai trăm lần.|eine kleine Gruppe lügt ständig.
+c|Woran erkennt man eine Lüge am ehesten?|Dễ nhận ra lời nói dối nhất nhờ điều gì?|an fehlenden Details;am Blick;an der Stimme|thiếu chi tiết;ánh mắt;giọng nói|Wer lügt, erzählt meist wenig.
+c|Was bedeutet es, wenn ein kleines Kind lügt?|Trẻ nhỏ nói dối có nghĩa là gì?|Es entwickelt sich geistig.;Es hat Angst vor den Eltern.;Es wurde schlecht erzogen.|Trí tuệ đang phát triển.;Nó sợ bố mẹ.;Nó bị dạy dỗ kém.|ein Zeichen geistiger Reife.
+c|Wo wird am häufigsten gelogen?|Người ta nói dối nhiều nhất ở đâu?|am Telefon;in E-Mails;in sozialen Netzwerken|qua điện thoại;trong email;trên mạng xã hội|Am meisten wird am Telefon gelogen.
+c|Was macht Herr Paulsen heute anders?|Giờ ông Paulsen làm khác điều gì?|Er formuliert seine Fragen anders.;Er lügt überhaupt nicht mehr.;Er misstraut seinen Nachbarn.|Ông đặt câu hỏi theo cách khác.;Ông không còn nói dối nữa.;Ông nghi ngờ hàng xóm.|frage ich: Was könnte ich besser machen?
+@H Sie hören im Radio ein Gespräch mit mehreren Personen über das Thema „Leben im Mehrgenerationenhaus“. Sie hören den Text einmal. Wer sagt das?|Bạn nghe trên đài một cuộc trò chuyện nhiều người về „sống trong nhà nhiều thế hệ“, một lần. Ai nói điều đó?|1
+@opt
+Moderator|người dẫn chương trình
+Frau Albrecht, Bewohnerin|bà Albrecht, cư dân
+Herr Franke, Architekt|ông Franke, kiến trúc sư
+@a
+N: Alt und Jung unter einem Dach, und das ganz ohne Verwandtschaft: Rund fünfhundert solche Häuser werden in Deutschland inzwischen staatlich gefördert. Bei mir im Studio sind die Bewohnerin Marlies Albrecht und der Architekt Simon Franke. Frau Albrecht, was hat Sie überzeugt?|Già trẻ dưới một mái nhà mà không hề họ hàng: ở Đức nay khoảng năm trăm nhà như vậy được nhà nước tài trợ. Trong phòng thu có cư dân Marlies Albrecht và kiến trúc sư Simon Franke. Bà Albrecht, điều gì thuyết phục bà?
+F: Nach meiner Pensionierung war es mir zu still. Jetzt klopft morgens der kleine Emil und will Pfannkuchen. Dafür repariert sein Vater mein Fahrrad. Man muss allerdings Nein sagen können, das habe ich erst lernen müssen.|Sau khi nghỉ hưu tôi thấy quá yên ắng. Giờ sáng nào cậu bé Emil cũng gõ cửa đòi bánh kếp. Bù lại bố cháu sửa xe đạp cho tôi. Nhưng phải biết nói không, điều đó tôi phải học mới được.
+M: Genau darum geht es beim Planen. Ein gutes Haus braucht Orte, an denen man sich begegnet, und Türen, die man schließen kann. In meinen ersten Projekten waren die Gemeinschaftsräume zu groß, die standen dann leer.|Chính đó là điều cốt lõi khi thiết kế. Một ngôi nhà tốt cần nơi để gặp gỡ và những cánh cửa có thể đóng lại. Trong các dự án đầu của tôi phòng chung quá lớn, rồi bỏ trống.
+N: Kritiker sagen, das sei nur etwas für gut verdienende Akademiker.|Người phê bình nói đó chỉ dành cho trí thức thu nhập cao.
+M: Das war anfangs tatsächlich so. Inzwischen bauen auch Genossenschaften, dort sind die Mieten niedriger als im Neubau nebenan. Schwieriger als das Geld finde ich die Zeit: Von der ersten Idee bis zum Einzug vergehen oft fünf Jahre.|Lúc đầu đúng là vậy. Nay các hợp tác xã nhà ở cũng xây, tiền thuê ở đó thấp hơn nhà mới bên cạnh. Tôi thấy khó hơn tiền là thời gian: từ ý tưởng đầu tiên đến khi dọn vào thường mất năm năm.
+F: In dieser Zeit sind bei uns drei Familien wieder abgesprungen. Die anderen kannten sich danach aber so gut, dass es kaum noch Überraschungen gab.|Trong thời gian đó chỗ chúng tôi ba gia đình đã rút lui. Nhưng những người còn lại sau đó hiểu nhau đến mức hầu như không còn bất ngờ.
+N: Was passiert, wenn jemand schwer krank wird?|Chuyện gì xảy ra khi ai đó ốm nặng?
+F: Wir kaufen ein, wir kochen, wir sitzen am Bett. Aber wir ersetzen keinen Pflegedienst, das steht ausdrücklich in unserem Vertrag.|Chúng tôi đi chợ, nấu ăn, ngồi bên giường. Nhưng chúng tôi không thay thế dịch vụ điều dưỡng, điều đó ghi rõ trong hợp đồng.
+N: Der Bedarf wird jedenfalls wachsen: Schon jetzt lebt fast jeder dritte ältere Mensch in Deutschland allein.|Dù sao nhu cầu sẽ tăng: ngay bây giờ gần một phần ba người lớn tuổi ở Đức sống một mình.
+@q
+m|Der Staat unterstützt diese Wohnform finanziell.|Nhà nước hỗ trợ tài chính cho hình thức này.|a|Rund fünfhundert solche Häuser werden staatlich gefördert.
+m|Man muss lernen, Grenzen zu setzen.|Phải học cách đặt ra giới hạn.|b|Man muss Nein sagen können, das habe ich erst lernen müssen.
+m|Zu große Gemeinschaftsräume werden nicht genutzt.|Phòng chung quá lớn không được dùng.|c|waren die Gemeinschaftsräume zu groß, die standen dann leer.
+m|Die lange Planung ist ein größeres Hindernis als die Kosten.|Việc lập kế hoạch lâu là trở ngại lớn hơn chi phí.|c|Schwieriger als das Geld finde ich die Zeit.
+m|Bei der Pflege hat die Gemeinschaft klare Grenzen festgelegt.|Về chăm sóc, cộng đồng đã quy định giới hạn rõ.|b|wir ersetzen keinen Pflegedienst, das steht in unserem Vertrag.
+m|Viele alte Menschen wohnen heute ohne andere Personen.|Nhiều người già ngày nay sống không có ai khác.|a|lebt fast jeder dritte ältere Mensch allein.
+@H Sie hören einen kurzen Vortrag. Die Rednerin spricht über „Die Geschichte des Fahrrads“. Sie hören den Text zweimal. Wählen Sie die richtige Lösung a, b oder c.|Bạn nghe một bài nói ngắn về „Lịch sử xe đạp“, hai lần. Chọn đáp án đúng a, b hoặc c.|2
+@a
+F: Liebe Gäste, schön, dass Sie trotz des Regens so zahlreich gekommen sind. Ich heiße Wiebke Janssen und leite dieses Museum, seit mein Vater es mir vor acht Jahren übergeben hat.|Kính thưa quý khách, thật vui vì quý vị đến đông dù trời mưa. Tôi tên Wiebke Janssen, điều hành bảo tàng này từ khi cha giao lại cho tôi tám năm trước.
+F: Unsere Geschichte beginnt 1817 in Mannheim. Karl Drais fuhr mit einer Laufmaschine aus Holz dreizehn Kilometer in weniger als einer Stunde, schneller als die Postkutsche. Pedale hatte sie noch keine, man stieß sich mit den Füßen ab.|Câu chuyện bắt đầu năm 1817 ở Mannheim. Karl Drais đi mười ba cây số trên một chiếc máy chạy bằng gỗ trong chưa đầy một giờ, nhanh hơn xe ngựa bưu điện. Nó chưa có bàn đạp, người ta lấy chân đẩy.
+F: Den Durchbruch brachte das nicht. Viele Städte verboten die Fahrt auf Gehwegen, und auf den schlechten Straßen kam man kaum voran.|Nó chưa mang lại đột phá. Nhiều thành phố cấm chạy trên vỉa hè, còn trên những con đường xấu thì hầu như không đi được.
+F: Um 1870 wurde das Hochrad Mode. Es war schnell, aber lebensgefährlich, denn der Fahrer saß anderthalb Meter über dem Boden. Es blieb ein Spielzeug für mutige, reiche junge Männer.|Khoảng năm 1870 xe đạp bánh cao trở thành mốt. Nó nhanh nhưng nguy hiểm chết người, vì người lái ngồi cách mặt đất một mét rưỡi. Nó vẫn chỉ là món đồ chơi của những chàng trai trẻ giàu và gan dạ.
+F: Erst das niedrige Rad mit Kette und Luftreifen veränderte die Gesellschaft, vor allem das Leben der Frauen. Plötzlich konnten sie allein in den Nachbarort fahren. Ärzte warnten ernsthaft vor einem krankhaften „Fahrradgesicht“, wahrscheinlich eher aus Sorge um die alte Ordnung.|Chỉ chiếc xe thấp có xích và lốp hơi mới làm thay đổi xã hội, nhất là cuộc sống phụ nữ. Bỗng nhiên họ có thể một mình đi sang làng bên. Các bác sĩ nghiêm túc cảnh báo về „khuôn mặt xe đạp“ bệnh hoạn, có lẽ vì lo cho trật tự cũ thì đúng hơn.
+F: Nach dem Zweiten Weltkrieg galt das Rad als Verkehrsmittel der Armen. Wer es sich leisten konnte, kaufte ein Auto. Eine Wende kam mit der Ölkrise 1973, als an vier Sonntagen niemand Auto fahren durfte.|Sau Thế chiến thứ hai xe đạp bị coi là phương tiện của người nghèo. Ai có khả năng thì mua ô tô. Bước ngoặt đến với khủng hoảng dầu mỏ năm 1973, khi bốn ngày Chủ nhật không ai được lái ô tô.
+F: Und heute? Mehr als die Hälfte der verkauften Räder hat inzwischen einen Motor. Manche nennen das Betrug. Ich sehe es anders: Dadurch fahren Menschen wieder, die längst aufgehört hatten.|Còn hôm nay? Hơn một nửa số xe bán ra nay có động cơ. Có người gọi đó là gian lận. Tôi nhìn khác: nhờ đó những người đã bỏ từ lâu lại đạp xe.
+F: Bevor Sie sich umsehen, noch eine Bitte: Die Räder im Erdgeschoss dürfen Sie nicht berühren, im Hof dagegen steht ein Hochrad zum Ausprobieren. Den Helm bekommen Sie von mir, den Mut müssen Sie selbst mitbringen.|Trước khi quý vị tham quan, xin nhờ một điều: không được chạm vào xe ở tầng trệt, còn ngoài sân có một chiếc xe bánh cao để thử. Mũ bảo hiểm tôi cho mượn, lòng can đảm quý vị phải tự mang theo.
+@q
+c|Seit wann leitet Frau Janssen das Museum?|Bà Janssen điều hành bảo tàng từ khi nào?|seit ihr Vater es ihr übergeben hat;seit sie es gekauft hat;seit der Eröffnung|từ khi cha giao lại;từ khi bà mua;từ khi khai trương|seit mein Vater es mir vor acht Jahren übergeben hat.
+c|Was war an der Maschine von Karl Drais besonders?|Chiếc máy của Karl Drais có gì đặc biệt?|Man bewegte sie mit den Füßen am Boden.;Sie war langsamer als eine Kutsche.;Sie hatte Pedale aus Holz.|Người ta đẩy bằng chân trên mặt đất.;Chậm hơn xe ngựa.;Có bàn đạp gỗ.|man stieß sich mit den Füßen ab.
+c|Warum setzte sie sich nicht durch?|Vì sao nó không phổ biến?|Es gab Verbote und schlechte Straßen.;Sie war viel zu teuer.;Drais verkaufte sie nicht.|Có lệnh cấm và đường xấu.;Nó quá đắt.;Drais không bán.|Viele Städte verboten die Fahrt, auf den schlechten Straßen kam man kaum voran.
+c|Wer fuhr vor allem Hochrad?|Ai chủ yếu đi xe bánh cao?|junge Männer mit Geld;Frauen aus der Stadt;Postboten|đàn ông trẻ có tiền;phụ nữ thành thị;người đưa thư|ein Spielzeug für mutige, reiche junge Männer.
+c|Was bedeutete das moderne Rad für Frauen?|Chiếc xe hiện đại có ý nghĩa gì với phụ nữ?|mehr Freiheit;neue Krankheiten;bessere Berufe|nhiều tự do hơn;bệnh mới;nghề tốt hơn|Plötzlich konnten sie allein in den Nachbarort fahren.
+c|Was geschah 1973?|Năm 1973 chuyện gì xảy ra?|Autofahren war an einigen Tagen verboten.;Räder wurden teurer.;Das Museum wurde eröffnet.|Vài ngày cấm lái ô tô.;Xe đạp đắt hơn.;Bảo tàng khai trương.|als an vier Sonntagen niemand Auto fahren durfte.
+c|Wie denkt Frau Janssen über Räder mit Motor?|Bà Janssen nghĩ gì về xe đạp có động cơ?|Sie findet sie gut.;Sie hält sie für Betrug.;Sie findet sie gefährlich.|Bà thấy chúng tốt.;Bà coi là gian lận.;Bà thấy nguy hiểm.|Dadurch fahren Menschen wieder, die längst aufgehört hatten.
+c|Was ist im Hof möglich?|Ngoài sân có thể làm gì?|ein altes Rad zu testen;Räder zu kaufen;Helme zu bemalen|thử một chiếc xe cổ;mua xe;vẽ lên mũ bảo hiểm|im Hof steht ein Hochrad zum Ausprobieren.
+@S Forumsbeitrag|Sie schreiben einen Forumsbeitrag zum Thema „Onlineunterricht statt Klassenzimmer“. Schreiben Sie circa 150 Wörter. Denken Sie an eine Einleitung und einen Schluss.|Bạn viết bài diễn đàn về „Học trực tuyến thay cho lớp học“, khoảng 150 từ. Nhớ có mở bài và kết bài.|140|180
+@pt
+Äußern Sie Ihre Meinung zum Onlineunterricht.|Nêu ý kiến về việc học trực tuyến.
+Nennen Sie Gründe, warum Onlineunterricht beliebt ist.|Nêu lý do vì sao học trực tuyến được ưa thích.
+Nennen Sie andere Möglichkeiten, flexibel zu lernen.|Nêu các cách khác để học linh hoạt.
+Nennen Sie Vorteile dieser Möglichkeiten.|Nêu ưu điểm của các cách đó.
+@s
+Vor zwei Jahren habe ich einen Sprachkurs komplett am Bildschirm gemacht. Seitdem denke ich, dass Onlineunterricht eine gute Ergänzung ist, das Klassenzimmer aber nicht ersetzen kann.|Hai năm trước tôi học trọn một khóa tiếng qua màn hình. Từ đó tôi nghĩ học trực tuyến là bổ sung tốt nhưng không thể thay lớp học.
+Es ist leicht zu verstehen, warum diese Form so beliebt ist. Man spart den Weg, kann von überall teilnehmen und findet auch dann einen Kurs, wenn man in einem kleinen Dorf wohnt. Für Eltern und Berufstätige ist das ideal. Mir fehlte allerdings der Kontakt zu den anderen, und nach einer Stunde konnte ich mich kaum noch konzentrieren.|Dễ hiểu vì sao hình thức này được ưa thích. Ta đỡ phải đi lại, có thể tham gia từ mọi nơi và tìm được khóa học cả khi sống ở làng nhỏ. Với phụ huynh và người đi làm thì lý tưởng. Tuy nhiên tôi thiếu tiếp xúc với người khác, và sau một tiếng tôi hầu như không tập trung nổi.
+Es gibt aber andere flexible Wege. Viele Schulen bieten gemischte Kurse an, bei denen man sich nur einmal pro Woche trifft. Außerdem könnte man mit einem Tandempartner in einem Café lernen.|Nhưng có những cách linh hoạt khác. Nhiều trường có khóa kết hợp, mỗi tuần chỉ gặp một lần. Ngoài ra có thể học với bạn trao đổi ngôn ngữ ở quán cà phê.
+Dabei verbindet man das Beste aus beiden Welten: Man teilt sich die Zeit selbst ein und spricht trotzdem mit echten Menschen. Genau das motiviert mich am meisten.|Như vậy ta kết hợp điều tốt nhất của cả hai: tự sắp xếp thời gian mà vẫn nói chuyện với người thật. Chính điều đó tạo động lực cho tôi nhất.
+@S Nachricht an den Vermieter|In Ihrem Haus wird seit drei Wochen gebaut. Der Lärm beginnt schon um sechs Uhr, und oft gibt es kein warmes Wasser. Schreiben Sie eine Nachricht an Ihren Vermieter, Herrn Dreyer. Schreiben Sie circa 100 Wörter. Vergessen Sie nicht Anrede und Gruß.|Nhà bạn đang sửa chữa từ ba tuần nay. Tiếng ồn bắt đầu từ sáu giờ và thường không có nước nóng. Viết tin nhắn cho chủ nhà, ông Dreyer, khoảng 100 từ. Đừng quên lời chào đầu và cuối.|90|125
+@pt
+Beschreiben Sie das Problem.|Miêu tả vấn đề.
+Zeigen Sie Verständnis für die Bauarbeiten.|Bày tỏ sự thông cảm với việc sửa chữa.
+Erklären Sie die Folgen für Ihren Alltag.|Giải thích hậu quả với cuộc sống hằng ngày của bạn.
+Machen Sie einen Vorschlag zur Lösung.|Đề nghị cách giải quyết.
+@s
+Sehr geehrter Herr Dreyer,|Kính gửi ông Dreyer,
+seit drei Wochen werden in unserem Haus die Bäder saniert. Die Arbeiten beginnen jeden Morgen schon um sechs Uhr, und an vier Tagen gab es bis zum Abend kein warmes Wasser.|ba tuần nay các phòng tắm trong tòa nhà được cải tạo. Công việc bắt đầu từ sáu giờ mỗi sáng, và có bốn ngày đến tối vẫn không có nước nóng.
+Ich verstehe durchaus, dass die Sanierung notwendig ist, und freue mich auf das neue Bad.|Tôi hoàn toàn hiểu việc cải tạo là cần thiết và mong chờ phòng tắm mới.
+Da ich jedoch oft nachts arbeite, kann ich zurzeit kaum schlafen. Inzwischen wirkt sich das auch auf meine Arbeit aus.|Tuy nhiên vì tôi hay làm đêm nên hiện hầu như không ngủ được. Giờ điều đó ảnh hưởng cả đến công việc của tôi.
+Könnten Sie mit der Baufirma vereinbaren, dass laute Arbeiten erst ab acht Uhr stattfinden? Außerdem wäre es hilfreich, wenn wir einen Tag vorher erfahren würden, wann das Wasser abgestellt wird.|Ông có thể thỏa thuận với công ty xây dựng để việc gây ồn chỉ bắt đầu từ tám giờ không? Ngoài ra sẽ rất có ích nếu chúng tôi được biết trước một ngày khi nào cắt nước.
+Mit freundlichen Grüßen|Trân trọng
+Lan Tran|Lan Trần
+@P Teil 1: Vortrag halten|Thuyết trình khoảng 4 phút. Có mở đầu, thân bài và kết. Sau đó trả lời câu hỏi của người cùng thi.|Möglichkeiten, sich fit zu halten|Các cách giữ sức khỏe
+Beschreiben Sie mehrere Möglichkeiten, zum Beispiel Sport im Verein oder Bewegung im Alltag.|Miêu tả nhiều cách, ví dụ thể thao trong câu lạc bộ hoặc vận động hằng ngày.
+Beschreiben Sie eine Möglichkeit genauer.|Miêu tả kỹ hơn một cách.
+Nennen Sie Vor- und Nachteile und bewerten Sie diese.|Nêu và đánh giá ưu, nhược điểm.
+Beantworten Sie am Ende Fragen zu Ihrem Vortrag.|Cuối cùng trả lời câu hỏi về bài nói.
+@s
+Guten Tag, ich spreche heute darüber, wie man sich fit halten kann. Mein Vortrag hat drei Teile: verschiedene Möglichkeiten, ein Beispiel und meine Bewertung. Man kann einem Verein beitreten, ein Fitnessstudio besuchen oder sich einfach im Alltag mehr bewegen. Auf die letzte Möglichkeit möchte ich genauer eingehen. Ich steige zum Beispiel immer eine Haltestelle früher aus und nehme grundsätzlich die Treppe. Dafür spricht, dass es nichts kostet und keine zusätzliche Zeit braucht. Ein Nachteil ist, dass man dabei allein ist und die Muskeln kaum trainiert. Meiner Ansicht nach ist es trotzdem der beste Anfang für alle, die lange keinen Sport gemacht haben. Damit bin ich am Ende. Gern beantworte ich Ihre Fragen.|Xin chào, hôm nay tôi nói về cách giữ sức khỏe. Bài có ba phần: các khả năng, một ví dụ và đánh giá của tôi. Có thể vào câu lạc bộ, đến phòng tập hoặc đơn giản là vận động nhiều hơn mỗi ngày. Tôi muốn đi sâu vào khả năng cuối. Ví dụ tôi luôn xuống xe sớm một trạm và luôn đi cầu thang bộ. Điều ủng hộ là không tốn tiền và không cần thêm thời gian. Nhược điểm là ta làm một mình và cơ bắp hầu như không được luyện. Dù vậy theo tôi đó là khởi đầu tốt nhất cho những ai lâu không tập thể thao. Bài của tôi đến đây là hết. Tôi sẵn lòng trả lời câu hỏi.
+@P Teil 2: Diskussion führen|Thảo luận khoảng 5 phút. Trao đổi lập luận, đáp lại lập luận của người kia và tóm tắt cuối cùng bạn ủng hộ hay phản đối.|Sollte der öffentliche Nahverkehr kostenlos sein?|Giao thông công cộng có nên miễn phí không?
+Tauschen Sie Ihren Standpunkt und Ihre Argumente aus.|Trao đổi quan điểm và lập luận.
+Reagieren Sie auf die Argumente Ihres Partners.|Đáp lại lập luận của người kia.
+Fassen Sie am Ende zusammen: Sind Sie dafür oder dagegen?|Cuối cùng tóm tắt: bạn ủng hộ hay phản đối?
+Hilfe: weniger Autos? Wer bezahlt? Volle Busse?|Gợi ý: ít ô tô hơn? ai trả tiền? xe buýt đông?
+@s
+Meiner Meinung nach sollten Busse und Bahnen kostenlos sein, denn dann würden viele das Auto stehen lassen. Das wäre gut für die Luft und für Menschen mit wenig Geld. Sie fragen zu Recht, wer das bezahlt. Man könnte höhere Parkgebühren verlangen. Dem Argument mit den vollen Bussen stimme ich teilweise zu: Zuerst müssten mehr Fahrer eingestellt werden. Wie sehen Sie das auf dem Land, wo kaum ein Bus fährt? Das ist ein wichtiger Punkt. Zusammenfassend bin ich dafür, allerdings erst dann, wenn das Angebot verbessert worden ist.|Theo tôi xe buýt và tàu nên miễn phí, vì khi đó nhiều người sẽ để ô tô ở nhà. Điều đó tốt cho không khí và cho người ít tiền. Anh chị hỏi đúng: ai trả tiền? Có thể thu phí đỗ xe cao hơn. Lập luận về xe buýt đông tôi đồng ý một phần: trước tiên phải tuyển thêm tài xế. Anh chị thấy sao về nông thôn, nơi hầu như không có xe buýt? Đó là điểm quan trọng. Tóm lại tôi ủng hộ, nhưng chỉ khi dịch vụ đã được cải thiện.

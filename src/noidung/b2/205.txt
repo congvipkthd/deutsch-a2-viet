@@ -1,0 +1,120 @@
+#205|Gesundheit und Psyche|Sức khỏe và tâm lý|Nói về căng thẳng, điều đáng lẽ nên làm và mức độ chắc chắn của phỏng đoán.
+@w
+das Wohlbefinden|cảm giác khỏe khoắn|Musik steigert das Wohlbefinden.|Âm nhạc làm tăng cảm giác khỏe khoắn.
+die Erschöpfung|sự kiệt sức|Er ist vor Erschöpfung eingeschlafen.|Anh ấy ngủ thiếp đi vì kiệt sức.
+die Kur, -en|đợt điều dưỡng|Nach der Operation fuhr er zur Kur.|Sau ca mổ ông ấy đi điều dưỡng.
+die Vorsorge|sự phòng ngừa, tầm soát|Vorsorge ist besser als Behandlung.|Phòng bệnh hơn chữa bệnh.
+die Diagnose, -n|chẩn đoán|Die Diagnose war ein Schock.|Kết quả chẩn đoán là cú sốc.
+die Heilung|sự chữa lành|Die Heilung kann Monate dauern.|Việc lành bệnh có thể mất nhiều tháng.
+der Druck|áp lực|Der Druck in der Schule ist groß.|Áp lực ở trường lớn.
+das Selbstbewusstsein|sự tự tin|Sport hat ihr Selbstbewusstsein gestärkt.|Thể thao đã củng cố sự tự tin của cô ấy.
+die Abwehrkräfte (Pl.)|sức đề kháng|Kälte trainiert die Abwehrkräfte.|Cái lạnh rèn luyện sức đề kháng.
+der Muskel, -n|cơ bắp|Ohne Bewegung werden die Muskeln schwach.|Không vận động thì cơ bắp yếu đi.
+das Symptom, -e|triệu chứng|Die Symptome verschwanden nach einer Woche.|Các triệu chứng biến mất sau một tuần.
+die Überweisung zum Facharzt|giấy chuyển sang bác sĩ chuyên khoa|Für das MRT brauchen Sie eine Überweisung zum Facharzt.|Để chụp cộng hưởng từ bạn cần giấy chuyển sang bác sĩ chuyên khoa.
+der Hausarzt, "-e|bác sĩ gia đình|Mein Hausarzt kennt mich seit Jahren.|Bác sĩ gia đình biết tôi nhiều năm nay.
+die Pflegekraft, "-e|nhân viên điều dưỡng|Überall fehlen Pflegekräfte.|Đâu đâu cũng thiếu điều dưỡng.
+das Mittel, -|phương tiện, thuốc|Lachen ist ein gutes Mittel gegen Stress.|Cười là liều thuốc tốt chống căng thẳng.
+die Wirkung, -en|tác dụng|Die Wirkung tritt nach einer Stunde ein.|Tác dụng xuất hiện sau một giờ.
+die Sucht, "-e|sự nghiện|Aus Gewohnheit kann eine Sucht werden.|Thói quen có thể thành nghiện.
+seelisch|về tinh thần|Seelische Krankheiten sind keine Schwäche.|Bệnh tinh thần không phải là yếu đuối.
+körperlich|về thể chất|Er arbeitet körperlich sehr hart.|Anh ấy lao động chân tay rất nặng.
+ausgeglichen|cân bằng, điềm tĩnh|Seit dem Urlaub wirkt sie ausgeglichen.|Từ sau kỳ nghỉ cô ấy trông điềm tĩnh.
+angespannt|căng thẳng|Vor Prüfungen bin ich immer angespannt.|Trước kỳ thi tôi luôn căng thẳng.
+harmlos|vô hại|Die Beule sieht schlimm aus, ist aber harmlos.|Cục u trông ghê nhưng vô hại.
+chronisch|mãn tính|Sie leidet an chronischen Schmerzen.|Cô ấy bị đau mãn tính.
+vorbeugen|phòng ngừa|Mit Bewegung kann man Rückenschmerzen vorbeugen.|Vận động có thể phòng ngừa đau lưng.
+leiden unter|chịu khổ vì|Viele leiden unter Schlafproblemen.|Nhiều người khổ vì vấn đề giấc ngủ.
+belasten|gây áp lực, đè nặng|Die Sorge belastet mich sehr.|Nỗi lo đè nặng lên tôi.
+abschalten|thư giãn đầu óc, tắt|Am Wochenende kann ich gut abschalten.|Cuối tuần tôi thư giãn đầu óc tốt.
+unterschätzen|đánh giá thấp|Unterschätzen Sie diese Krankheit nicht.|Đừng đánh giá thấp căn bệnh này.
+wahrnehmen|nhận thấy, cảm nhận|Viele nehmen die Signale des Körpers nicht wahr.|Nhiều người không nhận ra tín hiệu của cơ thể.
+nachlassen|giảm bớt|Endlich lassen die Schmerzen nach.|Cuối cùng cơn đau cũng giảm.
+sich auswirken auf|ảnh hưởng đến|Schlafmangel wirkt sich auf die Laune aus.|Thiếu ngủ ảnh hưởng đến tâm trạng.
+bewusst|có ý thức|Ich ernähre mich bewusst.|Tôi ăn uống có ý thức.
+@g Konjunktiv II der Vergangenheit: điều đáng lẽ đã nên làm
+: Kiểu | Cấu trúc | Ví dụ
+: không có động từ khuyết thiếu | hätte hoặc wäre + Partizip II | Ich wäre gekommen.
+: có động từ khuyết thiếu | hätte + Infinitiv + sollen, können, müssen | Du hättest schlafen sollen.
+Trong câu phụ, **hätte** đứng trước hai động từ nguyên mẫu: …, dass er **hätte** kommen können.
+> Du hättest früher zum Arzt gehen sollen. | Đáng lẽ bạn nên đi bác sĩ sớm hơn.
+> Ohne ihre Hilfe hätte ich es nicht geschafft. | Không có cô ấy giúp thì tôi đã không làm được.
+@q
+c|Du ___ mich anrufen können!|hättest;wärst;würdest|Có động từ khuyết thiếu: hätte + Infinitiv + können.|Đáng lẽ bạn đã có thể gọi cho tôi!
+c|Er hätte weniger arbeiten ___.|sollen;gesollt;sollte|Hai động từ nguyên mẫu ở cuối: arbeiten sollen.|Đáng lẽ anh ấy nên làm việc ít hơn.
+c|Beinahe ___ ich im Zug eingeschlafen.|wäre;hätte;würde|einschlafen đi với sein.|Suýt nữa tôi ngủ quên trên tàu.
+g|Wir ___ früher losfahren müssen. (đáng lẽ phải)|hätten|hätten + Infinitiv + müssen.|Đáng lẽ chúng ta phải đi sớm hơn.
+g|Ohne dich ___ ich hingefallen. (hinfallen)|wäre|hinfallen đi với sein.|Không có bạn thì tôi đã ngã.
+o|Đáng lẽ bạn nên đi bác sĩ sớm hơn.|Du hättest früher zum Arzt gehen sollen.|gehen sollen đứng cuối câu.
+o|Không có cô ấy giúp thì tôi đã không làm được.|Ohne ihre Hilfe hätte ich es nicht geschafft.|hätte ở vị trí 2, geschafft cuối câu.
+f|Du hättest das sagen gesollt.|Du hättest das sagen sollen.|Sau một Infinitiv dùng sollen, không dùng gesollt.|Đáng lẽ bạn nên nói điều đó.
+f|Ich hätte gern mitgekommen.|Ich wäre gern mitgekommen.|mitkommen đi với sein: wäre.|Giá mà tôi được đi cùng.
+@g Phỏng đoán: müssen, dürfte, könnte, kann nicht
+: Mức chắc chắn | Động từ | Ví dụ
+: gần như chắc chắn | muss | Er muss krank sein.
+: rất có thể | dürfte | Sie dürfte schon da sein.
+: có thể | könnte, kann | Es könnte regnen.
+: chắc chắn không | kann nicht | Das kann nicht stimmen.
+Phỏng đoán về quá khứ: **Partizip II + haben hoặc sein**: Er muss es vergessen **haben**.
+> Das Licht brennt, sie muss zu Hause sein. | Đèn sáng, hẳn là cô ấy ở nhà.
+> Der Zug dürfte bald ankommen. | Tàu có lẽ sắp đến.
+@q
+c|Er hat hohes Fieber. Er ___ krank sein.|muss;dürfte nicht;soll nicht|Có bằng chứng rõ: muss.|Anh ấy sốt cao. Hẳn là anh ấy bị ốm.
+c|Das ___ nicht wahr sein! Ich habe sie gerade gesehen.|kann;muss;dürfte|Loại trừ: kann nicht.|Không thể là thật! Tôi vừa gặp cô ấy.
+c|Das Medikament ___ in etwa einer Stunde wirken. (rất có thể)|dürfte;will;mag nicht|Khả năng cao: dürfte.|Thuốc có lẽ sẽ có tác dụng sau khoảng một giờ.
+g|Sie muss den Termin vergessen ___.|haben|vergessen đi với haben.|Hẳn là cô ấy đã quên lịch hẹn.
+g|Es ___ sein, dass er schläft. (có thể)|kann;könnte|kann hoặc könnte: có thể.|Có thể là anh ấy đang ngủ.
+o|Tàu có lẽ sắp đến.|Der Zug dürfte bald ankommen.|dürfte ở vị trí 2, ankommen cuối câu.
+o|Đèn sáng, hẳn là cô ấy ở nhà.|Das Licht brennt, sie muss zu Hause sein.|sein đứng cuối câu.
+f|Er muss schon gegangen haben.|Er muss schon gegangen sein.|gehen đi với sein.|Hẳn là anh ấy đã đi rồi.
+f|Das muss nicht stimmen, es ist unmöglich.|Das kann nicht stimmen, es ist unmöglich.|Loại trừ dùng kann nicht; muss nicht nghĩa là không nhất thiết.|Điều đó không thể đúng, không thể nào.
+@l Vortrag: Pausen sind keine Faulheit
+F: Herzlich willkommen zu unserem Gesundheitstag. Mein Name ist Carola Wiegand, ich bin Arbeitsmedizinerin.|Chào mừng đến ngày sức khỏe. Tôi tên Carola Wiegand, bác sĩ y học lao động.
+F: Vor einigen Jahren saß ein Mann in meiner Praxis, erfolgreich, sportlich, Mitte vierzig. Er sagte, er sei nur ein wenig müde. Drei Wochen später brach er zusammen.|Vài năm trước có một người đàn ông ngồi ở phòng khám của tôi, thành đạt, chơi thể thao, khoảng bốn lăm tuổi. Anh nói chỉ hơi mệt. Ba tuần sau anh ngã quỵ.
+F: Rückblickend hätte er die Signale erkennen können: Er schlief schlecht, vergaß Termine und traf seine Freunde nicht mehr.|Nhìn lại, đáng lẽ anh đã có thể nhận ra tín hiệu: ngủ kém, quên hẹn và không gặp bạn bè nữa.
+F: Viele glauben, ein langer Urlaub löse das Problem. Untersuchungen zeigen jedoch, dass die Erholung bereits nach zwei bis drei Wochen verschwunden ist.|Nhiều người tin một kỳ nghỉ dài sẽ giải quyết vấn đề. Nhưng nghiên cứu cho thấy sau hai đến ba tuần là hiệu quả nghỉ ngơi đã biến mất.
+F: Wirkungsvoller sind kleine Pausen, und zwar bevor man müde wird. Fünf Minuten pro Stunde genügen.|Hiệu quả hơn là những lần nghỉ nhỏ, và phải trước khi thấy mệt. Mỗi giờ năm phút là đủ.
+F: Allerdings zählt nicht jede Pause. Wer in dieser Zeit private Nachrichten beantwortet, gönnt dem Gehirn keine Ruhe. Schauen Sie lieber aus dem Fenster oder gehen Sie ein paar Schritte.|Tuy nhiên không phải lần nghỉ nào cũng tính. Ai trả lời tin nhắn riêng lúc đó thì không cho não nghỉ. Hãy nhìn ra cửa sổ hoặc đi vài bước.
+F: Auch die Betriebe sind gefragt. Solange Vorgesetzte selbst durcharbeiten, traut sich niemand, aufzustehen.|Các công ty cũng phải góp sức. Chừng nào sếp còn làm không nghỉ thì chẳng ai dám đứng dậy.
+F: Mein Patient arbeitet übrigens wieder, vier Tage die Woche. Er sagt, er habe früher anhalten sollen. Lassen Sie es nicht so weit kommen.|Bệnh nhân của tôi giờ đã đi làm lại, bốn ngày một tuần. Anh nói đáng lẽ phải dừng sớm hơn. Đừng để đến mức đó.
+@q
+c|Welche Warnzeichen hatte der Patient?|Er schlief schlecht und war vergesslich.;Er hatte starke Schmerzen.;Er trieb keinen Sport mehr.|Er schlief schlecht, vergaß Termine.|Bệnh nhân có dấu hiệu cảnh báo nào?|Anh ngủ kém và hay quên.;Anh đau dữ dội.;Anh không chơi thể thao nữa.
+t|Ein langer Urlaub wirkt laut Vortrag mehrere Monate.|F|nach zwei bis drei Wochen verschwunden.|Theo bài nói, kỳ nghỉ dài có tác dụng nhiều tháng.
+c|Wann sollte man eine Pause machen?|bevor man müde ist;wenn die Arbeit fertig ist;sobald man Fehler macht|und zwar bevor man müde wird.|Khi nào nên nghỉ?|trước khi mệt;khi xong việc;ngay khi mắc lỗi
+c|Was ist keine echte Pause?|Nachrichten schreiben;aus dem Fenster sehen;ein wenig gehen|Wer private Nachrichten beantwortet, gönnt dem Gehirn keine Ruhe.|Điều gì không phải nghỉ thật sự?|viết tin nhắn;nhìn ra cửa sổ;đi lại một chút
+t|Chefs sollten ein Vorbild sein.|R|Solange Vorgesetzte selbst durcharbeiten, traut sich niemand, aufzustehen.|Sếp nên làm gương.
+@r Rezept: zwei Stunden Wald
+Wer in Kanada oder Schottland gestresst zum Arzt geht, bekommt manchmal kein Medikament, sondern einen Spaziergang verschrieben.|Ở Canada hay Scotland, ai căng thẳng đi khám đôi khi không được kê thuốc mà được kê một buổi đi dạo.
+Was nach einem Scherz klingt, wird inzwischen auch in Deutschland ernsthaft erforscht.|Điều nghe như chuyện đùa nay cũng được nghiên cứu nghiêm túc ở Đức.
+An einer Klinik im Schwarzwald untersuchte ein Team um die Ärztin Sabine Ostertag 240 Menschen, die unter Schlafproblemen litten.|Tại một bệnh viện ở vùng Rừng Đen, nhóm của bác sĩ Sabine Ostertag khảo sát 240 người bị rối loạn giấc ngủ.
+Eine Gruppe ging acht Wochen lang zweimal wöchentlich eine Stunde im Wald spazieren, die andere in der Innenstadt.|Một nhóm đi dạo trong rừng mỗi tuần hai lần, mỗi lần một giờ trong tám tuần, nhóm kia đi trong trung tâm thành phố.
+Beide Gruppen schliefen danach besser, die Waldgruppe jedoch deutlich länger und tiefer.|Sau đó cả hai nhóm đều ngủ ngon hơn, nhưng nhóm đi rừng ngủ lâu và sâu hơn rõ rệt.
+Woran das liegt, ist noch umstritten. Es könnte die Stille sein, das Licht oder die feuchte Luft. „Wahrscheinlich dürfte es die Kombination sein“, vermutet Ostertag.|Vì sao như vậy thì còn tranh cãi. Có thể là sự yên tĩnh, ánh sáng hoặc không khí ẩm. „Có lẽ là sự kết hợp“, bà Ostertag phỏng đoán.
+Sie warnt jedoch vor falschen Hoffnungen: Eine schwere Depression lasse sich nicht einfach weglaufen, und wer Medikamente nehme, dürfe sie keinesfalls ohne Rücksprache absetzen.|Tuy nhiên bà cảnh báo đừng hy vọng sai: trầm cảm nặng không thể chỉ đi bộ mà hết, và ai đang uống thuốc tuyệt đối không được tự ngưng mà không hỏi bác sĩ.
+Die Krankenkassen halten sich bisher zurück. Sie bezahlen zwar Yogakurse, aber keine geführten Waldspaziergänge.|Các quỹ bảo hiểm đến nay còn dè dặt. Họ trả cho khóa yoga nhưng không trả cho đi dạo rừng có hướng dẫn.
+Dabei wäre der Aufwand gering, meint Ostertag, denn das wichtigste Mittel wachse schließlich von allein.|Trong khi đó chi phí rất thấp, bà Ostertag nói, vì phương thuốc quan trọng nhất tự mọc lên mà.
+Einige Teilnehmer treffen sich übrigens noch immer jeden Dienstag am Waldrand, obwohl die Studie längst beendet ist.|Một số người tham gia đến nay vẫn gặp nhau mỗi thứ Ba ở bìa rừng, dù nghiên cứu đã kết thúc từ lâu.
+@q
+c|Wer nahm an der Studie teil?|Menschen, die schlecht schliefen;Menschen mit Depressionen;gesunde Spaziergänger|240 Menschen, die unter Schlafproblemen litten.|Ai tham gia nghiên cứu?|người ngủ kém;người trầm cảm;người đi dạo khỏe mạnh
+t|Nur die Waldgruppe schlief nach acht Wochen besser.|F|Beide Gruppen schliefen danach besser.|Chỉ nhóm đi rừng ngủ ngon hơn sau tám tuần.
+c|Was ist noch unklar?|warum der Wald so gut wirkt;wie lange man gehen muss;ob Bewegung schadet|Woran das liegt, ist noch umstritten.|Điều gì còn chưa rõ?|vì sao rừng có tác dụng tốt;phải đi bao lâu;vận động có hại không
+c|Wovor warnt Frau Ostertag?|Medikamente eigenmächtig abzusetzen;allein in den Wald zu gehen;zu viel zu schlafen|dürfe sie keinesfalls ohne Rücksprache absetzen.|Bà Ostertag cảnh báo điều gì?|tự ý ngưng thuốc;đi rừng một mình;ngủ quá nhiều
+t|Die Krankenkassen bezahlen Waldspaziergänge bereits.|F|aber keine geführten Waldspaziergänge.|Quỹ bảo hiểm đã trả tiền cho đi dạo rừng.
+@s Thuyết trình 4 phút: „Các cách giảm căng thẳng“. Nêu vài cách, miêu tả một cách kỹ hơn, ưu nhược điểm và ý kiến.
+Ich hätte früher eine Pause machen sollen.|Đáng lẽ tôi nên nghỉ sớm hơn.
+Das könnte daran liegen, dass wir zu wenig schlafen.|Điều đó có thể do chúng ta ngủ quá ít.
+Stress wirkt sich auf den ganzen Körper aus.|Căng thẳng ảnh hưởng đến toàn cơ thể.
+Zusammenfassend lässt sich sagen, dass Bewegung hilft.|Tóm lại có thể nói vận động có ích.
+@sq
+Was tun Sie, um abzuschalten?|Nach der Arbeit lege ich das Handy in eine Schublade und gehe eine halbe Stunde spazieren. Danach koche ich etwas und höre dabei Musik. Früher habe ich abends noch E-Mails beantwortet. Das hätte ich viel eher lassen sollen, denn seitdem schlafe ich deutlich besser.|Bạn làm gì để thư giãn đầu óc?|Sau giờ làm tôi cất điện thoại vào ngăn kéo và đi dạo nửa tiếng. Sau đó tôi nấu ăn và nghe nhạc. Trước đây buổi tối tôi còn trả lời email. Đáng lẽ tôi nên bỏ việc đó sớm hơn nhiều, vì từ đó tôi ngủ ngon hơn hẳn.
+Sollte der Staat ungesunde Lebensmittel höher besteuern?|Das ist ein schwieriges Thema. Eine Steuer auf Zucker könnte dazu führen, dass Hersteller ihre Rezepte ändern, und davon würden alle profitieren. Andererseits träfe sie vor allem Menschen mit wenig Geld. Ich fände es besser, gleichzeitig Obst und Gemüse billiger zu machen.|Nhà nước có nên đánh thuế cao hơn vào thực phẩm không lành mạnh?|Đây là chủ đề khó. Thuế đường có thể khiến nhà sản xuất đổi công thức, và mọi người đều hưởng lợi. Mặt khác nó ảnh hưởng nhất đến người ít tiền. Tôi thấy tốt hơn là đồng thời làm cho rau quả rẻ hơn.
+Wird über seelische Krankheiten genug gesprochen?|Heute redet man offener darüber als vor zwanzig Jahren, trotzdem schämen sich viele Betroffene noch. In meiner Heimat gilt es zum Beispiel oft als Schwäche. Ich denke, Schulen und Betriebe müssten mehr darüber informieren, damit Menschen früher Hilfe suchen.|Người ta có nói đủ về bệnh tinh thần không?|Ngày nay nói về nó cởi mở hơn hai mươi năm trước, nhưng nhiều người bệnh vẫn thấy xấu hổ. Ví dụ ở quê tôi nó hay bị coi là yếu đuối. Tôi nghĩ trường học và công ty cần thông tin nhiều hơn để mọi người tìm giúp đỡ sớm hơn.
+@wr Bạn đã đăng ký khóa yoga ở phòng tập nhưng không thể tiếp tục vì chấn thương. Viết tin nhắn cho cô Seidel, quản lý phòng tập (khoảng 100 từ).|Nêu lý do bạn không tham gia được;Bày tỏ sự tiếc nuối;Đề nghị một giải pháp;Hỏi về việc hoàn tiền|90|125
+Sehr geehrte Frau Seidel,|Kính gửi cô Seidel,
+seit Januar besuche ich mittwochs Ihren Yogakurs. Leider habe ich mich letzte Woche am Knie verletzt. Mein Hausarzt meint, ich dürfe mindestens drei Monate keinen Sport treiben.|từ tháng Một tôi học lớp yoga của cô vào thứ Tư. Tiếc là tuần trước tôi bị đau đầu gối. Bác sĩ gia đình nói tôi không được chơi thể thao ít nhất ba tháng.
+Das tut mir wirklich leid, denn der Unterricht hat mir sehr gutgetan, und ich hätte gern bis zum Ende mitgemacht.|Tôi thật sự rất tiếc, vì lớp học rất tốt cho tôi và tôi rất muốn học đến hết.
+Wäre es möglich, die übrigen acht Termine in den Herbst zu verschieben? Alternativ könnte eine Freundin von mir den Platz übernehmen.|Có thể dời tám buổi còn lại sang mùa thu không? Hoặc một người bạn của tôi có thể nhận chỗ.
+Falls beides nicht geht, möchte ich Sie fragen, ob Sie mir einen Teil der Gebühr zurückzahlen können. Ein Attest lege ich bei.|Nếu cả hai đều không được, tôi muốn hỏi cô có thể trả lại một phần học phí không. Tôi gửi kèm giấy bác sĩ.
+Für eine kurze Antwort wäre ich Ihnen dankbar.|Tôi rất biết ơn nếu cô trả lời ngắn gọn.
+Mit freundlichen Grüßen|Trân trọng
+Hanh Pham|Hạnh Phạm

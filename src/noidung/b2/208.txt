@@ -1,0 +1,121 @@
+#208|Konsum und Globalisierung|Tiêu dùng và toàn cầu hóa|Tranh luận về thói quen mua sắm và dùng các câu so sánh không có thật.
+@w
+der Wohlstand|sự sung túc|Wohlstand bedeutet nicht automatisch Glück.|Sung túc không tự động có nghĩa là hạnh phúc.
+die Nachfrage|nhu cầu thị trường|Die Nachfrage nach Bioprodukten steigt.|Nhu cầu về sản phẩm hữu cơ tăng.
+das Übermaß|sự quá mức|Im Übermaß schadet auch Gesundes.|Quá mức thì đồ lành mạnh cũng có hại.
+der Hersteller, -|nhà sản xuất|Der Hersteller gibt fünf Jahre Garantie.|Nhà sản xuất bảo hành năm năm.
+die Ware, -n|hàng hóa|Die Ware kommt mit dem Schiff.|Hàng hóa đến bằng tàu biển.
+der Handel|thương mại|Der Handel mit Asien wächst.|Thương mại với châu Á tăng trưởng.
+die Lieferkette, -n|chuỗi cung ứng|Die Lieferkette wurde unterbrochen.|Chuỗi cung ứng bị gián đoạn.
+die Arbeitskraft, "-e|lao động, nhân công|Billige Arbeitskräfte locken Firmen an.|Nhân công rẻ thu hút các công ty.
+der Lebensstandard|mức sống|Der Lebensstandard ist stark gestiegen.|Mức sống đã tăng mạnh.
+das Siegel, -|nhãn chứng nhận|Das Siegel garantiert faire Löhne.|Nhãn chứng nhận bảo đảm lương công bằng.
+der Wettbewerb|sự cạnh tranh, cuộc thi|Der Wettbewerb drückt die Preise.|Cạnh tranh làm giảm giá.
+die Verschwendung|sự lãng phí|Lebensmittel wegzuwerfen ist Verschwendung.|Vứt thực phẩm là lãng phí.
+die Wegwerfgesellschaft|xã hội dùng một lần rồi vứt|Wir leben in einer Wegwerfgesellschaft.|Chúng ta sống trong một xã hội dùng rồi vứt.
+die Haltbarkeit|độ bền, hạn dùng|Die Haltbarkeit moderner Geräte sinkt.|Độ bền của thiết bị hiện đại giảm.
+das Bedürfnis nach Besitz|nhu cầu sở hữu|Bei jungen Leuten nimmt das Bedürfnis nach Besitz ab.|Ở người trẻ nhu cầu sở hữu giảm.
+der Verkäufer im Außendienst|nhân viên bán hàng đi thị trường|Als Verkäufer im Außendienst ist er viel unterwegs.|Là nhân viên bán hàng đi thị trường anh ấy hay đi xa.
+der Export, -e|xuất khẩu|Der Export von Maschinen ging zurück.|Xuất khẩu máy móc giảm.
+global|toàn cầu|Der Klimawandel ist ein globales Problem.|Biến đổi khí hậu là vấn đề toàn cầu.
+langlebig|bền, dùng lâu|Dieses Fahrrad ist besonders langlebig.|Chiếc xe đạp này đặc biệt bền.
+hochwertig|chất lượng cao|Hochwertige Schuhe halten jahrelang.|Giày chất lượng cao dùng được nhiều năm.
+verführerisch|quyến rũ, cám dỗ|Rabatte sind sehr verführerisch.|Giảm giá rất cám dỗ.
+wirtschaftlich|về kinh tế|Wirtschaftlich geht es dem Land gut.|Về kinh tế đất nước đang tốt.
+fair|công bằng|Fairer Kaffee kostet etwas mehr.|Cà phê thương mại công bằng đắt hơn một chút.
+herstellen|sản xuất|Die Hemden werden in Bangladesch hergestellt.|Áo sơ mi được sản xuất ở Bangladesch.
+verleiten zu|xui khiến|Werbung verleitet uns zum Kaufen.|Quảng cáo xui khiến ta mua hàng.
+bereuen|hối hận|Ich habe den teuren Kauf bereut.|Tôi hối hận vì đã mua món đồ đắt.
+auskommen mit|sống đủ với, hợp với|Sie kommt mit wenig Geld aus.|Cô ấy sống đủ với ít tiền.
+profitieren von|hưởng lợi từ|Von niedrigen Preisen profitieren alle.|Ai cũng hưởng lợi từ giá thấp.
+sich beschränken auf|giới hạn ở|Ich beschränke mich auf das Nötigste.|Tôi chỉ giới hạn ở những thứ cần thiết nhất.
+ausbeuten|bóc lột|Niemand darf ausgebeutet werden.|Không ai được phép bị bóc lột.
+austauschen|trao đổi, thay thế|Der Akku lässt sich leicht austauschen.|Pin dễ thay.
+nachgeben|nhượng bộ|Der Klügere gibt nach.|Người khôn hơn thì nhượng bộ.
+@g als ob và als: cứ như thể
+So sánh với điều **không có thật** dùng Konjunktiv II.
+: Cấu trúc | Vị trí động từ
+: als ob, als wenn | động từ cuối câu
+: als | động từ ngay sau als
+Quá khứ: **hätte hoặc wäre + Partizip II**.
+> Er tut so, als ob er reich wäre. | Anh ta làm như thể mình giàu.
+> Sie sieht aus, als hätte sie nicht geschlafen. | Cô ấy trông như thể chưa ngủ.
+@q
+c|Er spricht, als ob er alles ___.|wüsste;weiß;gewusst|als ob + Konjunktiv II: wüsste.|Anh ta nói như thể biết hết mọi thứ.
+c|Du siehst aus, als ___ du krank.|wärst;bist;hättest|als + động từ Konjunktiv II ngay sau: wärst.|Bạn trông như thể bị ốm.
+c|Sie tut so, ___ sie mich nicht kennen würde.|als ob;als;obwohl|Động từ ở cuối câu nên dùng als ob.|Cô ấy làm như thể không quen tôi.
+g|Es klingt, als ___ jemand an der Tür. (sein, Konjunktiv II)|wäre|als + wäre.|Nghe như thể có ai ở cửa.
+g|Er gibt Geld aus, als ob er Millionen ___. (haben)|hätte|als ob … hätte.|Anh ta tiêu tiền như thể có hàng triệu.
+o|Anh ta làm như thể mình giàu.|Er tut so, als ob er reich wäre.|Với als ob động từ wäre đứng cuối.
+o|Cô ấy trông như thể chưa ngủ.|Sie sieht aus, als hätte sie nicht geschlafen.|Sau als là hätte, geschlafen cuối câu.
+f|Er tut so, als ob er ist müde.|Er tut so, als ob er müde wäre.|Điều không có thật dùng Konjunktiv II, động từ cuối câu.|Anh ta làm như thể mệt.
+f|Es sieht aus, als es regnen würde.|Es sieht aus, als würde es regnen.|Chỉ có als thì động từ đứng ngay sau als.|Trông như thể trời sắp mưa.
+@g ohne dass, anstatt dass, zu … als dass
+Khi **hai chủ ngữ khác nhau**, không dùng được ohne … zu và um … zu.
+: Cùng chủ ngữ | Khác chủ ngữ
+: ohne … zu | ohne dass
+: anstatt … zu | anstatt dass
+: um … zu | damit
+: zu + tính từ, um … zu | zu + tính từ, als dass + Konjunktiv II
+> Er kaufte das Auto, ohne dass seine Frau es wusste. | Anh ấy mua ô tô mà vợ không biết.
+> Das Angebot ist zu gut, als dass es wahr sein könnte. | Ưu đãi quá tốt đến mức khó là thật.
+@q
+c|Er ging, ohne ___ zu verabschieden.|sich;dass;er|Cùng chủ ngữ: ohne sich zu verabschieden.|Anh ấy đi mà không chào tạm biệt.
+c|Die Preise stiegen, ohne ___ die Löhne erhöht wurden.|dass;zu;damit|Hai chủ ngữ khác nhau: ohne dass.|Giá tăng mà lương không được nâng.
+c|Der Koffer ist zu schwer, ___ ich ihn tragen könnte.|als dass;sodass;ohne dass|zu + tính từ, als dass + Konjunktiv II.|Va li quá nặng nên tôi không xách nổi.
+g|Anstatt ___ zu reparieren, werfen viele Geräte weg. (sie, đại từ)|sie|anstatt sie zu reparieren: đại từ đứng trước zu.|Thay vì sửa, nhiều người vứt thiết bị đi.
+g|Ich spreche langsam, ___ mich alle verstehen.|damit|Hai chủ ngữ khác nhau: damit.|Tôi nói chậm để mọi người hiểu tôi.
+o|Anh ấy mua ô tô mà vợ không biết.|Er kaufte das Auto, ohne dass seine Frau es wusste.|ohne dass mở câu phụ, wusste cuối câu.
+f|Sie kaufte alles, ohne zu ihr Mann fragte.|Sie kaufte alles, ohne dass ihr Mann fragte.|Hai chủ ngữ khác nhau: ohne dass.|Cô ấy mua hết mà chồng không hỏi.
+f|Er geht einkaufen, anstatt er kocht.|Er geht einkaufen, anstatt zu kochen.|Cùng chủ ngữ: anstatt zu + Infinitiv.|Anh ấy đi mua đồ thay vì nấu ăn.
+f|Ich helfe dir, um du schneller fertig wirst.|Ich helfe dir, damit du schneller fertig wirst.|Hai chủ ngữ khác nhau dùng damit.|Tôi giúp bạn để bạn xong nhanh hơn.
+@l Radiogespräch: Ein Jahr lang nichts kaufen
+N: Meine Gäste heute: Saskia Blum, die ein Jahr lang nichts Neues gekauft hat, und der Wirtschaftsprofessor Till Hagen. Frau Blum, wie kam es dazu?|Khách mời hôm nay: Saskia Blum, người suốt một năm không mua gì mới, và giáo sư kinh tế Till Hagen. Chị Blum, chuyện đó bắt đầu thế nào?
+F: Beim Umzug habe ich siebenundvierzig Paar Socken und drei Toaster gefunden. Es war, als würde ich die Sachen einer Fremden einpacken.|Khi chuyển nhà tôi tìm thấy bốn mươi bảy đôi tất và ba máy nướng bánh mì. Cứ như thể tôi đang đóng gói đồ của người lạ.
+N: Was durften Sie kaufen?|Chị được mua gì?
+F: Lebensmittel, Medikamente, Seife. Alles andere habe ich geliehen, getauscht oder repariert.|Thực phẩm, thuốc, xà phòng. Mọi thứ khác tôi mượn, đổi hoặc sửa.
+N: Herr Professor, wäre das ein Vorbild für alle?|Thưa giáo sư, đó có phải tấm gương cho mọi người không?
+M: Für den Einzelnen sicher eine wertvolle Erfahrung. Würden es aber alle tun, gingen Millionen Arbeitsplätze verloren, auch in ärmeren Ländern.|Với cá nhân chắc chắn là kinh nghiệm quý. Nhưng nếu ai cũng làm thì hàng triệu việc làm sẽ mất, cả ở các nước nghèo hơn.
+F: Das höre ich oft. Mir geht es aber nicht darum, dass niemand mehr kauft, sondern dass man bewusster kauft.|Tôi hay nghe điều đó. Nhưng ý tôi không phải là không ai mua nữa, mà là mua có ý thức hơn.
+M: Darin sind wir uns einig. Reparieren, Verleihen, Gebrauchtes verkaufen: Dort entstehen ebenfalls Arbeitsplätze.|Điểm đó chúng ta đồng ý. Sửa chữa, cho thuê, bán đồ cũ: ở đó cũng có việc làm mới.
+N: Was war am schwierigsten?|Điều gì khó nhất?
+F: Die Geschenke! Zum Geburtstag meiner Mutter habe ich ein Lied geschrieben, anstatt etwas zu kaufen. Sie hat geweint.|Quà tặng! Sinh nhật mẹ tôi viết một bài hát thay vì mua gì đó. Mẹ đã khóc.
+N: Und heute?|Còn bây giờ?
+F: Heute kaufe ich wieder, aber ich warte immer dreißig Tage. Meistens habe ich den Wunsch bis dahin vergessen.|Bây giờ tôi lại mua sắm, nhưng luôn đợi ba mươi ngày. Thường đến lúc đó tôi đã quên mất mong muốn ấy.
+@q
+c|Wodurch kam Frau Blum auf die Idee?|durch einen Umzug;durch Geldprobleme;durch eine Sendung|Beim Umzug habe ich siebenundvierzig Paar Socken gefunden.|Vì sao chị Blum có ý tưởng này?|do chuyển nhà;do khó khăn tiền bạc;do một chương trình
+c|Welches Problem sieht der Professor?|Viele würden ihre Arbeit verlieren.;Die Preise würden steigen.;Die Menschen wären unglücklich.|gingen Millionen Arbeitsplätze verloren.|Giáo sư thấy vấn đề gì?|Nhiều người sẽ mất việc.;Giá sẽ tăng.;Mọi người sẽ không hạnh phúc.
+t|Frau Blum möchte, dass überhaupt niemand mehr einkauft.|F|nicht darum, dass niemand mehr kauft, sondern dass man bewusster kauft.|Chị Blum muốn không ai mua sắm nữa.
+t|Der Professor sieht in Reparaturen neue Arbeitsmöglichkeiten.|R|Dort entstehen ebenfalls Arbeitsplätze.|Giáo sư thấy việc sửa chữa tạo cơ hội việc làm mới.
+c|Was macht Frau Blum heute vor einem Kauf?|Sie wartet einen Monat.;Sie fragt ihre Mutter.;Sie vergleicht Preise.|ich warte immer dreißig Tage.|Giờ chị Blum làm gì trước khi mua?|Chị đợi một tháng.;Chị hỏi mẹ.;Chị so sánh giá.
+@r Die lange Reise einer Jeans
+Bevor eine Jeans in einem deutschen Schaufenster hängt, hat sie oft mehr von der Welt gesehen als ihr späterer Besitzer.|Trước khi một chiếc quần jean treo trong tủ kính ở Đức, nó thường đã thấy thế giới nhiều hơn chủ nhân tương lai.
+Die Baumwolle wächst zum Beispiel in Indien, wird in der Türkei zu Garn verarbeitet, in Taiwan gefärbt und in Bangladesch genäht.|Ví dụ bông trồng ở Ấn Độ, kéo thành sợi ở Thổ Nhĩ Kỳ, nhuộm ở Đài Loan và may ở Bangladesh.
+Zusammengerechnet legt sie leicht fünfzigtausend Kilometer zurück, ohne dass der Kunde davon etwas erfährt.|Cộng lại nó dễ dàng đi năm mươi nghìn cây số mà khách hàng không hề biết.
+Möglich ist das, weil der Transport mit dem Schiff erstaunlich billig ist: Er macht kaum ein Prozent des Preises aus.|Điều đó có thể vì vận chuyển bằng tàu biển rẻ đến ngạc nhiên: chưa đến một phần trăm giá.
+Der größte Teil bleibt beim Händler, für Miete, Personal und Werbung. Die Näherin erhält ebenfalls nur etwa ein Prozent.|Phần lớn thuộc về người bán, cho tiền thuê, nhân viên và quảng cáo. Người thợ may cũng chỉ nhận khoảng một phần trăm.
+„Würde man ihren Lohn verdoppeln, stiege der Preis um weniger als einen Euro“, rechnet die Journalistin Hatice Demir vor, die für ihr Buch zwei Jahre lang Fabriken besucht hat.|„Nếu tăng gấp đôi lương của họ thì giá chỉ tăng chưa đến một euro“, nhà báo Hatice Demir tính, người đã đến thăm các nhà máy suốt hai năm để viết sách.
+Warum geschieht es dann nicht? Demir verweist auf den harten Wettbewerb. Verlangt eine Fabrik mehr, wandert der Auftrag ins Nachbarland.|Vậy vì sao điều đó không xảy ra? Demir chỉ ra sự cạnh tranh khốc liệt. Nhà máy nào đòi nhiều hơn thì đơn hàng chuyển sang nước láng giềng.
+Einen Boykott hält sie dennoch für falsch. Für viele Frauen sei die Arbeit der erste eigene Verdienst.|Tuy vậy bà cho rằng tẩy chay là sai. Với nhiều phụ nữ, công việc này là thu nhập riêng đầu tiên.
+Mehr verspricht sie sich von Gesetzen, die Unternehmen für ihre gesamte Lieferkette verantwortlich machen.|Bà kỳ vọng nhiều hơn vào luật buộc doanh nghiệp chịu trách nhiệm cho toàn bộ chuỗi cung ứng.
+Und die Käufer? „Tragen Sie Ihre Hose doppelt so lange“, sagt sie. „Das hilft mehr als jedes Siegel.“|Còn người mua? „Hãy mặc quần lâu gấp đôi“, bà nói. „Điều đó giúp nhiều hơn mọi nhãn chứng nhận.“
+@q
+c|Wer bekommt den größten Teil des Preises?|der Händler;die Näherin;die Reederei|Der größte Teil bleibt beim Händler.|Ai nhận phần lớn nhất của giá?|người bán;người thợ may;hãng tàu
+t|Der Transport macht eine Jeans besonders teuer.|F|Er macht kaum ein Prozent des Preises aus.|Vận chuyển làm chiếc jean đặc biệt đắt.
+c|Warum erhöhen die Fabriken die Löhne nicht?|Sie fürchten, Aufträge zu verlieren.;Die Arbeiterinnen verlangen es nicht.;Es ist gesetzlich verboten.|Verlangt eine Fabrik mehr, wandert der Auftrag ins Nachbarland.|Vì sao nhà máy không tăng lương?|Họ sợ mất đơn hàng.;Công nhân không đòi hỏi.;Luật cấm.
+t|Frau Demir ruft dazu auf, keine Kleidung aus diesen Ländern zu kaufen.|F|Einen Boykott hält sie dennoch für falsch.|Bà Demir kêu gọi không mua quần áo từ các nước này.
+c|Was rät sie den Käufern?|Kleidung länger zu tragen;nur Ware mit Siegel zu kaufen;mehr Geld auszugeben|Tragen Sie Ihre Hose doppelt so lange.|Bà khuyên người mua điều gì?|mặc quần áo lâu hơn;chỉ mua hàng có nhãn;chi nhiều tiền hơn
+@s Thảo luận: „Cửa hàng có nên mở cửa vào Chủ nhật không?“ Nêu ý kiến, lập luận, đáp lại và kết luận.
+Viele kaufen, als ob es kein Morgen gäbe.|Nhiều người mua sắm cứ như thể không có ngày mai.
+Davon profitieren vor allem die großen Ketten.|Các chuỗi lớn hưởng lợi nhiều nhất từ việc đó.
+Darf ich kurz etwas dazu sagen?|Tôi có thể nói ngắn gọn về điều này không?
+Ihr Beispiel überzeugt mich nicht ganz.|Ví dụ của anh chị chưa thuyết phục tôi hẳn.
+@sq
+Worauf achten Sie beim Einkaufen?|Bei Lebensmitteln achte ich darauf, dass sie aus der Region kommen, bei Kleidung eher auf die Qualität. Ich kaufe lieber eine hochwertige Jacke als drei billige. Von Rabatten lasse ich mich trotzdem manchmal verführen und bereue es danach.|Bạn chú ý điều gì khi mua sắm?|Với thực phẩm tôi chú ý hàng trong vùng, với quần áo thì chất lượng nhiều hơn. Tôi thích mua một áo khoác tốt hơn ba cái rẻ. Dù vậy đôi khi tôi vẫn bị giảm giá cám dỗ và sau đó hối hận.
+Welche Folgen hat die Globalisierung für Ihr Heimatland?|In Vietnam sind durch den Export viele Arbeitsplätze entstanden, und der Lebensstandard ist deutlich gestiegen. Andererseits sind die Unterschiede zwischen Stadt und Land größer geworden. Auch die Umwelt leidet unter den vielen Fabriken, ohne dass die Hersteller immer dafür bezahlen.|Toàn cầu hóa có hệ quả gì với quê hương bạn?|Ở Việt Nam nhờ xuất khẩu nhiều việc làm được tạo ra và mức sống tăng rõ rệt. Mặt khác, khác biệt giữa thành thị và nông thôn lớn hơn. Môi trường cũng chịu khổ vì nhiều nhà máy mà không phải lúc nào nhà sản xuất cũng trả tiền cho điều đó.
+Würden Sie Kleidung leihen statt kaufen?|Für besondere Anlässe auf jeden Fall. Ein Anzug, den ich nur einmal im Jahr trage, muss mir nicht gehören. Im Alltag wäre es mir zu umständlich, ständig Pakete hin- und herzuschicken. Außerdem frage ich mich, ob das wirklich umweltfreundlicher ist.|Bạn có thuê quần áo thay vì mua không?|Cho dịp đặc biệt thì chắc chắn có. Bộ com lê mỗi năm mặc một lần không cần phải là của tôi. Trong đời thường thì gửi đi gửi lại gói hàng quá phiền. Ngoài ra tôi tự hỏi điều đó có thật sự thân thiện môi trường hơn không.
+@wr Diễn đàn: „Kaufen wir zu viel?“ Viết bài khoảng 150 từ.|Nêu ý kiến về mức tiêu dùng ngày nay;Nêu lý do vì sao người ta mua nhiều;Đề nghị các cách khác để tiêu dùng ít hơn;Nói về ưu điểm của những cách đó|140|180
+Letzten Sommer habe ich meinen Kleiderschrank aufgeräumt und Hosen gefunden, an denen noch das Preisschild hing. Seitdem bin ich überzeugt, dass wir tatsächlich zu viel kaufen.|Mùa hè năm ngoái tôi dọn tủ quần áo và thấy những chiếc quần còn nguyên nhãn giá. Từ đó tôi tin chắc rằng chúng ta thật sự mua quá nhiều.
+Dafür gibt es mehrere Gründe. Zum einen verleitet uns die Werbung ständig zu neuen Wünschen. Zum anderen ist vieles so billig, dass sich eine Reparatur scheinbar nicht lohnt. Manche kaufen auch aus Langeweile oder um sich zu trösten.|Có nhiều lý do. Một là quảng cáo liên tục xui khiến ta có mong muốn mới. Hai là nhiều thứ rẻ đến mức sửa chữa dường như không đáng. Một số người còn mua vì buồn chán hoặc để tự an ủi.
+Dabei gibt es sinnvolle Alternativen. Werkzeug kann man von Nachbarn leihen, Bücher in der Bibliothek ausleihen und Möbel gebraucht kaufen. In meiner Stadt gibt es außerdem ein Café, in dem Freiwillige beim Reparieren helfen.|Trong khi đó có những lựa chọn hợp lý. Dụng cụ có thể mượn hàng xóm, sách mượn ở thư viện và đồ nội thất mua cũ. Ở thành phố tôi còn có một quán cà phê nơi các tình nguyện viên giúp sửa đồ.
+Die Vorteile sind offensichtlich: Man spart Geld, schont die Umwelt und lernt nebenbei nette Leute kennen. Wer weniger besitzt, muss sich außerdem um weniger kümmern. Natürlich möchte ich niemandem den Spaß am Einkaufen verderben. Es würde aber schon helfen, vor jedem Kauf eine Nacht zu warten. Wie seht ihr das?|Ưu điểm rất rõ: tiết kiệm tiền, bảo vệ môi trường và nhân tiện quen những người dễ mến. Ai sở hữu ít hơn thì cũng phải lo ít hơn. Tất nhiên tôi không muốn làm ai mất vui khi mua sắm. Nhưng chỉ cần đợi một đêm trước mỗi lần mua là đã có ích. Các bạn thấy sao?

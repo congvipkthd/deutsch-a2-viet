@@ -1,0 +1,125 @@
+#203|Arbeitswelt im Wandel|Thế giới việc làm đang thay đổi|Bàn về hình thức làm việc mới và dùng các cách nói thay cho câu bị động.
+@w
+der Fachkräftemangel|tình trạng thiếu lao động lành nghề|Der Fachkräftemangel betrifft viele Branchen.|Thiếu lao động lành nghề ảnh hưởng đến nhiều ngành.
+die Branche, -n|ngành nghề|In dieser Branche verdient man gut.|Ngành này thu nhập tốt.
+das Unternehmen, -|doanh nghiệp|Das Unternehmen wurde 1920 gegründet.|Doanh nghiệp được thành lập năm 1920.
+der Führungsstil, -e|phong cách lãnh đạo|Sein Führungsstil ist sehr offen.|Phong cách lãnh đạo của ông ấy rất cởi mở.
+die Belastung, -en|gánh nặng, áp lực|Die Belastung ist in der Pflege besonders hoch.|Áp lực trong ngành điều dưỡng đặc biệt cao.
+die Arbeitsbedingung, -en|điều kiện làm việc|Die Arbeitsbedingungen haben sich verbessert.|Điều kiện làm việc đã được cải thiện.
+die Vereinbarkeit|khả năng dung hòa|Die Vereinbarkeit von Beruf und Familie ist schwierig.|Dung hòa công việc và gia đình là khó.
+die Frist, -en|thời hạn|Die Frist läuft morgen ab.|Thời hạn hết vào ngày mai.
+der Auftrag, "-e|đơn hàng, nhiệm vụ|Wir haben einen großen Auftrag bekommen.|Chúng tôi nhận được một đơn hàng lớn.
+die Beförderung, -en|sự thăng chức|Sie wartet seit Jahren auf eine Beförderung.|Cô ấy chờ thăng chức nhiều năm nay.
+der Ansprechpartner, -|người phụ trách liên hệ|Ihr Ansprechpartner ist Herr Kunz.|Người phụ trách liên hệ của bạn là ông Kunz.
+der Umsatz, "-e|doanh thu|Der Umsatz ist um zehn Prozent gestiegen.|Doanh thu đã tăng mười phần trăm.
+die Zusammenarbeit|sự hợp tác|Vielen Dank für die gute Zusammenarbeit!|Cảm ơn sự hợp tác tốt đẹp!
+der Betriebsrat, "-e|hội đồng nhân viên|Der Betriebsrat vertritt die Beschäftigten.|Hội đồng nhân viên đại diện cho người lao động.
+das Arbeitsklima|không khí làm việc|Das Arbeitsklima ist angenehm.|Không khí làm việc dễ chịu.
+die Eigenverantwortung|trách nhiệm tự thân|Homeoffice verlangt viel Eigenverantwortung.|Làm việc ở nhà đòi hỏi nhiều trách nhiệm tự thân.
+die Anerkennung|sự công nhận|Anerkennung motiviert mehr als Geld.|Sự công nhận tạo động lực hơn tiền.
+effizient|hiệu quả|Kurze Besprechungen sind effizienter.|Họp ngắn hiệu quả hơn.
+zuständig für|phụ trách|Wer ist für die Technik zuständig?|Ai phụ trách kỹ thuật?
+überlastet|quá tải|Das Personal ist völlig überlastet.|Nhân viên hoàn toàn quá tải.
+wettbewerbsfähig|có sức cạnh tranh|Kleine Betriebe bleiben durch Qualität wettbewerbsfähig.|Doanh nghiệp nhỏ giữ sức cạnh tranh nhờ chất lượng.
+vielfältig|đa dạng|Die Aufgaben sind vielfältig.|Nhiệm vụ rất đa dạng.
+bewältigen|giải quyết, vượt qua|Allein ist das nicht zu bewältigen.|Một mình không thể giải quyết được.
+umsetzen|thực hiện|Die Idee wurde schnell umgesetzt.|Ý tưởng được thực hiện nhanh chóng.
+vertreten|thay thế, đại diện|Ich vertrete meine Kollegin im August.|Tháng Tám tôi làm thay đồng nghiệp.
+verschieben|dời lại|Wir müssen die Sitzung verschieben.|Chúng ta phải dời cuộc họp.
+sich durchsetzen|khẳng định được, phổ biến|Das neue Modell hat sich durchgesetzt.|Mô hình mới đã phổ biến.
+überfordern|đòi hỏi quá sức|Die vielen E-Mails überfordern mich.|Quá nhiều email làm tôi quá sức.
+beitragen zu|góp phần vào|Alle haben zum Erfolg beigetragen.|Mọi người đều góp phần vào thành công.
+einführen|áp dụng, đưa vào|Die Firma führt flexible Arbeitszeiten ein.|Công ty áp dụng giờ làm linh hoạt.
+aushandeln|thương lượng|Das Gehalt kann man aushandeln.|Lương có thể thương lượng.
+delegieren|giao việc|Gute Chefs delegieren Aufgaben.|Sếp giỏi biết giao việc.
+@g Cách nói thay cho câu bị động
+: Cách nói | Ý nghĩa | Ví dụ
+: sich lassen + Infinitiv | có thể được | Das lässt sich ändern.
+: sein + zu + Infinitiv | có thể hoặc phải được | Die Tür ist zu schließen.
+: tính từ đuôi bar | có thể được | Das ist machbar.
+: man | người ta | Man kann das ändern.
+**sein + zu**: nghĩa có thể hay phải tùy ngữ cảnh. Động từ tách có zu ở giữa: ab**zu**geben.
+> Das Problem lässt sich leicht lösen. | Vấn đề có thể giải quyết dễ dàng.
+> Das Formular ist bis Montag abzugeben. | Mẫu đơn phải nộp trước thứ Hai.
+@q
+c|Der Termin ___ sich leider nicht verschieben.|lässt;kann;wird|sich lassen + Infinitiv: có thể được.|Lịch hẹn tiếc là không dời được.
+c|Die Fragen sind schriftlich ___.|zu beantworten;beantworten;zu beantwortet|sein + zu + Infinitiv.|Các câu hỏi phải được trả lời bằng văn bản.
+c|Ihre Schrift ist kaum ___.|lesbar;lesen;gelesen|đuôi bar: có thể đọc được.|Chữ của cô ấy hầu như không đọc được.
+g|Diese Aufgabe ist allein nicht ___ schaffen.|zu|sein + zu + Infinitiv.|Nhiệm vụ này một mình không làm nổi.
+g|Alte Geräte ___ sich oft reparieren. (lassen)|lassen|Geräte số nhiều: lassen.|Thiết bị cũ thường có thể sửa được.
+g|Das Wasser kann man trinken. Es ist ___.|trinkbar|trinken + bar.|Nước này uống được.
+o|Vấn đề có thể giải quyết dễ dàng.|Das Problem lässt sich leicht lösen.|lässt sich ở giữa, lösen cuối câu.
+f|Das Fenster lässt nicht öffnen.|Das Fenster lässt sich nicht öffnen.|Thiếu sich: sich öffnen lassen.|Cửa sổ không mở được.
+f|Die Rechnung ist bis Freitag bezahlen.|Die Rechnung ist bis Freitag zu bezahlen.|sein cần zu trước động từ.|Hóa đơn phải được thanh toán trước thứ Sáu.
+@g Passiv Perfekt, Plusquamperfekt và Zustandspassiv
+: Thì | Cấu trúc | Ví dụ
+: Perfekt | ist + Partizip II + worden | Er ist entlassen worden.
+: Plusquamperfekt | war + Partizip II + worden | Er war entlassen worden.
+: Trạng thái | ist + Partizip II | Die Tür ist geschlossen.
+Trong bị động dùng **worden**, không dùng geworden. Không có worden thì câu chỉ **kết quả**, không chỉ quá trình.
+> Der Vertrag ist gestern unterschrieben worden. | Hợp đồng đã được ký hôm qua.
+> Der Vertrag ist schon unterschrieben. | Hợp đồng đã ký rồi.
+@q
+c|Die Stelle ist schon vergeben ___.|worden;geworden;werden|Bị động Perfekt: worden.|Chỗ làm đã được giao rồi.
+c|Das Büro ___ letzte Woche renoviert worden.|ist;hat;wird|Bị động Perfekt dùng sein.|Văn phòng đã được sửa tuần trước.
+c|Komm rein, die Tür ist ___.|geöffnet;geöffnet worden sein;öffnen|Trạng thái: sein + Partizip II.|Vào đi, cửa đang mở.
+g|Zwei Mitarbeiter ___ eingestellt worden. (Perfekt)|sind|Số nhiều: sind … worden.|Hai nhân viên đã được tuyển.
+g|Nachdem alles besprochen ___ war, gingen wir.|worden|Plusquamperfekt bị động: besprochen worden war.|Sau khi mọi thứ đã được bàn xong chúng tôi ra về.
+o|Hợp đồng đã được ký hôm qua.|Der Vertrag ist gestern unterschrieben worden.|unterschrieben worden đứng cuối câu.
+o|Hợp đồng đã ký rồi.|Der Vertrag ist schon unterschrieben.|Kết quả nên không có worden.
+f|Das Projekt ist verschoben geworden.|Das Projekt ist verschoben worden.|Trong câu bị động dùng worden.|Dự án đã bị dời lại.
+f|Er hat gestern entlassen worden.|Er ist gestern entlassen worden.|Bị động Perfekt đi với sein.|Hôm qua anh ấy bị cho nghỉ việc.
+@l Radiogespräch: Die Vier-Tage-Woche
+N: Weniger arbeiten, gleich viel verdienen: Darüber spreche ich mit der Unternehmerin Judith Arnold und dem Gewerkschafter Ralf Stein. Frau Arnold, bei Ihnen gilt seit zwei Jahren die Vier-Tage-Woche.|Làm ít hơn mà lương như cũ: tôi trao đổi với chủ doanh nghiệp Judith Arnold và cán bộ công đoàn Ralf Stein. Chị Arnold, chỗ chị áp dụng tuần bốn ngày hai năm nay.
+F: Richtig, und die meisten Befürchtungen haben sich nicht bestätigt. Wir erledigen in vier Tagen dasselbe wie früher in fünf.|Đúng vậy, và hầu hết nỗi lo đã không xảy ra. Bốn ngày chúng tôi làm xong việc bằng năm ngày trước đây.
+N: Wie ist das möglich?|Sao có thể như vậy?
+F: Wir haben unnötige Besprechungen gestrichen. Außerdem ist die Zahl der Krankheitstage um ein Drittel gesunken.|Chúng tôi bỏ các cuộc họp không cần thiết. Ngoài ra số ngày nghỉ ốm giảm một phần ba.
+M: Das freut mich. Ich warne allerdings davor, einfach zehn Stunden am Tag zu arbeiten. Das ist keine Entlastung, sondern nur eine andere Verteilung.|Tôi mừng. Nhưng tôi cảnh báo việc chỉ đơn giản làm mười tiếng một ngày. Đó không phải giảm tải mà chỉ là chia lại.
+F: Da gebe ich Ihnen recht. Bei uns sind es tatsächlich nur zweiunddreißig Stunden.|Điểm đó tôi đồng ý với anh. Chỗ chúng tôi thật sự chỉ ba mươi hai tiếng.
+N: Lässt sich das Modell auf jeden Betrieb übertragen?|Mô hình này có áp dụng được cho mọi doanh nghiệp không?
+F: Nein. In einem Krankenhaus oder Restaurant bräuchte man mehr Personal, und das ist kaum zu finden.|Không. Ở bệnh viện hoặc nhà hàng sẽ cần thêm nhân viên, mà hầu như không tìm được.
+M: Gerade dort wäre es aber nötig! Viele geben den Beruf ja wegen der hohen Belastung auf. Bessere Bedingungen würden Menschen zurückholen.|Nhưng chính ở đó lại cần! Nhiều người bỏ nghề vì áp lực cao. Điều kiện tốt hơn sẽ kéo họ quay lại.
+N: Wird die Vier-Tage-Woche also bald normal sein?|Vậy tuần bốn ngày sẽ sớm trở thành bình thường?
+F: Ich glaube, in zehn Jahren wird man sich über die Frage wundern.|Tôi tin mười năm nữa người ta sẽ ngạc nhiên vì câu hỏi này.
+M: So optimistisch bin ich nicht. Ohne Druck der Beschäftigten wird sich wenig ändern.|Tôi không lạc quan thế. Không có sức ép của người lao động thì ít thay đổi.
+@q
+c|Wie schafft die Firma die Arbeit in vier Tagen?|Es gibt weniger Besprechungen.;Es wurden Leute eingestellt.;Man arbeitet länger am Tag.|Wir haben unnötige Besprechungen gestrichen.|Công ty làm xong việc trong bốn ngày bằng cách nào?|Ít họp hơn.;Tuyển thêm người.;Làm lâu hơn mỗi ngày.
+t|In der Firma von Frau Arnold fehlen die Leute jetzt öfter wegen Krankheit.|F|Số ngày nghỉ ốm giảm một phần ba.|Ở công ty chị Arnold giờ nhân viên nghỉ ốm nhiều hơn.
+c|Wovor warnt Herr Stein?|vor zu langen Arbeitstagen;vor niedrigeren Löhnen;vor mehr Personal|Ich warne davor, einfach zehn Stunden am Tag zu arbeiten.|Ông Stein cảnh báo điều gì?|ngày làm quá dài;lương thấp hơn;nhiều nhân viên hơn
+c|Warum ist das Modell in Krankenhäusern schwierig?|Es fehlt Personal.;Die Patienten sind dagegen.;Es ist verboten.|bräuchte man mehr Personal, das ist kaum zu finden.|Vì sao mô hình khó ở bệnh viện?|Thiếu nhân lực.;Bệnh nhân phản đối.;Bị cấm.
+t|Herr Stein glaubt, dass sich das Modell von allein durchsetzt.|F|Ohne Druck der Beschäftigten wird sich wenig ändern.|Ông Stein tin mô hình sẽ tự phổ biến.
+@r Wenn die Chefin nicht mehr Chefin heißt
+In der Softwarefirma Klarwerk in Erfurt gibt es weder Abteilungsleiter noch feste Büros.|Ở công ty phần mềm Klarwerk tại Erfurt không có trưởng phòng cũng không có văn phòng cố định.
+Vor fünf Jahren schaffte Gründerin Nora Thiele ihre eigene Position ab. „Ich war der Flaschenhals“, sagt sie. „Jede Entscheidung ist über meinen Tisch gegangen.“|Năm năm trước nhà sáng lập Nora Thiele bỏ chính vị trí của mình. „Tôi là nút thắt cổ chai“, chị nói. „Mọi quyết định đều phải qua bàn tôi.“
+Seitdem entscheiden die vierzig Beschäftigten in kleinen Teams selbst: über Aufträge, Urlaub und sogar über Gehälter.|Từ đó bốn mươi nhân viên tự quyết định trong các nhóm nhỏ: về đơn hàng, nghỉ phép và cả lương.
+Wer mehr verdienen möchte, muss seinen Wunsch vor den Kollegen begründen. Alle Gehälter sind im Unternehmen bekannt.|Ai muốn lương cao hơn phải nêu lý do trước đồng nghiệp. Mọi mức lương đều công khai trong công ty.
+Das klingt nach Freiheit, verlangt aber viel Eigenverantwortung. Im ersten Jahr verließen sechs Mitarbeiter die Firma, weil sie sich überfordert fühlten.|Nghe có vẻ tự do, nhưng đòi hỏi nhiều trách nhiệm. Năm đầu sáu nhân viên rời công ty vì thấy quá sức.
+„Manche wollen klare Anweisungen, und das ist völlig in Ordnung“, betont Thiele.|„Một số người muốn chỉ dẫn rõ ràng, và điều đó hoàn toàn bình thường“, chị Thiele nhấn mạnh.
+Die Arbeitspsychologin Greta Mohn beobachtet solche Modelle seit Langem. Sie ließen sich ihrer Meinung nach nur umsetzen, wenn Konflikte offen angesprochen würden.|Nhà tâm lý học lao động Greta Mohn theo dõi các mô hình như vậy từ lâu. Theo bà, chúng chỉ thực hiện được khi mâu thuẫn được nói ra công khai.
+„Auch ohne Titel entstehen Hierarchien, nur eben unsichtbare. Wer am lautesten redet, setzt sich durch.“|„Không có chức danh thì thứ bậc vẫn hình thành, chỉ là vô hình. Ai nói to nhất thì thắng.“
+Klarwerk hat darauf reagiert: In jeder Sitzung leitet reihum jemand anderes das Gespräch.|Klarwerk đã có cách ứng phó: mỗi cuộc họp lần lượt một người khác điều hành.
+Wirtschaftlich geht es dem Betrieb gut. Der Umsatz ist seit der Umstellung um die Hälfte gestiegen, und auf eine freie Stelle kommen achtzig Bewerbungen.|Về kinh tế công ty đang tốt. Từ khi thay đổi doanh thu tăng một nửa, và mỗi chỗ trống có tám mươi đơn ứng tuyển.
+@q
+c|Warum gab Nora Thiele ihre Position auf?|Alles hing von ihr ab.;Sie wollte weniger arbeiten.;Die Kollegen waren unzufrieden.|Jede Entscheidung ist über meinen Tisch gegangen.|Vì sao Nora Thiele bỏ vị trí của mình?|Mọi thứ phụ thuộc vào chị.;Chị muốn làm ít hơn.;Đồng nghiệp không hài lòng.
+t|Die Beschäftigten wissen, was die anderen verdienen.|R|Alle Gehälter sind im Unternehmen bekannt.|Nhân viên biết người khác lương bao nhiêu.
+c|Warum kündigten einige im ersten Jahr?|Ihnen war es zu viel Verantwortung.;Sie bekamen weniger Geld.;Sie hatten Streit mit der Chefin.|weil sie sich überfordert fühlten.|Vì sao một số người nghỉ việc năm đầu?|Quá nhiều trách nhiệm với họ.;Họ nhận ít tiền hơn.;Họ cãi nhau với sếp.
+c|Was kritisiert Frau Mohn an solchen Modellen?|Es gibt versteckte Machtverhältnisse.;Sie sind zu teuer.;Niemand spricht miteinander.|entstehen Hierarchien, nur eben unsichtbare.|Bà Mohn phê bình điều gì?|Có quyền lực ngầm.;Quá tốn kém.;Không ai nói chuyện với nhau.
+t|Die Firma findet nur schwer neue Mitarbeiter.|F|auf eine freie Stelle kommen achtzig Bewerbungen.|Công ty khó tìm nhân viên mới.
+@s Thảo luận: „Mọi nhân viên có nên biết lương của nhau không?“ Nêu lập luận, đáp lại ý kiến phản đối và kết luận.
+Dieses Problem lässt sich nicht so einfach lösen.|Vấn đề này không dễ giải quyết như vậy.
+Die Unterlagen sind bis Freitag einzureichen.|Hồ sơ phải nộp trước thứ Sáu.
+Ihr Argument leuchtet mir ein, trotzdem sehe ich ein Risiko.|Lập luận của anh chị hợp lý, dù vậy tôi thấy có rủi ro.
+Lassen Sie uns einen Kompromiss finden.|Chúng ta hãy tìm một thỏa hiệp.
+@sq
+Welche Vor- und Nachteile hat flexible Arbeitszeit?|Ein großer Vorteil ist, dass sich Beruf und Familie besser vereinbaren lassen. Man kann zum Beispiel nachmittags die Kinder abholen und abends weiterarbeiten. Nachteilig ist allerdings, dass die Grenze zwischen Arbeit und Freizeit verschwimmt. Ohne klare Regeln arbeitet man am Ende mehr als vorher.|Giờ làm linh hoạt có ưu và nhược điểm gì?|Ưu điểm lớn là dễ dung hòa công việc và gia đình hơn. Ví dụ chiều có thể đón con rồi tối làm tiếp. Nhưng bất lợi là ranh giới giữa công việc và thời gian rảnh bị mờ đi. Không có quy tắc rõ ràng thì cuối cùng làm nhiều hơn trước.
+Was macht einen guten Chef oder eine gute Chefin aus?|Eine gute Führungskraft hört zu und vertraut ihren Leuten. Sie delegiert Aufgaben, statt alles selbst zu kontrollieren, und sie zeigt Anerkennung. Wichtig finde ich auch, dass Kritik unter vier Augen geäußert wird und nicht vor der ganzen Gruppe.|Điều gì làm nên một người sếp tốt?|Người lãnh đạo tốt biết lắng nghe và tin nhân viên. Họ giao việc thay vì tự kiểm soát mọi thứ, và biết công nhận. Tôi cũng thấy quan trọng là phê bình được nói riêng chứ không trước cả nhóm.
+Würden Sie für mehr Geld einen Beruf wählen, der Ihnen nicht gefällt?|Für kurze Zeit vielleicht, wenn ich dringend Geld bräuchte. Auf Dauer würde mich das aber unglücklich machen, denn man verbringt sehr viel Zeit bei der Arbeit. Ich habe lieber ein kleineres Gehalt und dafür Kollegen, mit denen ich gern zusammenarbeite.|Bạn có chọn nghề mình không thích để được nhiều tiền hơn không?|Trong thời gian ngắn thì có thể, nếu tôi cần tiền gấp. Nhưng về lâu dài điều đó sẽ làm tôi không hạnh phúc, vì ta dành rất nhiều thời gian cho công việc. Tôi thà lương thấp hơn mà có những đồng nghiệp mình thích làm cùng.
+@wr Bạn làm việc ở một công ty. Từ vài tuần nay bạn phải làm thay hai đồng nghiệp bị ốm. Viết tin nhắn cho sếp, ông Brandner (khoảng 100 từ).|Miêu tả tình hình hiện tại;Bày tỏ sự thông cảm;Nói hậu quả nếu không thay đổi;Đề nghị giải pháp|90|125
+Sehr geehrter Herr Brandner,|Kính gửi ông Brandner,
+seit fünf Wochen vertrete ich gleichzeitig Frau Lutz und Herrn Amari. Dadurch mache ich fast jeden Tag zwei Überstunden und kann meine eigenen Aufträge kaum noch rechtzeitig erledigen.|năm tuần nay tôi làm thay cùng lúc chị Lutz và anh Amari. Vì vậy gần như ngày nào tôi cũng làm thêm hai tiếng và hầu như không kịp xong việc của mình.
+Selbstverständlich verstehe ich, dass Krankheitsfälle nicht zu planen sind und dass Ersatz schwer zu finden ist.|Tất nhiên tôi hiểu rằng việc ốm đau không lường trước được và khó tìm người thay.
+Auf Dauer lässt sich diese Belastung jedoch nicht bewältigen. Ich fürchte, dass mir Fehler passieren und Kunden unzufrieden werden.|Tuy nhiên về lâu dài tôi không thể gánh nổi áp lực này. Tôi sợ mình sẽ mắc lỗi và khách hàng không hài lòng.
+Könnten die Aufgaben vielleicht im ganzen Team verteilt werden? Auch eine Aushilfe für drei Monate würde uns sehr helfen.|Có thể chia công việc cho cả nhóm được không? Một người phụ việc trong ba tháng cũng giúp chúng tôi nhiều.
+Gern würde ich mit Ihnen persönlich darüber sprechen.|Tôi rất muốn trao đổi trực tiếp với ông về việc này.
+Mit freundlichen Grüßen|Trân trọng
+Quang Do|Quang Đỗ

@@ -1,6 +1,6 @@
 # Igel Deutsch
 
-App học tiếng Đức cho người Việt theo cấu trúc Goethe. Hiện có trình độ A2 (13 bài) và B1 (12 bài); B2 đang được soạn. Mỗi bài có 6 chặng, 4 kỹ năng, sửa lỗi có giải thích và bài kiểm tra; mỗi trình độ có 2 đề thi thử theo cấu trúc Goethe. App chạy trên iPhone và dùng được khi không có mạng.
+App học tiếng Đức cho người Việt theo cấu trúc Goethe. Có ba trình độ: A2 (13 bài), B1 (12 bài) và B2 (12 bài). Mỗi bài có 6 chặng, 4 kỹ năng, sửa lỗi có giải thích và bài kiểm tra; mỗi trình độ có 2 đề thi thử theo cấu trúc Goethe. App chạy trên iPhone và dùng được khi không có mạng.
 
 **Mở app:** https://congvipkthd.github.io/deutsch-a2-viet/
 
@@ -33,13 +33,13 @@ Tiến độ lưu trên máy. Vào **Tiến độ** để lấy mã sao lưu.
 node src/build.js                                  # tạo lại docs/
 node test/suaLoi.js                                # độ chính xác của bộ sửa lỗi
 NODE_PATH=$(npm root -g) node test/chayThu.js      # chạy thử toàn app, cần Playwright và Chrome
-NODE_PATH=$(npm root -g) node test/capDo.js B1       # mọi bài và đề thi của một trình độ
+NODE_PATH=$(npm root -g) node test/capDo.js B1       # (hoặc B2) mọi bài và đề thi của một trình độ
 ```
 
 `src/amthanh/jobs.js` và `gen.py` chỉ cần khi đổi câu tiếng Đức có giọng đọc. Chúng dùng `sherpa-onnx<2`, `ffmpeg` và các giọng Piper đặt trong `~/tts/dl`.
 
 ## Nguồn
 
-- Đề thi thử là đề tự soạn theo cấu trúc Goethe-Zertifikat A2 và B1, không phải đề của Goethe-Institut.
+- Đề thi thử là đề tự soạn theo cấu trúc Goethe-Zertifikat A2, B1 và B2, không phải đề của Goethe-Institut.
 - Giọng đọc tạo bằng Piper: `thorsten` (CC0), `kerstin` (CC0), `karlsson` (dữ liệu M-AILABS).
 - Phông chữ Be Vietnam Pro, giấy phép OFL (`src/web/fonts/OFL.txt`).

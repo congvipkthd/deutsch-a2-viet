@@ -1,0 +1,125 @@
+#207|Stadt, Land und Wohnen|Thành thị, nông thôn và nhà ở|Bàn về phát triển đô thị và dùng câu quan hệ nâng cao.
+@w
+der Wohnraum|không gian ở, nhà ở|Bezahlbarer Wohnraum ist selten geworden.|Nhà ở giá vừa phải đã trở nên hiếm.
+die Infrastruktur|cơ sở hạ tầng|Auf dem Land fehlt oft die Infrastruktur.|Nông thôn thường thiếu cơ sở hạ tầng.
+der Bewohner, -|cư dân|Die Bewohner wehren sich gegen den Abriss.|Cư dân chống lại việc phá dỡ.
+der Stadtrand|ngoại ô, rìa thành phố|Am Stadtrand entstehen neue Siedlungen.|Ở rìa thành phố mọc lên các khu dân cư mới.
+die Siedlung, -en|khu dân cư|In der Siedlung kennt jeder jeden.|Trong khu dân cư ai cũng biết nhau.
+der Abriss|việc phá dỡ|Der Abriss des Hauses wurde gestoppt.|Việc phá dỡ ngôi nhà đã bị dừng.
+der Neubau, -ten|nhà mới xây|Im Neubau sind die Mieten doppelt so hoch.|Ở nhà mới xây tiền thuê cao gấp đôi.
+die Sanierung, -en|việc cải tạo|Nach der Sanierung stieg die Miete.|Sau khi cải tạo tiền thuê tăng.
+die Grünfläche, -n|mảng xanh|Grünflächen kühlen die Stadt im Sommer.|Mảng xanh làm mát thành phố vào mùa hè.
+der Leerstand|tình trạng bỏ trống|Der Leerstand in der Innenstadt nimmt zu.|Tình trạng bỏ trống ở trung tâm tăng lên.
+die Lebensqualität|chất lượng sống|Ein Park erhöht die Lebensqualität.|Một công viên nâng cao chất lượng sống.
+die Anbindung, -en|kết nối giao thông|Die Anbindung an die Autobahn ist gut.|Kết nối với đường cao tốc tốt.
+der Pendler, -|người đi làm xa hằng ngày|Pendler verbringen viel Zeit im Zug.|Người đi làm xa mất nhiều thời gian trên tàu.
+der Zuzug|sự chuyển đến|Der Zuzug junger Familien belebt das Dorf.|Các gia đình trẻ chuyển đến làm ngôi làng sống động.
+das Ballungsgebiet, -e|vùng đô thị đông dân|In Ballungsgebieten ist die Luft schlechter.|Ở vùng đô thị đông dân không khí kém hơn.
+die Barriere, -n|rào cản|Treppen sind für Rollstuhlfahrer eine Barriere.|Cầu thang là rào cản với người đi xe lăn.
+der Investor, -en|nhà đầu tư|Ein Investor kaufte die ganze Straße.|Một nhà đầu tư đã mua cả con phố.
+städtisch|thuộc thành phố|Das städtische Freibad öffnet im Mai.|Bể bơi ngoài trời của thành phố mở cửa tháng Năm.
+ländlich|thuộc nông thôn|Im ländlichen Raum fehlen Ärzte.|Ở vùng nông thôn thiếu bác sĩ.
+dicht besiedelt|đông dân cư|Das Ruhrgebiet ist dicht besiedelt.|Vùng Ruhr đông dân cư.
+abgelegen|hẻo lánh|Der Hof liegt sehr abgelegen.|Trang trại nằm rất hẻo lánh.
+lebendig|sống động|Das Viertel ist bunt und lebendig.|Khu phố đầy màu sắc và sống động.
+begehrt|được ưa chuộng|Wohnungen am See sind sehr begehrt.|Căn hộ bên hồ rất được ưa chuộng.
+überfüllt|quá đông|Morgens sind die Busse überfüllt.|Buổi sáng xe buýt quá đông.
+verdrängen|đẩy ra, lấn át|Hohe Mieten verdrängen alte Mieter.|Tiền thuê cao đẩy người thuê cũ đi.
+abreißen|phá dỡ|Das alte Kino wird abgerissen.|Rạp phim cũ sắp bị phá dỡ.
+umgestalten|thiết kế lại|Der Platz wird völlig umgestaltet.|Quảng trường được thiết kế lại hoàn toàn.
+sich ansiedeln|đến lập cơ sở, định cư|Am Bahnhof haben sich Start-ups angesiedelt.|Các công ty khởi nghiệp đã đến quanh nhà ga.
+planen|lập kế hoạch|Die Stadt plant ein autofreies Zentrum.|Thành phố lập kế hoạch một trung tâm không ô tô.
+errichten|xây dựng|Hier wird ein Hochhaus errichtet.|Ở đây đang xây một tòa nhà cao tầng.
+bevorzugen|ưa thích hơn|Ich bevorzuge eine ruhige Gegend.|Tôi thích một khu yên tĩnh hơn.
+vernachlässigen|bỏ bê|Der Spielplatz wurde lange vernachlässigt.|Sân chơi bị bỏ bê đã lâu.
+@g Relativsätze mit dessen và deren
+Quan hệ sở hữu trong câu quan hệ dùng **dessen** (der, das) và **deren** (die, số nhiều).
+: Danh từ đứng trước | Đại từ | Ví dụ
+: der Mann | dessen | der Mann, dessen Auto …
+: das Haus | dessen | das Haus, dessen Dach …
+: die Frau | deren | die Frau, deren Sohn …
+: die Leute | deren | die Leute, deren Miete …
+Sau dessen và deren **không có mạo từ**. Tính từ sau đó có đuôi như khi không có mạo từ.
+> Das Haus, dessen Dach kaputt ist, wird saniert. | Ngôi nhà có mái hỏng sẽ được cải tạo.
+> Die Mieter, deren Verträge enden, protestieren. | Những người thuê có hợp đồng hết hạn đang phản đối.
+@q
+c|Der Architekt, ___ Pläne gewonnen haben, kommt aus Wien.|dessen;deren;dem|der Architekt là giống đực: dessen.|Kiến trúc sư có bản thiết kế thắng giải đến từ Wien.
+c|Die Stadt, ___ Zentrum autofrei ist, wächst.|deren;dessen;die|die Stadt là giống cái: deren.|Thành phố có trung tâm không ô tô đang phát triển.
+c|Familien, ___ Kinder klein sind, suchen einen Garten.|deren;denen;dessen|Số nhiều: deren.|Các gia đình có con nhỏ tìm nhà có vườn.
+g|Das Dorf, ___ Schule geschlossen wurde, verliert Einwohner.|dessen|das Dorf: dessen.|Ngôi làng có trường bị đóng cửa đang mất dần dân.
+g|Meine Nachbarin, ___ Hund ständig bellt, zieht um.|deren|die Nachbarin: deren.|Bà hàng xóm có con chó sủa suốt sắp chuyển nhà.
+o|Ngôi nhà có mái hỏng sẽ được cải tạo.|Das Haus, dessen Dach kaputt ist, wird saniert.|Sau dessen là danh từ không có mạo từ.
+o|Những người thuê có hợp đồng hết hạn đang phản đối.|Die Mieter, deren Verträge enden, protestieren.|Số nhiều dùng deren.
+f|Der Mann, dessen das Auto brennt, ruft um Hilfe.|Der Mann, dessen Auto brennt, ruft um Hilfe.|Sau dessen không có mạo từ.|Người đàn ông có xe đang cháy kêu cứu.
+f|Die Frau, dessen Wohnung leer steht, wohnt in Rom.|Die Frau, deren Wohnung leer steht, wohnt in Rom.|die Frau: deren.|Người phụ nữ có căn hộ bỏ trống sống ở Rome.
+@g Relativsätze mit was, wo, wer
+: Từ | Dùng sau | Ví dụ
+: was | alles, etwas, nichts, das, cả câu trước | alles, was ich brauche
+: wo | nơi chốn, tên thành phố | die Stadt, wo ich wohne
+: wofür, worüber … | cả câu trước + giới từ | …, worüber ich mich freue
+: wer … (der) | người nói chung | Wer sucht, der findet.
+> Das ist alles, was ich weiß. | Đó là tất cả những gì tôi biết.
+> Er zog aufs Land, was mich überraschte. | Anh ấy chuyển về nông thôn, điều đó làm tôi ngạc nhiên.
+> Wer in der Stadt wohnt, braucht kein Auto. | Ai sống ở thành phố thì không cần ô tô.
+@q
+c|Es gibt nichts, ___ mir hier fehlt.|was;das;dass|Sau nichts dùng was.|Không có gì tôi thiếu ở đây.
+c|Ich wohne in Leipzig, ___ ich auch studiere.|wo;was;das|Sau tên thành phố dùng wo.|Tôi sống ở Leipzig, nơi tôi cũng học đại học.
+c|Die Miete steigt, ___ viele sich ärgern.|worüber;was;darüber|sich ärgern über, nói về cả câu: worüber.|Tiền thuê tăng, điều làm nhiều người bực.
+g|___ zuerst kommt, bekommt den besten Platz.|Wer|Người nói chung: wer.|Ai đến trước thì được chỗ tốt nhất.
+g|Das ist das Beste, ___ uns passieren konnte.|was|Sau so sánh nhất dạng danh từ dùng was.|Đó là điều tốt nhất có thể xảy ra với chúng tôi.
+o|Đó là tất cả những gì tôi biết.|Das ist alles, was ich weiß.|Sau alles dùng was, động từ cuối câu.
+o|Ai sống ở thành phố thì không cần ô tô.|Wer in der Stadt wohnt, braucht kein Auto.|braucht đứng ngay sau dấu phẩy.
+f|Alles, das er sagt, stimmt.|Alles, was er sagt, stimmt.|Sau alles dùng was.|Mọi điều anh ấy nói đều đúng.
+f|Sie hat gewonnen, das mich freut.|Sie hat gewonnen, was mich freut.|Nói về cả câu trước dùng was.|Cô ấy đã thắng, điều đó làm tôi vui.
+@l Interview: Zurück aufs Land?
+N: Junge Familien ziehen wieder aufs Dorf, heißt es. Stimmt das, Herr Doktor Kern?|Nghe nói các gia đình trẻ lại chuyển về làng. Có đúng không, tiến sĩ Kern?
+M: Ja, die Zahlen sind eindeutig. Seit 2017 gewinnen viele ländliche Gemeinden Einwohner, was lange niemand erwartet hatte.|Đúng, số liệu rất rõ. Từ năm 2017 nhiều xã nông thôn tăng dân, điều mà lâu nay không ai ngờ.
+N: Liegt das am Homeoffice?|Có phải do làm việc ở nhà không?
+M: Das hat den Trend beschleunigt, aber nicht ausgelöst. Hauptgrund sind die Wohnkosten. Wer in München eine Vierzimmerwohnung sucht, gibt irgendwann auf.|Điều đó đẩy nhanh xu hướng nhưng không gây ra nó. Lý do chính là chi phí nhà ở. Ai tìm căn hộ bốn phòng ở München thì đến lúc nào đó sẽ bỏ cuộc.
+N: Und werden die Leute auf dem Land glücklich?|Và người ta có hạnh phúc ở nông thôn không?
+M: Die meisten schon. Unzufrieden sind vor allem Eltern von Jugendlichen, deren Alltag nur noch aus Fahrten besteht: zum Sport, zu Freunden, zum Arzt.|Phần lớn là có. Không hài lòng chủ yếu là cha mẹ có con tuổi thiếu niên, những người mà cuộc sống hằng ngày chỉ còn là lái xe: đi tập thể thao, đến nhà bạn, đi bác sĩ.
+N: Wie reagieren die Alteingesessenen?|Người sống lâu năm ở đó phản ứng thế nào?
+M: Gemischt. Sie freuen sich, dass die Schule erhalten bleibt. Gleichzeitig steigen auch dort die Preise, und Neue beschweren sich über den Hahn am Morgen.|Lẫn lộn. Họ vui vì trường học được giữ lại. Đồng thời giá ở đó cũng tăng, và người mới đến than phiền về tiếng gà buổi sáng.
+N: Was empfehlen Sie jemandem, der umziehen möchte?|Ông khuyên gì cho người muốn chuyển đi?
+M: Mieten Sie zunächst für ein Jahr, statt sofort zu bauen. Und verbringen Sie unbedingt einen November dort, nicht nur einen sonnigen Mai.|Trước tiên hãy thuê một năm thay vì xây nhà ngay. Và nhất định hãy sống ở đó một tháng Mười một, đừng chỉ một tháng Năm nắng đẹp.
+@q
+c|Was ist der wichtigste Grund für den Umzug aufs Land?|die Preise in der Stadt;das Arbeiten von zu Hause;die gute Luft|Hauptgrund sind die Wohnkosten.|Lý do quan trọng nhất để chuyển về nông thôn là gì?|giá cả ở thành phố;làm việc ở nhà;không khí tốt
+c|Wer ist auf dem Land oft unzufrieden?|Eltern älterer Kinder;alleinstehende Männer;Rentner|vor allem Eltern von Jugendlichen.|Ai thường không hài lòng ở nông thôn?|cha mẹ có con lớn;đàn ông độc thân;người về hưu
+t|Die alten Dorfbewohner sehen nur Nachteile.|F|Gemischt. Sie freuen sich, dass die Schule erhalten bleibt.|Dân làng lâu năm chỉ thấy bất lợi.
+c|Was rät Herr Kern?|erst einmal zu mieten;schnell ein Haus zu bauen;im Sommer umzuziehen|Mieten Sie zunächst für ein Jahr.|Ông Kern khuyên gì?|trước tiên hãy thuê;nhanh chóng xây nhà;chuyển nhà vào mùa hè
+t|Man sollte das Dorf auch bei schlechtem Wetter kennenlernen.|R|verbringen Sie einen November dort, nicht nur einen sonnigen Mai.|Nên tìm hiểu ngôi làng cả khi thời tiết xấu.
+@r Superblocks: Wenn die Straße zum Wohnzimmer wird
+In Barcelona begann es 2016 mit einem Experiment, das viele Autofahrer empörte.|Ở Barcelona mọi chuyện bắt đầu năm 2016 bằng một thử nghiệm làm nhiều người lái xe phẫn nộ.
+Neun Häuserblocks wurden zu einem sogenannten Superblock zusammengefasst, in dessen Innerem nur noch Anwohner und Lieferanten fahren dürfen, und zwar im Schritttempo.|Chín khối nhà được gộp thành một siêu khối, bên trong chỉ cư dân và người giao hàng được chạy xe, và với tốc độ đi bộ.
+Wo früher Autos parkten, stehen heute Bänke, Bäume und Tischtennisplatten.|Nơi trước đây đỗ ô tô, nay có ghế dài, cây xanh và bàn bóng bàn.
+Mehrere deutsche Städte, darunter Leipzig und Stuttgart, haben die Idee inzwischen übernommen.|Nhiều thành phố Đức, trong đó có Leipzig và Stuttgart, nay đã tiếp thu ý tưởng này.
+Die Ladenbesitzerin Mira Kolb war anfangs entschieden dagegen. „Ich hatte Angst, dass niemand mehr zu mir kommt“, sagt sie.|Chủ tiệm Mira Kolb lúc đầu kiên quyết phản đối. „Tôi sợ không còn ai đến chỗ tôi“, chị nói.
+Tatsächlich verlor sie im ersten Halbjahr Kunden, deren Weg mit dem Auto zu umständlich geworden war. Dafür kamen Spaziergänger, die länger blieben und mehr kauften.|Thật ra nửa năm đầu chị mất những khách mà đường đi ô tô trở nên quá phiền. Bù lại có người đi dạo, họ ở lại lâu hơn và mua nhiều hơn.
+Kritiker weisen auf ein anderes Problem hin: Der Verkehr verschwinde nicht, er verlagere sich nur in die Nachbarstraßen.|Người phê bình chỉ ra vấn đề khác: giao thông không biến mất mà chỉ dồn sang các phố bên cạnh.
+Messungen geben ihnen teilweise recht. In den ersten Monaten nahm der Verkehr ringsum zu, ging danach aber zurück, weil viele auf Bus oder Rad umstiegen.|Đo đạc cho thấy họ đúng một phần. Những tháng đầu xe cộ xung quanh tăng, nhưng sau đó giảm vì nhiều người chuyển sang xe buýt hoặc xe đạp.
+Schwerer wiegt die Sorge, dass schönere Straßen höhere Mieten bedeuten und ausgerechnet diejenigen verdrängt werden, für die das Projekt gedacht war.|Đáng lo hơn là đường đẹp hơn đồng nghĩa với tiền thuê cao hơn, và chính những người mà dự án nhắm tới lại bị đẩy đi.
+Stadtplanerin Eva Dorn fordert deshalb, Umbau und Mieterschutz immer zusammen zu planen.|Vì vậy nhà quy hoạch Eva Dorn yêu cầu luôn lập kế hoạch cải tạo cùng với bảo vệ người thuê nhà.
+@q
+t|In einem Superblock sind Autos vollständig verboten.|F|nur noch Anwohner und Lieferanten fahren dürfen.|Trong siêu khối ô tô bị cấm hoàn toàn.
+c|Wie veränderte sich das Geschäft von Mira Kolb?|Sie bekam andere Kunden.;Sie musste schließen.;Es änderte sich nichts.|verlor Kunden. Dafür kamen Spaziergänger.|Cửa hàng của Mira Kolb thay đổi thế nào?|Chị có những khách khác.;Chị phải đóng cửa.;Không có gì thay đổi.
+c|Was zeigen die Messungen?|Der Verkehr stieg nur vorübergehend.;Der Verkehr nahm dauerhaft zu.;Es gab nie mehr Verkehr.|nahm zu, ging danach aber zurück.|Đo đạc cho thấy gì?|Xe cộ chỉ tăng tạm thời.;Xe cộ tăng lâu dài.;Xe cộ chưa bao giờ tăng.
+c|Welche Gefahr ist besonders ernst?|Die Mieten könnten steigen.;Es gibt zu wenig Bäume.;Es wird nachts zu laut.|dass schönere Straßen höhere Mieten bedeuten.|Nguy cơ nào đặc biệt nghiêm trọng?|Tiền thuê có thể tăng.;Có quá ít cây.;Ban đêm quá ồn.
+t|Frau Dorn will Mieter beim Umbau schützen.|R|Umbau und Mieterschutz immer zusammen zu planen.|Bà Dorn muốn bảo vệ người thuê khi cải tạo.
+@s Thuyết trình 4 phút: „Các hình thức nhà ở khác nhau“. Nêu các hình thức, miêu tả một hình thức kỹ hơn, ưu nhược điểm và ý kiến.
+Es gibt vieles, was für das Leben auf dem Land spricht.|Có nhiều điều ủng hộ cuộc sống ở nông thôn.
+Wer zentral wohnt, bezahlt meistens mehr Miete.|Ai sống ở trung tâm thường trả tiền thuê nhiều hơn.
+Ein Beispiel dafür ist ein Haus, dessen Garten allen gehört.|Một ví dụ là ngôi nhà có khu vườn thuộc về mọi người.
+Meiner Einschätzung nach überwiegen die Vorteile.|Theo đánh giá của tôi ưu điểm nhiều hơn.
+@sq
+Möchten Sie lieber in der Stadt oder auf dem Land leben?|Im Moment bevorzuge ich die Stadt, weil ich alles zu Fuß erreiche und viele Leute kennenlerne. Wenn ich einmal Kinder habe, könnte ich mir ein Dorf mit guter Anbindung vorstellen. Entscheidend wäre für mich, dass es dort eine Schule und einen Bahnhof gibt.|Bạn thích sống ở thành phố hay nông thôn hơn?|Hiện tại tôi thích thành phố hơn vì đi bộ đến đâu cũng được và quen nhiều người. Khi có con, tôi có thể hình dung sống ở một ngôi làng có giao thông tốt. Điều quyết định với tôi là ở đó có trường học và nhà ga.
+Was müsste sich in Ihrer Stadt ändern?|Vor allem fehlt bezahlbarer Wohnraum. Viele Büros stehen leer, während junge Familien monatelang suchen. Man könnte solche Gebäude umbauen, statt am Stadtrand neue Flächen zu nutzen. Außerdem wünsche ich mir mehr Grünflächen, die im Sommer Schatten bieten.|Thành phố của bạn cần thay đổi điều gì?|Trước hết là thiếu nhà ở vừa túi tiền. Nhiều văn phòng bỏ trống trong khi các gia đình trẻ tìm nhà hàng tháng trời. Có thể cải tạo những tòa nhà đó thay vì dùng đất mới ở rìa thành phố. Ngoài ra tôi mong có thêm mảng xanh cho bóng mát vào mùa hè.
+Was halten Sie von autofreien Innenstädten?|Ich finde die Idee gut, vorausgesetzt, es gibt genügend Busse und Bahnen. Die Luft wird sauberer, und die Menschen halten sich länger draußen auf. Für ältere oder kranke Personen braucht man allerdings Ausnahmen, sonst werden sie ausgeschlossen.|Bạn nghĩ gì về trung tâm thành phố không ô tô?|Tôi thấy ý tưởng hay, với điều kiện có đủ xe buýt và tàu. Không khí sạch hơn và mọi người ở ngoài trời lâu hơn. Tuy nhiên với người già hoặc người bệnh cần có ngoại lệ, nếu không họ bị gạt ra ngoài.
+@wr Bạn muốn tổ chức lễ hội khu phố nhưng thành phố đã từ chối đơn. Viết tin nhắn cho ông Althaus, người phụ trách ở tòa thị chính (khoảng 100 từ).|Bày tỏ sự thất vọng về việc bị từ chối;Bày tỏ sự thông cảm với lo ngại của thành phố;Giải thích vì sao lễ hội quan trọng;Đề nghị một giải pháp|90|125
+Sehr geehrter Herr Althaus,|Kính gửi ông Althaus,
+gestern habe ich erfahren, dass unser Antrag für das Straßenfest am 14. Juni abgelehnt wurde. Darüber sind wir sehr enttäuscht, zumal wir seit Monaten planen.|hôm qua tôi được biết đơn xin tổ chức lễ hội đường phố ngày 14 tháng Sáu bị từ chối. Chúng tôi rất thất vọng, nhất là vì đã lên kế hoạch nhiều tháng.
+Natürlich verstehen wir, dass Sie sich Sorgen um den Lärm und die Rettungswege machen.|Tất nhiên chúng tôi hiểu ông lo về tiếng ồn và lối đi cho xe cứu hộ.
+Für unser Viertel ist das Fest jedoch wichtig. Viele Bewohner sind neu zugezogen und kennen ihre Nachbarn noch nicht.|Tuy nhiên lễ hội quan trọng với khu phố chúng tôi. Nhiều cư dân mới chuyển đến và chưa quen hàng xóm.
+Könnten wir das Fest vielleicht auf den Parkplatz der Schule verlegen und schon um 21 Uhr beenden? So bliebe die Straße frei, und niemand würde beim Schlafen gestört.|Có lẽ chúng tôi có thể chuyển lễ hội sang bãi đỗ xe của trường và kết thúc lúc 21 giờ? Như vậy đường vẫn thông và không ai bị mất ngủ.
+Gern komme ich zu einem Gespräch ins Rathaus.|Tôi sẵn sàng đến tòa thị chính để trao đổi.
+Mit freundlichen Grüßen|Trân trọng
+Thu Vo|Thu Võ

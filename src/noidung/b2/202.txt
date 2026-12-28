@@ -1,0 +1,125 @@
+#202|Bildung und Wissenschaft|Giáo dục và khoa học|Hiểu bài viết khoa học, nói về đại học và dùng văn phong danh từ.
+@w
+die Bildung|giáo dục, học vấn|Bildung ist der Schlüssel zum Erfolg.|Giáo dục là chìa khóa của thành công.
+die Wissenschaft, -en|khoa học|Sie hat ihr Leben der Wissenschaft gewidmet.|Bà đã cống hiến cuộc đời cho khoa học.
+die Erkenntnis, -se|nhận thức, kết quả nghiên cứu|Die Studie brachte neue Erkenntnisse.|Nghiên cứu mang lại những hiểu biết mới.
+die Untersuchungsreihe, -n|chuỗi khảo sát|Die Untersuchungsreihe läuft seit zehn Jahren.|Chuỗi khảo sát diễn ra mười năm nay.
+die Vorlesung, -en|bài giảng đại học|Die Vorlesung beginnt um zehn Uhr.|Bài giảng bắt đầu lúc mười giờ.
+das Seminar, -e|buổi xê-mi-na|Im Seminar diskutieren wir viel.|Trong xê-mi-na chúng tôi thảo luận nhiều.
+die Hochschule, -n|trường đại học|Die Hochschule bietet Onlinekurse an.|Trường đại học có các khóa trực tuyến.
+das Stipendium, Stipendien|học bổng|Er finanziert das Studium mit einem Stipendium.|Anh ấy trang trải việc học bằng học bổng.
+die Fachrichtung, -en|chuyên ngành|Welche Fachrichtung haben Sie gewählt?|Bạn đã chọn chuyên ngành nào?
+die Studienrichtung, -en|hướng ngành học|Nach zwei Semestern wechselte er die Studienrichtung.|Sau hai học kỳ anh ấy đổi hướng ngành học.
+die Fähigkeiten (Pl.)|các năng lực|Kritisches Denken gehört zu den wichtigsten Fähigkeiten.|Tư duy phản biện thuộc những năng lực quan trọng nhất.
+das Gehirn, -e|bộ não|Das Gehirn arbeitet auch nachts.|Bộ não làm việc cả ban đêm.
+die Aufmerksamkeit|sự chú ý|Die Aufmerksamkeit lässt nach vierzig Minuten nach.|Sự chú ý giảm sau bốn mươi phút.
+die Voraussage, -n|dự đoán|Die Voraussage hat sich bestätigt.|Dự đoán đã được xác nhận.
+der Zusammenhang, "-e|mối liên hệ|Es besteht ein Zusammenhang zwischen Schlaf und Leistung.|Có mối liên hệ giữa giấc ngủ và thành tích.
+der Begriff, -e|khái niệm|Erklären Sie bitte diesen Begriff.|Xin giải thích khái niệm này.
+die Gliederung, -en|dàn ý|Schreiben Sie zuerst eine Gliederung.|Trước tiên hãy viết dàn ý.
+das Fachwissen|kiến thức chuyên môn|Ihr Fachwissen ist beeindruckend.|Kiến thức chuyên môn của cô ấy thật ấn tượng.
+die Chancengleichheit|cơ hội bình đẳng|Kostenlose Kitas fördern die Chancengleichheit.|Nhà trẻ miễn phí thúc đẩy cơ hội bình đẳng.
+wissenschaftlich|thuộc về khoa học|Die Methode ist wissenschaftlich geprüft.|Phương pháp đã được kiểm chứng khoa học.
+gründlich|kỹ lưỡng|Er hat sich gründlich vorbereitet.|Anh ấy đã chuẩn bị kỹ lưỡng.
+anspruchsvoll|đòi hỏi cao|Das Studium ist sehr anspruchsvoll.|Việc học đại học đòi hỏi rất cao.
+umstritten|gây tranh cãi|Noten in der Grundschule sind umstritten.|Điểm số ở tiểu học còn gây tranh cãi.
+erforschen|nghiên cứu|Forscher erforschen das Lernen im Schlaf.|Các nhà nghiên cứu tìm hiểu việc học khi ngủ.
+nachweisen|chứng minh|Die Wirkung ließ sich nicht nachweisen.|Tác dụng không chứng minh được.
+fördern|thúc đẩy, hỗ trợ|Der Staat fördert junge Talente.|Nhà nước hỗ trợ tài năng trẻ.
+sich aneignen|tự tiếp thu|Sie hat sich viel Wissen selbst angeeignet.|Cô ấy tự tiếp thu nhiều kiến thức.
+belegen|chứng minh, đăng ký học|Zahlen belegen diese Entwicklung.|Các con số chứng minh sự phát triển này.
+zusammenfassen|tóm tắt|Fassen Sie den Text in drei Sätzen zusammen.|Hãy tóm tắt bài trong ba câu.
+aufholen|bắt kịp, học bù|Sie hat den Stoff schnell aufgeholt.|Cô ấy đã nhanh chóng học bù kiến thức.
+auswerten|phân tích, đánh giá dữ liệu|Das Team wertet die Daten aus.|Nhóm phân tích dữ liệu.
+beruhen auf|dựa trên|Das Ergebnis beruht auf tausend Interviews.|Kết quả dựa trên một nghìn cuộc phỏng vấn.
+@g Văn phong danh từ (Nominalstil)
+Báo chí và văn bản khoa học hay biến **câu phụ** thành **danh từ + giới từ**.
+: Câu phụ | Danh từ
+: weil es regnete | wegen des Regens
+: bevor man beginnt | vor dem Beginn
+: nachdem er angekommen war | nach seiner Ankunft
+: wenn man lernt | beim Lernen
+: um zu üben | zum Üben
+: obwohl sie krank war | trotz ihrer Krankheit
+Tân ngữ của động từ thành **Genitiv**: die Daten auswerten, **die Auswertung der Daten**.
+> Bei der Auswertung der Daten gab es Fehler. | Khi phân tích dữ liệu đã có lỗi.
+> Nach dem Abschluss des Studiums zog sie um. | Sau khi tốt nghiệp đại học cô ấy chuyển nhà.
+@q
+c|Bevor die Prüfung beginnt = ___ Beginn der Prüfung|vor;nach;bei|bevor tương ứng với vor + Dativ.|Trước khi kỳ thi bắt đầu
+c|Die ___ der Ergebnisse dauerte lange.|Auswertung;auswerten;ausgewertet|Sau mạo từ die là danh từ: Auswertung.|Việc phân tích kết quả kéo dài.
+c|___ Lernen höre ich keine Musik.|Beim;Zum;Nach|wenn ich lerne = beim Lernen.|Khi học tôi không nghe nhạc.
+g|Trotz seiner ___ kam er zur Vorlesung. (krank, danh từ)|Krankheit|obwohl er krank war = trotz seiner Krankheit.|Mặc dù bị bệnh anh ấy vẫn đến nghe giảng.
+g|Nach ___ Ankunft rief sie sofort an. (sie, Dativ)|ihrer|nach + Dativ, die Ankunft: ihrer.|Sau khi đến nơi cô ấy gọi điện ngay.
+g|Zum ___ braucht man Geduld. (lernen)|Lernen|um zu lernen = zum Lernen, viết hoa.|Để học cần sự kiên nhẫn.
+o|Khi phân tích dữ liệu đã có lỗi.|Bei der Auswertung der Daten gab es Fehler.|bei + Dativ, sau đó Genitiv: der Daten.
+f|Nach dem Abschluss das Studium suchte er Arbeit.|Nach dem Abschluss des Studiums suchte er Arbeit.|Bổ nghĩa cho danh từ dùng Genitiv: des Studiums.|Sau khi tốt nghiệp đại học anh ấy tìm việc.
+f|Beim lernen brauche ich Ruhe.|Beim Lernen brauche ich Ruhe.|Động từ thành danh từ phải viết hoa.|Khi học tôi cần yên tĩnh.
+@g Giới từ của văn viết: aufgrund, infolge, mithilfe, anhand, hinsichtlich
+: Giới từ + Genitiv | Ý nghĩa
+: aufgrund | do, vì
+: infolge | do hậu quả của
+: mithilfe | nhờ, với sự giúp đỡ của
+: anhand | dựa vào
+: hinsichtlich, bezüglich | về mặt, liên quan đến
+: angesichts | trước tình hình
+Có thể dùng **von + Dativ** khi danh từ không có mạo từ: aufgrund von Krankheit.
+> Aufgrund des großen Interesses gibt es einen zweiten Kurs. | Do được quan tâm nhiều nên có khóa thứ hai.
+> Anhand eines Beispiels erklärt sie die Regel. | Dựa vào một ví dụ cô ấy giải thích quy tắc.
+@q
+c|___ des schlechten Wetters fiel der Ausflug aus.|Aufgrund;Mithilfe;Anhand|Nguyên nhân: aufgrund.|Do thời tiết xấu chuyến dã ngoại bị hủy.
+c|___ einer App lerne ich neue Wörter.|Mithilfe;Infolge;Angesichts|Phương tiện: mithilfe.|Nhờ một ứng dụng tôi học từ mới.
+c|Er erklärte den Begriff ___ einer Zeichnung.|anhand;infolge;aufgrund|Dựa vào vật minh họa: anhand.|Anh ấy giải thích khái niệm dựa vào một hình vẽ.
+g|Infolge ___ Streiks blieben viele zu Hause. (der)|des|infolge + Genitiv, der Streik: des.|Do đình công nhiều người ở nhà.
+g|Aufgrund ___ Krankheit bleibt die Bibliothek geschlossen.|von|Không có mạo từ: aufgrund von + Dativ.|Vì có người ốm nên thư viện đóng cửa.
+o|Dựa vào một ví dụ cô ấy giải thích quy tắc.|Anhand eines Beispiels erklärt sie die Regel.|anhand + Genitiv: eines Beispiels.
+o|Do được quan tâm nhiều nên có khóa thứ hai.|Aufgrund des großen Interesses gibt es einen zweiten Kurs.|aufgrund + Genitiv, động từ gibt ở vị trí 2.
+f|Aufgrund dem Regen sind wir geblieben.|Aufgrund des Regens sind wir geblieben.|aufgrund đi với Genitiv.|Do mưa chúng tôi đã ở lại.
+f|Mithilfe des Lehrerin fand sie die Lösung.|Mithilfe der Lehrerin fand sie die Lösung.|die Lehrerin ở Genitiv: der Lehrerin.|Nhờ cô giáo cô ấy tìm ra lời giải.
+@l Vortrag: Was beim Lernen wirklich hilft
+M: Guten Tag, meine Damen und Herren. Ich beschäftige mich an der Universität Ulm mit der Frage, wie unser Gehirn lernt. Heute möchte ich drei Irrtümer vorstellen.|Kính chào quý vị. Ở Đại học Ulm tôi nghiên cứu việc bộ não chúng ta học thế nào. Hôm nay tôi xin giới thiệu ba điều nhầm tưởng.
+M: Der erste Irrtum lautet: Es gibt verschiedene Lerntypen, also Menschen, die besser durch Hören oder durch Sehen lernen. Dafür haben Forscher trotz vieler Versuche keine Belege gefunden.|Nhầm tưởng thứ nhất: có các kiểu người học khác nhau, tức là người học tốt hơn bằng nghe hoặc bằng nhìn. Dù thử nghiệm nhiều, các nhà nghiên cứu không tìm thấy bằng chứng.
+M: Der zweite Irrtum betrifft das Markieren. Studierende streichen gern ganze Seiten bunt an. Das fühlt sich fleißig an, bringt aber wenig.|Nhầm tưởng thứ hai liên quan đến việc tô màu. Sinh viên thích tô màu cả trang. Cảm giác chăm chỉ, nhưng ít tác dụng.
+M: Wesentlich wirksamer ist es, das Buch zu schließen und sich selbst Fragen zu stellen. In unseren Tests behielten diese Studierenden nach einer Woche fast doppelt so viel.|Hiệu quả hơn nhiều là gập sách lại và tự đặt câu hỏi. Trong các bài thử của chúng tôi, những sinh viên này sau một tuần nhớ gần gấp đôi.
+M: Der dritte Irrtum: Man müsse nur genug Stunden am Stück lernen. Tatsächlich lernt man in vier kurzen Einheiten mehr als in einer langen Nacht vor der Prüfung.|Nhầm tưởng thứ ba: chỉ cần học đủ nhiều giờ liền. Thực ra học bốn buổi ngắn được nhiều hơn một đêm dài trước kỳ thi.
+M: Der Grund dafür ist der Schlaf. Während wir schlafen, ordnet das Gehirn das Gelernte und speichert es.|Nguyên nhân là giấc ngủ. Khi chúng ta ngủ, bộ não sắp xếp và lưu lại những gì đã học.
+M: Mein Rat klingt deshalb langweilig: Wiederholen Sie in immer größeren Abständen, testen Sie sich selbst, und gehen Sie früh ins Bett. Für Fragen stehe ich nun gern zur Verfügung.|Vì vậy lời khuyên của tôi nghe nhàm chán: hãy ôn với khoảng cách ngày càng xa, tự kiểm tra mình và đi ngủ sớm. Giờ tôi sẵn sàng trả lời câu hỏi.
+@q
+c|Was sagt der Redner über Lerntypen?|Es gibt keine Beweise dafür.;Sehen ist besser als Hören.;Jeder sollte seinen Typ kennen.|keine Belege gefunden.|Diễn giả nói gì về các kiểu người học?|Không có bằng chứng.;Nhìn tốt hơn nghe.;Ai cũng nên biết kiểu của mình.
+t|Texte bunt zu markieren ist laut Vortrag sehr wirksam.|F|bringt aber wenig.|Theo bài nói, tô màu văn bản rất hiệu quả.
+c|Welche Methode empfiehlt er statt Markieren?|sich selbst abzufragen;den Text abzuschreiben;in Gruppen zu lesen|sich selbst Fragen zu stellen.|Ông khuyên phương pháp nào thay cho tô màu?|tự hỏi mình;chép lại bài;đọc theo nhóm
+c|Warum sind kurze Lerneinheiten besser?|Das Gehirn arbeitet im Schlaf weiter.;Man hat mehr Freizeit.;Man wird nicht gestört.|Während wir schlafen, speichert das Gehirn das Gelernte.|Vì sao học từng buổi ngắn tốt hơn?|Bộ não tiếp tục làm việc khi ngủ.;Có nhiều thời gian rảnh hơn.;Không bị làm phiền.
+t|Nach dem Vortrag kann man Fragen stellen.|R|Für Fragen stehe ich gern zur Verfügung.|Sau bài nói có thể đặt câu hỏi.
+@r Studium ja, aber erst mit dreißig?
+Wer in Deutschland studiert, ist nicht immer Anfang zwanzig. Immer mehr Menschen entscheiden sich nach einigen Berufsjahren für die Hochschule.|Người học đại học ở Đức không phải lúc nào cũng ngoài hai mươi. Ngày càng nhiều người quyết định vào đại học sau vài năm đi làm.
+Seit 2009 ist dies auch ohne Abitur möglich, sofern man eine abgeschlossene Ausbildung und Berufserfahrung nachweisen kann.|Từ năm 2009 điều này có thể cả khi không có bằng tú tài, miễn là chứng minh được đã học nghề xong và có kinh nghiệm làm việc.
+Marlene Fuchs, gelernte Elektronikerin, hat mit 31 Jahren ein Ingenieurstudium begonnen.|Marlene Fuchs, thợ điện tử, bắt đầu học kỹ sư năm 31 tuổi.
+„Im ersten Semester habe ich in Mathematik fast nichts verstanden“, gibt sie zu. „Die anderen kamen direkt von der Schule.“|„Học kỳ đầu tôi hầu như không hiểu gì môn Toán“, cô thừa nhận. „Những người khác vừa ra trường.“
+Mithilfe eines Vorkurses und einer Lerngruppe holte sie den Stoff auf. In den praktischen Fächern war sie dagegen von Anfang an im Vorteil.|Nhờ một khóa dự bị và một nhóm học, cô đã bắt kịp. Ngược lại, ở các môn thực hành cô có lợi thế ngay từ đầu.
+Bildungsforscher Adrian Lenz sieht darin eine Bereicherung. Aufgrund ihrer Erfahrung stellten ältere Studierende andere Fragen und wüssten genauer, was sie wollten.|Nhà nghiên cứu giáo dục Adrian Lenz xem đó là sự làm giàu. Nhờ kinh nghiệm, sinh viên lớn tuổi đặt những câu hỏi khác và biết rõ hơn mình muốn gì.
+Dennoch brechen sie ihr Studium etwas häufiger ab, und zwar selten wegen schlechter Noten.|Tuy vậy họ bỏ học thường xuyên hơn một chút, và hiếm khi vì điểm kém.
+Ausschlaggebend sind meist Geldsorgen oder fehlende Kinderbetreuung.|Yếu tố quyết định thường là lo lắng tiền bạc hoặc thiếu chỗ trông trẻ.
+Lenz fordert daher flexiblere Studienpläne und Vorlesungen am Abend. Einige Hochschulen haben bereits reagiert.|Vì vậy ông Lenz yêu cầu kế hoạch học linh hoạt hơn và bài giảng buổi tối. Một số trường đã có phản ứng.
+Fuchs steht inzwischen kurz vor dem Abschluss. Ihr alter Betrieb hat ihr längst eine Stelle angeboten.|Giờ Fuchs sắp tốt nghiệp. Công ty cũ từ lâu đã mời cô một vị trí.
+@q
+t|Ohne Abitur darf man in Deutschland grundsätzlich nicht studieren.|F|Seit 2009 ist dies auch ohne Abitur möglich.|Ở Đức về nguyên tắc không có bằng tú tài thì không được học đại học.
+c|Was fiel Marlene Fuchs am Anfang schwer?|Mathematik;die praktischen Fächer;der Kontakt zu anderen|in Mathematik fast nichts verstanden.|Lúc đầu điều gì khó với Marlene Fuchs?|môn Toán;các môn thực hành;giao tiếp với người khác
+c|Was hält Herr Lenz von älteren Studierenden?|Sie bringen neue Sichtweisen mit.;Sie lernen langsamer.;Sie haben bessere Noten.|sieht darin eine Bereicherung, stellten andere Fragen.|Ông Lenz nghĩ gì về sinh viên lớn tuổi?|Họ mang đến góc nhìn mới.;Họ học chậm hơn.;Họ có điểm tốt hơn.
+c|Warum brechen manche das Studium ab?|aus finanziellen Gründen;wegen schlechter Noten;weil der Stoff langweilig ist|meist Geldsorgen oder fehlende Kinderbetreuung.|Vì sao một số người bỏ học?|vì lý do tài chính;vì điểm kém;vì nội dung chán
+t|Marlene Fuchs hat gute Aussichten auf eine Arbeit.|R|Ihr alter Betrieb hat ihr eine Stelle angeboten.|Marlene Fuchs có triển vọng việc làm tốt.
+@s Thuyết trình 4 phút: „Học đại học ở nước ngoài“. Nêu các khả năng, miêu tả một khả năng kỹ hơn, ưu nhược điểm và ý kiến.
+Aufgrund der hohen Kosten entscheiden sich viele dagegen.|Do chi phí cao nhiều người quyết định không học.
+Ich möchte das anhand eines Beispiels erläutern.|Tôi muốn giải thích điều đó dựa vào một ví dụ.
+Die Studie belegt, dass Schlaf beim Lernen hilft.|Nghiên cứu chứng minh giấc ngủ giúp cho việc học.
+Damit komme ich zu den Vor- und Nachteilen.|Vậy tôi xin chuyển sang ưu và nhược điểm.
+@sq
+Wie haben Sie in der Schule gelernt, und wie lernen Sie heute?|In der Schule habe ich viel auswendig gelernt, meistens erst am Abend vor der Prüfung. Heute lerne ich lieber täglich zwanzig Minuten und stelle mir selbst Fragen. Mithilfe einer App wiederhole ich Wörter in größeren Abständen, sodass ich sie länger behalte.|Ở trường bạn học thế nào và bây giờ học thế nào?|Ở trường tôi học thuộc lòng nhiều, thường là tối trước ngày thi. Bây giờ tôi thích học mỗi ngày hai mươi phút và tự đặt câu hỏi. Nhờ một ứng dụng tôi ôn từ với khoảng cách xa dần nên nhớ lâu hơn.
+Sollte ein Studium kostenlos sein?|Ich bin dafür, dass das Erststudium nichts kostet, denn sonst hätten Kinder aus armen Familien kaum Chancen. Allerdings muss man auch bedenken, dass dann alle Steuerzahler dafür aufkommen. Ein fairer Kompromiss wäre, dass man später bei gutem Einkommen einen Teil zurückzahlt.|Học đại học có nên miễn phí không?|Tôi ủng hộ việc bằng đại học đầu tiên miễn phí, nếu không con nhà nghèo hầu như không có cơ hội. Tuy nhiên cũng phải nghĩ rằng khi đó mọi người đóng thuế phải chi trả. Một thỏa hiệp công bằng là sau này khi thu nhập tốt thì trả lại một phần.
+Was ist wichtiger: Fachwissen oder praktische Erfahrung?|Beides gehört zusammen. Ohne Fachwissen versteht man die Zusammenhänge nicht, aber ohne Praxis kann man sein Wissen nicht anwenden. In meinem Beruf habe ich das meiste erst im Betrieb gelernt. Deshalb halte ich die Ausbildung in Deutschland für ein gutes Modell.|Điều gì quan trọng hơn: kiến thức chuyên môn hay kinh nghiệm thực tế?|Cả hai đi cùng nhau. Không có kiến thức thì không hiểu các mối liên hệ, nhưng không có thực hành thì không áp dụng được. Trong nghề của mình, phần lớn tôi học được khi vào công ty. Vì vậy tôi cho rằng đào tạo nghề ở Đức là mô hình tốt.
+@wr Bạn đang học ở trường và không nộp kịp bài. Viết tin nhắn cho cô giáo Doktor Reimers (khoảng 100 từ).|Trình bày tình hình của bạn;Bày tỏ sự thông cảm với quy định;Đề nghị một giải pháp;Xin một cuộc trao đổi|90|125
+Sehr geehrte Frau Doktor Reimers,|Kính gửi tiến sĩ Reimers,
+leider kann ich meine Hausarbeit nicht wie geplant am Freitag abgeben. Aufgrund einer Grippe lag ich zehn Tage im Bett und konnte die Daten noch nicht vollständig auswerten.|tiếc là tôi không thể nộp bài tiểu luận vào thứ Sáu như dự định. Do bị cúm tôi nằm nghỉ mười ngày và chưa phân tích xong dữ liệu.
+Mir ist bewusst, dass der Termin für alle gilt und dass Ausnahmen für Sie zusätzliche Arbeit bedeuten.|Tôi hiểu rằng thời hạn áp dụng cho mọi người và ngoại lệ khiến cô thêm việc.
+Wäre es dennoch möglich, die Arbeit eine Woche später einzureichen? Gern schicke ich Ihnen schon jetzt die Gliederung und die ersten beiden Kapitel, damit Sie den Stand sehen können. Ein ärztliches Attest füge ich bei.|Dù vậy tôi có thể nộp bài muộn một tuần được không? Tôi sẵn lòng gửi ngay dàn ý và hai chương đầu để cô thấy tiến độ. Tôi gửi kèm giấy chứng nhận của bác sĩ.
+Falls Sie Fragen haben, würde ich gern in Ihre Sprechstunde am Mittwoch kommen.|Nếu cô có câu hỏi, tôi xin đến giờ tiếp sinh viên của cô vào thứ Tư.
+Mit freundlichen Grüßen|Trân trọng
+Linh Hoang|Linh Hoàng

@@ -1,0 +1,234 @@
+#21|Đề thi thử 1
+@L Vier Personen berichten über ein Jahr im Ausland. Auf welche der Personen treffen die Aussagen zu? Die Personen können mehrmals gewählt werden.|Bốn người kể về một năm ở nước ngoài. Mỗi câu đúng với ai? Mỗi người có thể được chọn nhiều lần.|let=abcd
+a) Jonas, 24|a) Jonas, 24 tuổi
+Ich bin nach dem Bachelor für ein Jahr nach Portugal gegangen, um dort in einem Hostel zu arbeiten. Meine Eltern waren dagegen, sie hatten Angst, dass ich danach nicht weiterstudiere. Tatsächlich habe ich lange überlegt, ob ich zurückkomme.|Sau cử nhân tôi sang Bồ Đào Nha một năm để làm ở một nhà nghỉ. Bố mẹ phản đối vì sợ sau đó tôi không học tiếp. Thật sự tôi đã phân vân lâu có nên về không.
+Geld war immer knapp, am Monatsende gab es oft nur Reis mit Sardinen. Trotzdem war es die freieste Zeit meines Lebens. Portugiesisch habe ich übrigens nie richtig gelernt, denn im Hostel sprachen alle Englisch. Das ärgert mich heute.|Tiền lúc nào cũng thiếu, cuối tháng thường chỉ có cơm với cá mòi. Dù vậy đó là quãng tự do nhất đời tôi. Tiếng Bồ thì tôi chưa bao giờ học tử tế, vì ở nhà nghỉ ai cũng nói tiếng Anh. Giờ tôi thấy bực vì điều đó.
+b) Friederike, 38|b) Friederike, 38 tuổi
+Meine Firma hat mich für zwölf Monate nach Singapur geschickt, mit Mann und zwei Kindern. Um Wohnung und Schule kümmerte sich der Arbeitgeber, organisatorisch war es also ein Traum.|Công ty cử tôi sang Singapore mười hai tháng, cùng chồng và hai con. Công ty lo nhà ở và trường học, nên về tổ chức thì như mơ.
+Schwierig wurde es für meinen Mann, der dort nicht arbeiten durfte und sich langweilte. Die Kinder dagegen wollten am Ende gar nicht mehr weg. Beruflich hat sich der Schritt gelohnt: Ein halbes Jahr nach der Rückkehr leitete ich meine Abteilung.|Khó khăn là với chồng tôi, anh không được đi làm ở đó và thấy chán. Ngược lại các con cuối cùng không muốn rời đi. Về nghề nghiệp thì bước này xứng đáng: nửa năm sau khi về tôi phụ trách phòng.
+c) Walter, 67|c) Walter, 67 tuổi
+Mit fünfundsechzig ins Ausland? Meine Freunde haben gelacht. Nach dem Tod meiner Frau wollte ich aber nicht allein im Haus sitzen und habe in Tansania ehrenamtlich Tischler ausgebildet.|Sáu mươi lăm tuổi mà ra nước ngoài? Bạn bè cười tôi. Nhưng sau khi vợ mất tôi không muốn ngồi một mình trong nhà, nên đã sang Tanzania dạy nghề mộc tình nguyện.
+Ich dachte, ich bringe den jungen Leuten etwas bei. In Wahrheit habe ich mehr von ihnen gelernt, vor allem Geduld. Nach drei Monaten wurde ich ernsthaft krank und musste für einige Wochen ins Krankenhaus. Aufgeben kam für mich trotzdem nicht in Frage.|Tôi tưởng mình dạy được cho người trẻ. Thật ra tôi học được từ họ nhiều hơn, nhất là sự kiên nhẫn. Sau ba tháng tôi ốm nặng, phải nằm viện vài tuần. Dù vậy tôi không nghĩ đến chuyện bỏ cuộc.
+d) Selin, 29|d) Selin, 29 tuổi
+Während des Studiums war ich zwei Semester in Krakau. Ich hatte mir alles ganz einfach vorgestellt, doch die ersten Wochen waren furchtbar. Ich verstand kein Wort und saß abends allein im Zimmer.|Khi học đại học tôi ở Krakau hai học kỳ. Tôi tưởng mọi thứ sẽ rất đơn giản, nhưng những tuần đầu thật kinh khủng. Tôi không hiểu một chữ và tối ngồi một mình trong phòng.
+Dann habe ich mich in einem Volleyballverein angemeldet, und plötzlich ging alles von selbst. Heute spreche ich fließend Polnisch und arbeite als Übersetzerin. Ohne dieses Jahr hätte ich einen ganz anderen Beruf.|Rồi tôi đăng ký câu lạc bộ bóng chuyền, và bỗng mọi thứ tự trôi chảy. Giờ tôi nói tiếng Ba Lan trôi chảy và làm phiên dịch. Không có năm đó tôi đã làm một nghề hoàn toàn khác.
+@q
+m|Wer hatte finanzielle Schwierigkeiten?|Ai gặp khó khăn tiền bạc?|a|Geld war immer knapp.
+m|Wer fühlte sich am Anfang einsam?|Ai lúc đầu thấy cô đơn?|d|saß abends allein im Zimmer.
+m|Für wen brachte der Aufenthalt eine höhere Position?|Với ai chuyến đi mang lại chức vụ cao hơn?|b|Ein halbes Jahr nach der Rückkehr leitete ich meine Abteilung.
+m|Wer bereut es, die Landessprache nicht gelernt zu haben?|Ai tiếc vì không học tiếng bản địa?|a|Portugiesisch habe ich nie richtig gelernt. Das ärgert mich heute.
+m|Wer hatte gesundheitliche Probleme?|Ai gặp vấn đề sức khỏe?|c|wurde ich ernsthaft krank und musste ins Krankenhaus.
+m|Wer musste sich um die Organisation kaum kümmern?|Ai hầu như không phải lo khâu tổ chức?|b|Um Wohnung und Schule kümmerte sich der Arbeitgeber.
+m|Wer fand durch ein Hobby Anschluss?|Ai hòa nhập được nhờ một sở thích?|d|in einem Volleyballverein angemeldet, plötzlich ging alles von selbst.
+m|Wer reagierte mit der Reise auf einen Verlust?|Ai ra đi sau một mất mát?|c|Nach dem Tod meiner Frau wollte ich nicht allein im Haus sitzen.
+m|Wessen Familie war mit der Idee nicht einverstanden?|Gia đình của ai không đồng ý với ý định đó?|a|Meine Eltern waren dagegen.
+@L Sie lesen in einer Zeitschrift einen Artikel über das Vergessen. Welche Sätze a bis h passen in die Lücken 1 bis 6? Zwei Sätze passen nicht.|Bạn đọc một bài tạp chí về sự quên. Câu nào a đến h hợp với chỗ trống 1 đến 6? Hai câu không phù hợp.|let=abcdefgh
+Warum Vergessen klug ist|Vì sao quên là khôn ngoan
+Wo liegt der Schlüssel? Wie hieß noch gleich die neue Kollegin? Wer ständig etwas vergisst, ärgert sich über sein Gehirn. (1) ___|Chìa khóa ở đâu? Cô đồng nghiệp mới tên gì nhỉ? Ai hay quên thì bực với bộ não của mình. (1) ___
+Es sortiert nämlich ununterbrochen aus, was wir vermutlich nicht mehr brauchen. Würden wir jedes Autokennzeichen und jedes Gespräch behalten, könnten wir kaum noch klar denken.|Bởi nó liên tục loại bỏ những gì có lẽ ta không cần nữa. Nếu nhớ mọi biển số xe và mọi cuộc trò chuyện, ta khó mà suy nghĩ rõ ràng.
+Das zeigt der Fall einer Amerikanerin, die sich an jeden Tag ihres Lebens erinnern kann. (2) ___ Alte Streitigkeiten schmerzen sie noch nach Jahrzehnten so, als wären sie gestern gewesen.|Trường hợp một phụ nữ Mỹ nhớ được từng ngày trong đời cho thấy điều đó. (2) ___ Những cuộc cãi vã cũ sau hàng chục năm vẫn làm bà đau như mới hôm qua.
+Forscher unterscheiden inzwischen zwei Arten des Vergessens. Bei der ersten verblassen Erinnerungen einfach, weil sie nie benutzt werden. (3) ___ Dabei löscht das Gehirn gezielt Verbindungen, um Platz für Neues zu schaffen.|Các nhà nghiên cứu nay phân biệt hai kiểu quên. Ở kiểu thứ nhất ký ức phai đi vì không bao giờ được dùng. (3) ___ Khi đó bộ não chủ động xóa các kết nối để có chỗ cho cái mới.
+Besonders viel geschieht nachts. (4) ___ Deshalb ist es wenig sinnvoll, vor einer Prüfung bis zum Morgen zu lernen.|Đặc biệt nhiều việc diễn ra ban đêm. (4) ___ Vì vậy học đến sáng trước kỳ thi không mấy có ích.
+Im Alter lässt die Merkfähigkeit nach, das ist normal. (5) ___ Wer allerdings nicht mehr weiß, wozu ein Schlüssel überhaupt da ist, sollte zum Arzt gehen.|Khi già khả năng nhớ giảm, điều đó bình thường. (5) ___ Nhưng ai không còn biết chìa khóa dùng để làm gì thì nên đi bác sĩ.
+Kann man das Gedächtnis trainieren? Rätsel machen vor allem in einem gut: im Lösen von Rätseln. (6) ___ Denn beim gemeinsamen Tanzen muss man zuhören, planen und sich bewegen, und zwar gleichzeitig.|Có luyện trí nhớ được không? Giải đố chủ yếu giúp giỏi một việc: giải đố. (6) ___ Vì khi nhảy cùng nhau phải lắng nghe, dự tính và vận động cùng một lúc.
+Sätze|Các câu
+a) Beneiden sollte man sie darum nicht.|a) Không nên ghen tị với bà vì điều đó.
+b) Im Schlaf entscheidet sich, was bleiben darf und was verschwindet.|b) Trong giấc ngủ, điều gì được giữ và điều gì biến mất sẽ được quyết định.
+c) Dabei leistet es gerade dann hervorragende Arbeit.|c) Trong khi chính lúc đó nó làm việc xuất sắc.
+d) Die zweite ist ein aktiver Vorgang.|d) Kiểu thứ hai là một quá trình chủ động.
+e) Kinder vergessen dagegen niemals etwas.|e) Ngược lại trẻ em không bao giờ quên gì.
+f) Niemand muss sich sorgen, wenn er ab und zu seinen Schlüssel sucht.|f) Không ai phải lo khi thỉnh thoảng đi tìm chìa khóa.
+g) Mehr versprechen sich Fachleute von einem Tanzkurs.|g) Chuyên gia kỳ vọng nhiều hơn vào một khóa học nhảy.
+h) Medikamente dagegen gibt es in jeder Apotheke.|h) Thuốc chống lại điều đó có ở mọi hiệu thuốc.
+@q
+m|Lücke 1|Chỗ trống 1|c|es là bộ não ở câu trước; câu sau giải thích công việc của nó.
+m|Lücke 2|Chỗ trống 2|a|sie là người phụ nữ Mỹ; câu sau nêu mặt khổ sở.
+m|Lücke 3|Chỗ trống 3|d|Bei der ersten … Die zweite: hai kiểu quên.
+m|Lücke 4|Chỗ trống 4|b|nachts, im Schlaf; vì vậy học suốt đêm vô ích.
+m|Lücke 5|Chỗ trống 5|f|Quên bình thường, đối lập với câu sau: allerdings.
+m|Lücke 6|Chỗ trống 6|g|Câu sau giải thích việc cùng nhảy: Denn beim gemeinsamen Tanzen.
+@L Sie lesen in der Zeitung einen Artikel über Reparaturcafés. Wählen Sie die richtige Lösung a, b oder c.|Bạn đọc một bài báo về quán cà phê sửa đồ. Chọn đáp án đúng a, b hoặc c.
+Schrauben statt wegwerfen|Vặn ốc thay vì vứt đi
+Samstagvormittag in einem alten Feuerwehrhaus in Kassel: An sechs Tischen wird gelötet, genäht und geflucht. Die Kaffeemaschine von Renate Pohl hat nach vier Jahren aufgegeben, drei Monate nach Ablauf der Garantie.|Sáng thứ Bảy trong trạm cứu hỏa cũ ở Kassel: trên sáu chiếc bàn người ta hàn, may và cằn nhằn. Máy pha cà phê của bà Renate Pohl hỏng sau bốn năm, ba tháng sau khi hết bảo hành.
+„Im Geschäft hat man mir geraten, eine neue zu kaufen, weil sich eine Reparatur nicht lohne“, erzählt sie. Der pensionierte Elektriker Hans Dietz findet den Fehler in zehn Minuten: eine Dichtung für vierzig Cent.|„Ở cửa hàng người ta khuyên tôi mua cái mới vì sửa không đáng“, bà kể. Ông thợ điện về hưu Hans Dietz tìm ra lỗi trong mười phút: một miếng đệm giá bốn mươi xu.
+Über tausend solcher Treffpunkte gibt es inzwischen in Deutschland. Die Idee stammt aus Amsterdam, wo eine Journalistin 2009 das erste Reparaturcafé eröffnete.|Nay ở Đức có hơn một nghìn điểm gặp gỡ như vậy. Ý tưởng đến từ Amsterdam, nơi một nữ nhà báo mở quán đầu tiên năm 2009.
+Wer kommt, soll sein Gerät allerdings nicht einfach abgeben. „Wir sind keine Werkstatt“, stellt Dietz klar. Die Besucher sitzen daneben, halten die Lampe und lernen im besten Fall, wie es geht.|Tuy nhiên ai đến không được chỉ giao thiết bị rồi thôi. „Chúng tôi không phải xưởng sửa chữa“, ông Dietz nói rõ. Khách ngồi bên cạnh, cầm đèn và tốt nhất là học được cách làm.
+Etwa sechs von zehn Geräten lassen sich retten. Beim Rest scheitert es selten am Können, sondern an der Bauweise: Viele Gehäuse sind verklebt statt verschraubt, und Ersatzteile werden nach wenigen Jahren nicht mehr geliefert.|Khoảng sáu trong mười thiết bị cứu được. Phần còn lại hiếm khi thất bại vì tay nghề mà vì cách chế tạo: nhiều vỏ máy dán keo thay vì bắt vít, và phụ tùng sau vài năm không còn cung cấp.
+Daran will die Europäische Union etwas ändern. Hersteller bestimmter Geräte müssen Ersatzteile nun mehrere Jahre lang vorrätig halten. Dietz begrüßt das, sieht aber eine Lücke: „Was hilft mir das Teil, wenn es mehr kostet als das halbe Gerät?“|Liên minh châu Âu muốn thay đổi điều đó. Nhà sản xuất một số thiết bị nay phải giữ sẵn phụ tùng nhiều năm. Ông Dietz hoan nghênh nhưng thấy một lỗ hổng: „Phụ tùng giúp gì cho tôi nếu nó đắt hơn nửa cái máy?“
+Handwerksbetriebe sahen die Cafés anfangs als Konkurrenz. Heute schicken manche sogar Kunden vorbei, deren Aufträge zu klein sind, um sich zu rechnen.|Lúc đầu các cơ sở thợ thủ công coi quán này là đối thủ. Nay một số còn giới thiệu khách có việc quá nhỏ, không đủ lời.
+Sorgen bereitet dem Team etwas anderes. Die meisten Helfer sind über siebzig. Dietz hat deshalb eine Schule angesprochen, und seit Herbst löten jeden zweiten Samstag vier Jugendliche mit. „Die sind mit dem Handy schneller als ich“, sagt er. „Aber den Schraubendreher halten sie inzwischen auch richtig herum.“|Nhóm lại lo chuyện khác. Phần lớn người giúp đã trên bảy mươi. Vì vậy ông Dietz đã liên hệ một trường học, và từ mùa thu, hai tuần một lần vào thứ Bảy có bốn thiếu niên cùng hàn. „Chúng dùng điện thoại nhanh hơn tôi“, ông nói. „Nhưng giờ chúng cũng cầm tua vít đúng chiều rồi.“
+@q
+c|Warum brachte Frau Pohl die Maschine ins Café?|Vì sao bà Pohl mang máy đến quán?|Der Händler wollte sie nicht reparieren.;Sie hatte keinen Beleg mehr.;Sie wollte eine neue verkaufen.|Người bán không muốn sửa.;Bà không còn hóa đơn.;Bà muốn bán cái mới.|geraten, eine neue zu kaufen, weil sich eine Reparatur nicht lohne.
+c|Was wird von den Besuchern erwartet?|Người ta mong gì ở khách?|dass sie bei der Arbeit dabei sind;dass sie viel Geld spenden;dass sie eigenes Werkzeug mitbringen|có mặt khi sửa;quyên góp nhiều tiền;mang dụng cụ riêng|Die Besucher sitzen daneben und lernen, wie es geht.
+c|Woran scheitern Reparaturen meistens?|Việc sửa thường thất bại vì đâu?|an der Konstruktion der Geräte;an fehlender Erfahrung;am Mangel an Zeit|cách chế tạo thiết bị;thiếu kinh nghiệm;thiếu thời gian|selten am Können, sondern an der Bauweise.
+c|Was kritisiert Herr Dietz an der neuen Regelung?|Ông Dietz phê bình gì ở quy định mới?|Die Ersatzteile können sehr teuer sein.;Sie gilt nur in Deutschland.;Sie kommt zu früh.|Phụ tùng có thể rất đắt.;Chỉ áp dụng ở Đức.;Đến quá sớm.|wenn es mehr kostet als das halbe Gerät?
+c|Wie stehen Handwerker heute zu den Cafés?|Ngày nay thợ nhìn các quán này thế nào?|Einige empfehlen sie weiter.;Sie fordern ein Verbot.;Sie arbeiten dort gegen Bezahlung.|Một số giới thiệu khách đến.;Họ đòi cấm.;Họ làm ở đó có trả công.|Heute schicken manche sogar Kunden vorbei.
+c|Welches Problem hat das Team?|Nhóm có vấn đề gì?|Es fehlen junge Helfer.;Das Gebäude ist zu klein.;Es kommen zu wenige Besucher.|Thiếu người trẻ giúp.;Tòa nhà quá nhỏ.;Quá ít khách.|Die meisten Helfer sind über siebzig.
+@L Sie lesen in einem Magazin Meinungen zum Thema „Sollen Hausaufgaben abgeschafft werden?“. Welche der Äußerungen a bis g passt zu den Überschriften 1 bis 6? Eine Äußerung passt nicht.|Bạn đọc các ý kiến về „Có nên bỏ bài tập về nhà không?“. Ý kiến nào a đến g hợp với tiêu đề 1 đến 6? Một ý kiến không phù hợp.|let=abcdefg
+a) Meine Tochter macht ihre Aufgaben am großen Schreibtisch, ihr Freund am Küchentisch zwischen drei Geschwistern. Wer das gerecht nennt, war lange nicht mehr in einer kleinen Wohnung. Ramona, Dortmund|a) Con gái tôi làm bài ở bàn học lớn, bạn cháu làm ở bàn bếp giữa ba anh em. Ai gọi đó là công bằng thì lâu rồi chưa vào một căn hộ nhỏ. Ramona, Dortmund
+b) Ich unterrichte seit zwanzig Jahren Mathematik. Rechnen ist wie Klavierspielen: Ohne tägliches Wiederholen sitzt es nicht. In fünfundvierzig Minuten Unterricht schafft das niemand. Holger, Kiel|b) Tôi dạy Toán hai mươi năm. Làm toán giống chơi piano: không lặp lại hằng ngày thì không vững. Bốn mươi lăm phút trên lớp không ai làm nổi. Holger, Kiel
+c) Seit die KI-Programme da sind, bekomme ich perfekte Aufsätze von Kindern, die im Unterricht keinen geraden Satz schreiben. Was soll ich da noch bewerten? Simone, Fulda|c) Từ khi có chương trình AI, tôi nhận những bài văn hoàn hảo từ các em trên lớp không viết nổi một câu cho đúng. Tôi còn chấm gì nữa? Simone, Fulda
+d) Unser Sohn kommt um sechzehn Uhr nach Hause, dann noch zwei Stunden Vokabeln und Physik. Erwachsene haben irgendwann Feierabend. Warum gilt das nicht für Zwölfjährige? Bernd, Jena|d) Con trai chúng tôi về nhà lúc mười sáu giờ, rồi còn hai tiếng từ vựng và Vật lý. Người lớn có lúc hết giờ làm. Sao trẻ mười hai tuổi thì không? Bernd, Jena
+e) Wenn meine Kinder am Küchentisch sitzen, sehe ich, woran sie arbeiten und wo es hakt. Ohne Hausaufgaben wüsste ich nur noch am Zeugnistag, was los ist. Aylin, Mainz|e) Khi các con ngồi ở bàn bếp, tôi thấy chúng học gì và vướng ở đâu. Không có bài tập về nhà thì đến ngày phát bảng điểm tôi mới biết tình hình. Aylin, Mainz
+f) An unserer Schule gibt es dafür nachmittags eine feste Stunde mit einer Lehrkraft. Seitdem geht jeder ohne Aufgaben nach Hause, und geübt wird trotzdem. Kai, Bremen|f) Trường chúng tôi có một giờ cố định buổi chiều với giáo viên cho việc này. Từ đó ai cũng về nhà không mang bài, mà vẫn được luyện tập. Kai, Bremen
+g) In der Schule habe ich gern gelesen, am liebsten Abenteuerromane. Leider hat unsere Bibliothek jetzt nur noch dienstags geöffnet. Petra, Ulm|g) Hồi đi học tôi thích đọc sách, nhất là truyện phiêu lưu. Tiếc là thư viện chúng tôi giờ chỉ mở thứ Ba. Petra, Ulm
+@q
+m|Üben gehört zum Lernen|Luyện tập là một phần của việc học|b|Ohne tägliches Wiederholen sitzt es nicht.
+m|Kinder brauchen freie Zeit|Trẻ cần thời gian rảnh|d|Erwachsene haben Feierabend. Warum gilt das nicht für Zwölfjährige?
+m|Die Bedingungen zu Hause sind ungleich|Điều kiện ở nhà không như nhau|a|am großen Schreibtisch, ihr Freund am Küchentisch.
+m|Niemand weiß mehr, wer die Arbeit gemacht hat|Không ai còn biết ai đã làm bài|c|Seit die KI-Programme da sind.
+m|Die Schule kann das selbst übernehmen|Trường có thể tự đảm nhận|f|nachmittags eine feste Stunde mit einer Lehrkraft.
+m|Eltern behalten so den Überblick|Nhờ vậy bố mẹ nắm được tình hình|e|sehe ich, woran sie arbeiten und wo es hakt.
+@L Sie möchten in eine Wohnanlage ziehen und lesen die Hausordnung. Welche der Überschriften a bis g passen zu den Paragrafen 1 bis 3? Vier Überschriften werden nicht gebraucht.|Bạn muốn chuyển vào một khu nhà và đọc nội quy. Tiêu đề nào a đến g hợp với điều 1 đến 3? Bốn tiêu đề không dùng đến.|let=abcdefg
+Überschriften|Các tiêu đề
+a) Haustiere|a) Thú nuôi
+b) Schutz vor Feuer|b) Phòng cháy
+c) Reinigung des Treppenhauses|c) Vệ sinh cầu thang
+d) Rücksicht auf die Nachbarn|d) Tôn trọng hàng xóm
+e) Parken auf dem Hof|e) Đỗ xe trong sân
+f) Untervermietung|f) Cho thuê lại
+g) Müll und Recycling|g) Rác và tái chế
+§ 1|§ 1
+Zwischen 22 und 7 Uhr sowie an Sonn- und Feiertagen ist jede Tätigkeit zu unterlassen, die andere Bewohner stört. Musikinstrumente dürfen höchstens zwei Stunden täglich gespielt werden. Feiern sind den übrigen Parteien rechtzeitig anzukündigen.|Từ 22 đến 7 giờ cũng như Chủ nhật và ngày lễ, không được làm việc gì gây phiền cư dân khác. Nhạc cụ chỉ được chơi tối đa hai giờ mỗi ngày. Tiệc tùng phải báo trước kịp thời cho các hộ khác.
+§ 2|§ 2
+Das Abstellen von Fahrrädern, Kinderwagen und Möbeln in Fluren und vor Ausgängen ist untersagt. Leicht brennbare Stoffe dürfen weder im Keller noch auf dem Dachboden gelagert werden. Das Grillen mit Holzkohle auf Balkonen ist nicht gestattet.|Cấm để xe đạp, xe nôi và đồ đạc ở hành lang và trước lối thoát. Chất dễ cháy không được cất ở tầng hầm lẫn gác mái. Không được nướng than trên ban công.
+§ 3|§ 3
+Die Überlassung der Wohnung oder einzelner Zimmer an Dritte bedarf der schriftlichen Zustimmung des Vermieters. Dies gilt auch für die kurzfristige Vergabe an Feriengäste. Besuche bis zu sechs Wochen sind davon ausgenommen.|Việc giao căn hộ hoặc từng phòng cho người thứ ba cần sự đồng ý bằng văn bản của chủ nhà. Điều này cũng áp dụng cho việc cho khách du lịch thuê ngắn hạn. Khách đến thăm đến sáu tuần không tính.
+@q
+m|§ 1|§ 1|d|jede Tätigkeit zu unterlassen, die andere Bewohner stört.
+m|§ 2|§ 2|b|Lối thoát, chất dễ cháy, nướng than: tất cả là phòng cháy.
+m|§ 3|§ 3|f|Überlassung der Wohnung oder einzelner Zimmer an Dritte.
+@H Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben.|Bạn nghe năm đoạn hội thoại và phát biểu, mỗi đoạn một lần. Mỗi đoạn có hai câu hỏi.|1
+@a
+F: Na, Timo, wie war das Vorstellungsgespräch?|Này Timo, buổi phỏng vấn thế nào?
+M: Merkwürdig. Nach meinem Lebenslauf hat niemand gefragt. Stattdessen sollte ich mit zwei Mitarbeitern eine Lampe zusammenbauen.|Kỳ lạ lắm. Không ai hỏi về lý lịch của mình. Thay vào đó mình phải lắp một cái đèn cùng hai nhân viên.
+F: Vermutlich wollten sie sehen, wie du im Team arbeitest.|Chắc họ muốn xem bạn làm việc nhóm thế nào.
+M: Genau. Die Lampe hat am Ende zwar nicht geleuchtet, aber wir haben viel gelacht. Ehrlich gesagt möchte ich die Stelle jetzt noch lieber haben als vorher.|Đúng thế. Cuối cùng đèn không sáng nhưng bọn mình cười rất nhiều. Thật lòng giờ mình còn muốn có chỗ làm đó hơn trước.
+@a
+F: Und nun zum Verkehr. Auf der A 7 zwischen Göttingen und Kassel ist nach einem Unfall mit einem Tiertransporter nur ein Fahrstreifen frei. Rechnen Sie mit mindestens vierzig Minuten Verzögerung.|Và bây giờ là giao thông. Trên đường A 7 giữa Göttingen và Kassel, sau tai nạn xe chở động vật chỉ còn một làn. Hãy tính chậm ít nhất bốn mươi phút.
+F: Einige Kühe laufen noch frei neben der Fahrbahn. Bitte fahren Sie langsam und bleiben Sie unbedingt im Auto. Die Umleitung über die Bundesstraße ist inzwischen ebenfalls überlastet, die Polizei rät davon ab.|Vài con bò còn chạy tự do cạnh đường. Xin chạy chậm và nhất định ở trong xe. Đường vòng qua quốc lộ nay cũng quá tải, cảnh sát khuyên không nên đi.
+@a
+M: Frau Seibert, seit dem Umzug ins Großraumbüro schaffe ich nur noch die Hälfte. Ständig telefoniert jemand.|Chị Seibert, từ khi chuyển sang văn phòng chung tôi chỉ làm được một nửa. Lúc nào cũng có người gọi điện.
+F: Das haben mir schon mehrere gesagt. Zurück in die Einzelbüros können wir allerdings nicht, die sind vermietet.|Nhiều người đã nói với tôi điều này. Nhưng không quay lại phòng riêng được, chúng đã cho thuê rồi.
+M: Könnte man nicht wenigstens den Besprechungsraum für konzentriertes Arbeiten freigeben?|Ít nhất có thể mở phòng họp cho việc cần tập trung không?
+F: Das ist ein guter Vorschlag. Schreiben Sie mir kurz auf, an welchen Tagen Sie ihn bräuchten, dann probieren wir es ab Montag aus.|Đề nghị hay đấy. Anh viết ngắn gọn cho tôi những ngày anh cần, rồi chúng ta thử từ thứ Hai.
+@a
+F: Unser Buchtipp heute: „Salz im Kaffee“ von Merle Brandt. Eine junge Köchin erbt ein Restaurant, das seit Jahren keinen Gast mehr gesehen hat.|Sách giới thiệu hôm nay: „Muối trong cà phê“ của Merle Brandt. Một nữ đầu bếp trẻ thừa kế một nhà hàng nhiều năm không có khách.
+F: Was wie eine leichte Liebesgeschichte beginnt, entwickelt sich zu einem klugen Roman über Familie und Schuld. Der Anfang zieht sich etwas, doch ab der Mitte konnte ich das Buch nicht mehr weglegen.|Mở đầu như một chuyện tình nhẹ nhàng, rồi phát triển thành cuốn tiểu thuyết thông minh về gia đình và tội lỗi. Phần đầu hơi lê thê, nhưng từ giữa sách tôi không đặt xuống được nữa.
+F: Die Autorin liest am Freitag im Literaturhaus. Karten gibt es nur noch an der Abendkasse.|Tác giả đọc sách vào thứ Sáu ở Nhà Văn học. Vé chỉ còn bán ở quầy buổi tối.
+@a
+M: Hast du gehört? Die Musikschule will die Gebühren um ein Drittel erhöhen.|Em nghe chưa? Trường nhạc muốn tăng học phí một phần ba.
+F: Ja, leider. Dann muss Mia wohl mit dem Cello aufhören.|Vâng, tiếc thật. Vậy chắc Mia phải bỏ đàn cello.
+M: Moment! Es gibt doch einen Förderverein. Wer wenig verdient, bekommt die Hälfte zurück.|Khoan đã! Có hội hỗ trợ mà. Ai thu nhập thấp được trả lại một nửa.
+F: Wirklich? Das hat uns niemand gesagt. Wo beantragt man das?|Thật à? Không ai nói với em. Xin ở đâu?
+M: Im Sekretariat, aber nur noch bis Ende des Monats. Ich schicke dir das Formular.|Ở văn phòng trường, nhưng chỉ đến hết tháng. Anh gửi mẫu đơn cho em.
+@q
+t|Timo musste ausführlich über seinen Lebenslauf sprechen.|Timo phải nói kỹ về lý lịch.|F|Nach meinem Lebenslauf hat niemand gefragt.
+c|Wie denkt Timo jetzt über die Stelle?|Giờ Timo nghĩ gì về chỗ làm?|Er ist noch stärker interessiert.;Er hat das Interesse verloren.;Er hält sie für zu schwierig.|Anh còn quan tâm hơn.;Anh mất hứng.;Anh cho là quá khó.|möchte ich die Stelle jetzt noch lieber haben als vorher.
+t|Autofahrer sollen die Umleitung benutzen.|Người lái xe nên đi đường vòng.|F|die Polizei rät davon ab.
+c|Wovor wird gewarnt?|Cảnh báo về điều gì?|vor Tieren an der Straße;vor starkem Regen;vor einer Baustelle|động vật bên đường;mưa lớn;công trường|Einige Kühe laufen noch frei neben der Fahrbahn.
+t|Der Mitarbeiter ist der Einzige, der sich beschwert.|Nhân viên này là người duy nhất phàn nàn.|F|Das haben mir schon mehrere gesagt.
+c|Was wird ab Montag getestet?|Từ thứ Hai sẽ thử điều gì?|ein Raum für ruhiges Arbeiten;ein Verbot von Telefonaten;die Rückkehr in Einzelbüros|một phòng để làm việc yên tĩnh;cấm gọi điện;quay lại phòng riêng|den Besprechungsraum für konzentriertes Arbeiten freigeben.
+t|Die Sprecherin fand den Roman von Anfang an spannend.|Người nói thấy tiểu thuyết hấp dẫn từ đầu.|F|Der Anfang zieht sich etwas.
+c|Wo bekommt man Karten für die Lesung?|Mua vé buổi đọc sách ở đâu?|direkt am Abend vor Ort;im Internet;in der Buchhandlung|ngay tại chỗ buổi tối;trên mạng;ở hiệu sách|nur noch an der Abendkasse.
+t|Die Musikschule wird teurer.|Trường nhạc tăng giá.|R|will die Gebühren um ein Drittel erhöhen.
+c|Was soll die Frau tun?|Người phụ nữ nên làm gì?|einen Antrag stellen;eine andere Schule suchen;das Cello verkaufen|nộp đơn;tìm trường khác;bán đàn cello|Wo beantragt man das? Im Sekretariat.
+@H Sie hören im Radio ein Interview mit einer Wissenschaftlerin. Sie hören den Text zweimal. Wählen Sie die richtige Lösung a, b oder c.|Bạn nghe phỏng vấn một nhà khoa học trên đài, hai lần. Chọn đáp án đúng a, b hoặc c.|2
+@a
+N: Frau Professor Lindner, Sie erforschen Langeweile. War Ihnen langweilig, als Sie auf dieses Thema kamen?|Giáo sư Lindner, bà nghiên cứu sự buồn chán. Khi nghĩ ra đề tài này bà có thấy chán không?
+F: Fast! Ich saß am Flughafen fest, mein Akku war leer, und ich beobachtete die Leute. Innerhalb von zwei Minuten griff jeder zum Handy. Da fragte ich mich: Was passiert eigentlich, wenn wir dieses Gefühl nie mehr zulassen?|Gần như vậy! Tôi bị kẹt ở sân bay, điện thoại hết pin, và tôi quan sát mọi người. Trong vòng hai phút ai cũng cầm điện thoại. Tôi tự hỏi: chuyện gì xảy ra nếu ta không bao giờ cho phép cảm giác này nữa?
+N: Und wie untersucht man das?|Và nghiên cứu điều đó thế nào?
+F: Wir haben Freiwillige gebeten, eine Viertelstunde in einem leeren Raum zu sitzen, ohne Buch, ohne Telefon. Einige fanden das so unangenehm, dass sie lieber eine langweilige Liste abschrieben, als nichts zu tun.|Chúng tôi nhờ tình nguyện viên ngồi mười lăm phút trong phòng trống, không sách, không điện thoại. Một số thấy khó chịu đến mức thà chép một danh sách chán ngắt còn hơn không làm gì.
+N: Langeweile gilt aber als Quelle guter Ideen.|Nhưng buồn chán được coi là nguồn của ý tưởng hay.
+F: Das stimmt nur zur Hälfte. In unseren Versuchen waren gelangweilte Personen danach tatsächlich einfallsreicher, allerdings nur, wenn sie die Langeweile freiwillig ausgehalten hatten. Wer sich eingesperrt fühlte, wurde einfach nur gereizt.|Chỉ đúng một nửa. Trong thí nghiệm, người bị chán sau đó quả thật nhiều ý tưởng hơn, nhưng chỉ khi họ tự nguyện chịu đựng sự chán. Ai thấy bị nhốt thì chỉ cáu kỉnh.
+N: Viele Eltern haben ein schlechtes Gewissen, wenn sich ihr Kind langweilt.|Nhiều bố mẹ áy náy khi con thấy chán.
+F: Das brauchen sie nicht. Sie sollten nur nicht sofort ein Programm anbieten. Warten Sie zehn Minuten! Meist baut das Kind dann aus Stühlen ein Raumschiff.|Không cần đâu. Chỉ là đừng lập tức bày trò. Hãy đợi mười phút! Thường lúc đó đứa trẻ sẽ xếp ghế thành tàu vũ trụ.
+N: Gibt es auch gefährliche Langeweile?|Có loại buồn chán nguy hiểm không?
+F: Ja, am Arbeitsplatz. Menschen, die jahrelang unterfordert sind, werden ähnlich krank wie Überlastete. Darüber spricht nur kaum jemand, weil man sich schämt, zu wenig zu tun zu haben.|Có, ở nơi làm việc. Người nhiều năm được giao việc dưới sức cũng đổ bệnh giống người quá tải. Chỉ là ít ai nói vì xấu hổ khi có quá ít việc.
+N: Wie langweilen Sie sich persönlich?|Cá nhân bà buồn chán thế nào?
+F: Ich fahre einmal pro Woche mit der Straßenbahn bis zur Endstation und zurück, ohne Handy. Meine besten Forschungsfragen sind dort entstanden.|Mỗi tuần tôi đi xe điện đến bến cuối rồi quay lại, không mang điện thoại. Những câu hỏi nghiên cứu hay nhất của tôi đã ra đời ở đó.
+@q
+c|Wie kam Frau Lindner auf ihr Thema?|Bà Lindner nghĩ ra đề tài thế nào?|Sie beobachtete wartende Menschen.;Ein Kollege brachte sie darauf.;Sie langweilte sich bei der Arbeit.|Bà quan sát người đang chờ.;Một đồng nghiệp gợi ý.;Bà thấy chán khi làm việc.|Ich saß am Flughafen fest und beobachtete die Leute.
+c|Was zeigte der Versuch im leeren Raum?|Thí nghiệm trong phòng trống cho thấy gì?|Manche ertragen Nichtstun nur schwer.;Die meisten schliefen ein.;Alle fanden es erholsam.|Một số người khó chịu nổi việc không làm gì.;Phần lớn ngủ thiếp đi.;Ai cũng thấy thư giãn.|Einige fanden das so unangenehm.
+c|Wann macht Langeweile kreativ?|Khi nào buồn chán giúp sáng tạo?|wenn man sie freiwillig erlebt;wenn sie sehr lange dauert;wenn man dabei schreibt|khi tự nguyện trải qua;khi kéo dài rất lâu;khi vừa viết|nur, wenn sie die Langeweile freiwillig ausgehalten hatten.
+c|Was sollen Eltern tun?|Bố mẹ nên làm gì?|erst einmal abwarten;sofort mitspielen;einen Ausflug planen|trước hết hãy đợi;chơi cùng ngay;lên kế hoạch đi chơi|Warten Sie zehn Minuten!
+c|Was sagt sie über Langeweile im Beruf?|Bà nói gì về buồn chán trong công việc?|Sie kann krank machen.;Sie ist selten geworden.;Sie wird oft offen angesprochen.|Có thể gây bệnh.;Đã trở nên hiếm.;Hay được nói ra công khai.|Menschen, die jahrelang unterfordert sind, werden krank.
+c|Wozu fährt Frau Lindner Straßenbahn?|Bà Lindner đi xe điện để làm gì?|um auf Gedanken zu kommen;um Fahrgäste zu befragen;um zur Arbeit zu gelangen|để nảy ra ý tưởng;để phỏng vấn hành khách;để đến chỗ làm|Meine besten Forschungsfragen sind dort entstanden.
+@H Sie hören im Radio ein Gespräch mit mehreren Personen über das Thema „Trinkgeld“. Sie hören den Text einmal. Wer sagt das?|Bạn nghe trên đài một cuộc trò chuyện nhiều người về „tiền boa“, một lần. Ai nói điều đó?|1
+@opt
+Moderator|người dẫn chương trình
+Frau Yildiz, Kellnerin|chị Yildiz, bồi bàn
+Herr Voigt, Restaurantbesitzer|ông Voigt, chủ nhà hàng
+@a
+N: Zehn Prozent, fünfzehn oder gar nichts? Übers Trinkgeld sprechen wir mit der Kellnerin Defne Yildiz und dem Restaurantbesitzer Ulrich Voigt. Seit alle mit Karte zahlen, ist die Summe in vielen Lokalen gesunken, das belegen Umfragen. Frau Yildiz, merken Sie das?|Mười phần trăm, mười lăm hay không gì cả? Về tiền boa chúng ta trò chuyện với bồi bàn Defne Yildiz và chủ nhà hàng Ulrich Voigt. Từ khi ai cũng trả bằng thẻ, số tiền ở nhiều quán đã giảm, khảo sát cho thấy vậy. Chị Yildiz, chị có thấy không?
+F: Bei mir ist es umgekehrt. Auf dem Kartengerät erscheinen drei Vorschläge, und die Gäste drücken meistens den mittleren. So viel hatte ich früher nie. Unangenehm finde ich nur, dass ich danebenstehe und zusehe.|Chỗ tôi thì ngược lại. Trên máy thẻ hiện ba mức gợi ý, và khách thường bấm mức giữa. Trước đây tôi chưa bao giờ được nhiều thế. Chỉ khó chịu là tôi đứng bên cạnh nhìn.
+M: Genau deshalb habe ich diese Funktion bei mir ausschalten lassen. Gäste sollen sich nicht unter Druck gesetzt fühlen. Ich habe stattdessen die Preise leicht erhöht und zahle höhere Löhne.|Chính vì thế tôi đã cho tắt chức năng này ở quán tôi. Khách không nên cảm thấy bị ép. Thay vào đó tôi tăng giá nhẹ và trả lương cao hơn.
+F: Das klingt gut, aber als Kellnerin wäre ich skeptisch. Mit dem Trinkgeld bezahle ich meine Miete, und es muss nicht versteuert werden. Ein höherer Lohn schon.|Nghe hay đấy, nhưng là bồi bàn tôi thấy hoài nghi. Tôi trả tiền nhà bằng tiền boa, và nó không phải đóng thuế. Lương cao hơn thì phải.
+N: In Japan gilt Trinkgeld sogar als unhöflich. Könnte man es bei uns nicht einfach abschaffen?|Ở Nhật tiền boa thậm chí bị coi là bất lịch sự. Ở ta không thể bỏ luôn sao?
+M: Auf Dauer wäre das ehrlicher. Außerdem ist es ungerecht verteilt: In der Küche steht jemand zehn Stunden am Herd und sieht keinen Cent davon. Bei mir wird deshalb alles geteilt.|Về lâu dài như thế trung thực hơn. Hơn nữa nó được chia không công bằng: trong bếp có người đứng bên bếp mười tiếng mà không thấy một xu. Vì vậy ở quán tôi mọi thứ được chia đều.
+F: Das Teilen finde ich richtig. Trotzdem ist Trinkgeld für mich mehr als Geld. Wenn jemand „stimmt so“ sagt und mich dabei ansieht, weiß ich, dass ich etwas gut gemacht habe.|Việc chia tôi thấy đúng. Dù vậy với tôi tiền boa không chỉ là tiền. Khi ai đó nói „khỏi thối lại“ và nhìn tôi, tôi biết mình đã làm tốt.
+@q
+m|Durch das Bezahlen mit Karte geben Gäste vielerorts weniger.|Vì trả bằng thẻ, ở nhiều nơi khách cho ít hơn.|a|Seit alle mit Karte zahlen, ist die Summe gesunken, das belegen Umfragen.
+m|Mein Trinkgeld ist durch die Technik gestiegen.|Tiền boa của tôi tăng nhờ công nghệ.|b|So viel hatte ich früher nie.
+m|Gäste sollen frei entscheiden können.|Khách nên được tự do quyết định.|c|Gäste sollen sich nicht unter Druck gesetzt fühlen.
+m|In anderen Ländern hält man Trinkgeld für schlechtes Benehmen.|Ở nước khác người ta coi tiền boa là khiếm nhã.|a|In Japan gilt Trinkgeld sogar als unhöflich.
+m|Auch das Küchenpersonal sollte etwas bekommen, darum gibt es bei mir eine Regel.|Nhân viên bếp cũng nên được nhận, vì vậy chỗ tôi có quy định.|c|Bei mir wird deshalb alles geteilt.
+m|Trinkgeld ist auch eine Form von Lob.|Tiền boa cũng là một dạng khen ngợi.|b|weiß ich, dass ich etwas gut gemacht habe.
+@H Sie hören einen kurzen Vortrag. Der Redner spricht über „Lärm im Meer“. Sie hören den Text zweimal. Wählen Sie die richtige Lösung a, b oder c.|Bạn nghe một bài nói ngắn về „Tiếng ồn dưới biển“, hai lần. Chọn đáp án đúng a, b hoặc c.|2
+@a
+M: Guten Abend und willkommen im Meeresmuseum. Mein Name ist Torben Claasen. Eigentlich habe ich Musik studiert, zur Biologie kam ich erst durch Tonaufnahmen von Walen.|Chào buổi tối và chào mừng đến Bảo tàng Biển. Tôi tên Torben Claasen. Thật ra tôi học âm nhạc, đến với sinh học chỉ nhờ những bản ghi âm cá voi.
+M: Viele stellen sich das Meer als stille Welt vor. Das war es nie. Fische knurren, Krebse klappern, und Wale unterhalten sich über Hunderte Kilometer, denn Schall bewegt sich im Wasser mehr als viermal so schnell wie in der Luft.|Nhiều người hình dung biển là thế giới im lặng. Chưa bao giờ như vậy. Cá gầm gừ, cua lách cách, và cá voi trò chuyện qua hàng trăm cây số, vì âm thanh dưới nước truyền nhanh hơn bốn lần so với trong không khí.
+M: Seit den Sechzigerjahren hat sich der Lärm in manchen Gebieten jedoch alle zehn Jahre verdoppelt. Hauptverursacher sind nicht etwa Bohrinseln, sondern die Schrauben großer Frachtschiffe.|Nhưng từ những năm sáu mươi, tiếng ồn ở một số vùng cứ mười năm lại tăng gấp đôi. Thủ phạm chính không phải giàn khoan mà là chân vịt của các tàu hàng lớn.
+M: Für die Tiere ist das, als müssten Sie sich Ihr Leben lang neben einer Autobahn unterhalten. Manche Wale rufen inzwischen lauter, andere verstummen ganz. Junge Tiere verlieren ihre Mütter, weil sie sie nicht mehr hören.|Với động vật, điều đó như thể quý vị phải trò chuyện suốt đời bên cạnh đường cao tốc. Một số cá voi nay kêu to hơn, số khác im hẳn. Con non lạc mẹ vì không còn nghe thấy.
+M: Wie stark der Einfluss ist, zeigte sich im Frühjahr 2020. Als der Schiffsverkehr plötzlich zurückging, wurde es in einigen Buchten so ruhig wie zuletzt vor Jahrzehnten. Forscher stellten fest, dass die Wale längere und vielfältigere Gesänge anstimmten.|Ảnh hưởng mạnh đến đâu đã thấy vào mùa xuân 2020. Khi tàu bè đột ngột giảm, một số vịnh yên tĩnh như hàng chục năm trước. Các nhà nghiên cứu nhận thấy cá voi hát những bài dài và đa dạng hơn.
+M: Die gute Nachricht: Anders als Plastik verschwindet Lärm in dem Augenblick, in dem man ihn abstellt. Und die Lösung ist erstaunlich einfach. Fährt ein Schiff nur ein Fünftel langsamer, sinkt der Lärm um mehr als die Hälfte, und nebenbei verbraucht es weniger Treibstoff.|Tin tốt: khác với nhựa, tiếng ồn biến mất ngay khi ta tắt nó. Và giải pháp đơn giản đến ngạc nhiên. Tàu chỉ cần chạy chậm hơn một phần năm thì tiếng ồn giảm hơn một nửa, và nhân tiện tốn ít nhiên liệu hơn.
+M: Warum machen es dann nicht alle? Weil Termine im Hafen Geld kosten. Der kanadische Hafen Vancouver zeigt, dass es geht: Dort zahlen leise Schiffe niedrigere Gebühren.|Vậy sao không phải ai cũng làm? Vì lịch hẹn ở cảng tốn tiền. Cảng Vancouver của Canada cho thấy có thể làm được: ở đó tàu êm trả phí thấp hơn.
+M: Zum Schluss möchte ich Sie einladen, selbst zu hören. Im Nebenraum können Sie Kopfhörer aufsetzen und zwei Aufnahmen vergleichen, dieselbe Bucht, einmal mit und einmal ohne Schiffe. Fragen beantworte ich danach gern an der Bar.|Để kết thúc tôi mời quý vị tự nghe. Ở phòng bên quý vị có thể đeo tai nghe và so sánh hai bản ghi, cùng một vịnh, một lần có tàu và một lần không. Sau đó tôi sẵn lòng trả lời câu hỏi ở quầy bar.
+@q
+c|Was hat Herr Claasen studiert?|Ông Claasen học ngành gì?|Musik;Biologie;Schiffbau|âm nhạc;sinh học;đóng tàu|Eigentlich habe ich Musik studiert.
+c|Was erfährt man über Geräusche im Wasser?|Ta biết gì về âm thanh dưới nước?|Sie bewegen sich schneller als in der Luft.;Nur Wale machen Geräusche.;Früher war es dort völlig still.|Truyền nhanh hơn trong không khí.;Chỉ cá voi phát ra âm thanh.;Trước đây ở đó hoàn toàn im lặng.|mehr als viermal so schnell wie in der Luft.
+c|Was verursacht den meisten Lärm?|Điều gì gây ồn nhiều nhất?|große Transportschiffe;Bohrinseln;Sportboote|tàu chở hàng lớn;giàn khoan;thuyền thể thao|die Schrauben großer Frachtschiffe.
+c|Welche Folge hat der Lärm für junge Wale?|Tiếng ồn có hậu quả gì với cá voi con?|Sie finden ihre Mütter nicht mehr.;Sie wachsen langsamer.;Sie werden aggressiv.|Không tìm thấy mẹ nữa.;Lớn chậm hơn.;Trở nên hung dữ.|Junge Tiere verlieren ihre Mütter.
+c|Was beobachtete man im Frühjahr 2020?|Mùa xuân 2020 người ta quan sát thấy gì?|Die Wale sangen abwechslungsreicher.;Die Wale verließen die Buchten.;Es gab weniger Wale.|Cá voi hát đa dạng hơn.;Cá voi rời các vịnh.;Có ít cá voi hơn.|längere und vielfältigere Gesänge.
+c|Worin unterscheidet sich Lärm von Plastik?|Tiếng ồn khác nhựa ở điểm nào?|Er bleibt nicht zurück.;Er ist weniger gefährlich.;Er lässt sich nicht messen.|Nó không tồn lại.;Nó ít nguy hiểm hơn.;Không đo được.|verschwindet Lärm in dem Augenblick, in dem man ihn abstellt.
+c|Was macht der Hafen Vancouver?|Cảng Vancouver làm gì?|Er belohnt leise Schiffe.;Er verbietet laute Schiffe.;Er baut neue Schiffe.|Thưởng cho tàu êm.;Cấm tàu ồn.;Đóng tàu mới.|Dort zahlen leise Schiffe niedrigere Gebühren.
+c|Was können die Besucher zum Schluss tun?|Cuối cùng khách có thể làm gì?|Tonaufnahmen vergleichen;einen Film sehen;ein Schiff besichtigen|so sánh các bản ghi âm;xem phim;tham quan tàu|Kopfhörer aufsetzen und zwei Aufnahmen vergleichen.
+@S Forumsbeitrag|Sie schreiben einen Forumsbeitrag zum Thema „Lebensmittelverschwendung“. Schreiben Sie circa 150 Wörter. Denken Sie an eine Einleitung und einen Schluss.|Bạn viết bài diễn đàn về „lãng phí thực phẩm“, khoảng 150 từ. Nhớ có mở bài và kết bài.|140|180
+@pt
+Äußern Sie Ihre Meinung zur Verschwendung von Lebensmitteln.|Nêu ý kiến về việc lãng phí thực phẩm.
+Nennen Sie Gründe, warum so viele Lebensmittel weggeworfen werden.|Nêu lý do vì sao nhiều thực phẩm bị vứt đi.
+Nennen Sie andere Möglichkeiten, mit Resten umzugehen.|Nêu các cách khác để xử lý đồ ăn thừa.
+Nennen Sie Vorteile dieser Möglichkeiten.|Nêu ưu điểm của các cách đó.
+@s
+Jedes Jahr landen in Deutschland Millionen Tonnen Lebensmittel im Müll. Ich halte das für einen Skandal, denn gleichzeitig können sich manche Familien kein frisches Obst leisten.|Mỗi năm ở Đức hàng triệu tấn thực phẩm bị vứt vào rác. Tôi cho đó là một vụ bê bối, vì cùng lúc đó có những gia đình không mua nổi trái cây tươi.
+Dass so viel weggeworfen wird, hat verschiedene Gründe. Viele Menschen kaufen ohne Plan ein und lassen sich von Sonderangeboten verführen. Außerdem halten sie das Mindesthaltbarkeitsdatum für ein Verfallsdatum, obwohl ein Joghurt oft noch Wochen später gut ist. Auch der Handel sortiert Gemüse aus, nur weil es nicht perfekt aussieht.|Việc vứt đi nhiều như vậy có nhiều lý do. Nhiều người mua sắm không có kế hoạch và bị khuyến mãi cám dỗ. Ngoài ra họ coi hạn dùng tốt nhất là ngày hỏng, dù một hộp sữa chua nhiều tuần sau vẫn thường còn tốt. Cả cửa hàng cũng loại bỏ rau chỉ vì trông không hoàn hảo.
+Dabei gäbe es einfache Alternativen. Aus Resten lassen sich Suppen kochen, und was man nicht braucht, kann man über eine App an Nachbarn verschenken. Supermärkte könnten ihre Ware abends an soziale Einrichtungen abgeben. In meiner Straße steht außerdem ein öffentlicher Kühlschrank, in den jeder etwas hineinlegen darf.|Trong khi đó có những cách đơn giản. Đồ thừa có thể nấu súp, và thứ không cần có thể tặng hàng xóm qua ứng dụng. Buổi tối siêu thị có thể trao hàng cho các tổ chức xã hội. Ở phố tôi còn có một tủ lạnh công cộng, ai cũng được bỏ đồ vào.
+Davon profitieren alle: Man spart Geld, schont die Umwelt und hilft Menschen, die wenig haben. Meiner Meinung nach sollte jeder schon morgen damit anfangen.|Ai cũng được lợi: tiết kiệm tiền, bảo vệ môi trường và giúp người có ít. Theo tôi mỗi người nên bắt đầu ngay từ ngày mai.
+@S Nachricht an die Chefin|Sie machen eine Ausbildung in einem Hotel. Nächste Woche sollen Sie an der Rezeption arbeiten, aber am Mittwoch haben Sie eine wichtige Prüfung. Schreiben Sie eine Nachricht an Ihre Chefin, Frau Ahrens. Schreiben Sie circa 100 Wörter. Vergessen Sie nicht Anrede und Gruß.|Bạn học nghề ở khách sạn. Tuần sau bạn phải làm ở lễ tân nhưng thứ Tư có kỳ thi quan trọng. Viết tin nhắn cho sếp, bà Ahrens, khoảng 100 từ. Đừng quên lời chào đầu và cuối.|90|125
+@pt
+Beschreiben Sie Ihre Situation.|Trình bày tình hình của bạn.
+Zeigen Sie Verständnis für die Arbeitssituation im Hotel.|Bày tỏ sự thông cảm với tình hình công việc ở khách sạn.
+Machen Sie einen Vorschlag, wer Sie vertreten könnte.|Đề nghị ai có thể làm thay bạn.
+Bitten Sie um eine baldige Antwort.|Xin trả lời sớm.
+@s
+Sehr geehrte Frau Ahrens,|Kính gửi bà Ahrens,
+im neuen Dienstplan bin ich für die ganze nächste Woche an der Rezeption eingetragen. Leider habe ich am Mittwoch um zehn Uhr meine Zwischenprüfung in der Berufsschule, die ich nicht verschieben kann.|trong lịch làm mới tôi được xếp ở lễ tân cả tuần sau. Tiếc là thứ Tư lúc mười giờ tôi có kỳ thi giữa khóa ở trường nghề, không thể dời lại.
+Mir ist klar, dass wegen der Messe viele Gäste anreisen und dass zurzeit zwei Kollegen krank sind. Deshalb möchte ich Sie nicht ohne Lösung stehen lassen.|Tôi hiểu rằng vì hội chợ nhiều khách sẽ đến và hiện có hai đồng nghiệp đang ốm. Vì vậy tôi không muốn để bà không có giải pháp.
+Ich habe bereits mit Jonas Beck gesprochen. Er wäre bereit, meinen Dienst am Mittwoch zu übernehmen, wenn ich dafür am Samstag für ihn arbeite. Wären Sie damit einverstanden?|Tôi đã nói chuyện với Jonas Beck. Anh ấy sẵn sàng làm ca thứ Tư thay tôi nếu thứ Bảy tôi làm thay anh. Bà có đồng ý không?
+Über eine kurze Antwort bis Freitag würde ich mich freuen.|Tôi mong nhận được trả lời ngắn trước thứ Sáu.
+Mit freundlichen Grüßen|Trân trọng
+Lan Tran|Lan Trần
+@P Teil 1: Vortrag halten|Thuyết trình khoảng 4 phút. Có mở đầu, thân bài và kết. Sau đó trả lời câu hỏi của người cùng thi.|Formen des Reisens|Các hình thức du lịch
+Beschreiben Sie mehrere Formen, zum Beispiel Gruppenreise oder Reisen ohne Flugzeug.|Miêu tả nhiều hình thức, ví dụ đi theo đoàn hoặc du lịch không máy bay.
+Beschreiben Sie eine Form genauer.|Miêu tả kỹ hơn một hình thức.
+Nennen Sie Vor- und Nachteile und bewerten Sie diese.|Nêu và đánh giá ưu, nhược điểm.
+Beantworten Sie am Ende Fragen zu Ihrem Vortrag.|Cuối cùng trả lời câu hỏi về bài nói.
+@s
+Guten Tag, in meinem Vortrag geht es um verschiedene Formen des Reisens. Zuerst gebe ich einen Überblick, danach gehe ich auf eine Form genauer ein. Manche buchen eine Gruppenreise, andere fahren allein mit dem Rucksack los, und immer mehr Menschen verzichten bewusst auf das Flugzeug. Besonders interessant finde ich Reisen mit dem Nachtzug. Man steigt abends in München ein und frühstückt in Venedig. Ein klarer Vorteil ist, dass man eine Hotelnacht spart und die Umwelt schont. Nachteilig ist, dass die Plätze schnell ausgebucht sind und man oft unruhig schläft. Insgesamt überwiegen für mich die Vorteile, weil die Reise selbst zum Erlebnis wird. Vielen Dank fürs Zuhören. Haben Sie Fragen?|Xin chào, bài nói của tôi về các hình thức du lịch khác nhau. Đầu tiên tôi điểm qua, sau đó đi sâu vào một hình thức. Có người đặt tour theo đoàn, người khác đeo ba lô đi một mình, và ngày càng nhiều người chủ động không đi máy bay. Tôi thấy đặc biệt thú vị là đi tàu đêm. Tối lên tàu ở München và ăn sáng ở Venice. Ưu điểm rõ là tiết kiệm một đêm khách sạn và bảo vệ môi trường. Nhược điểm là nhanh hết chỗ và thường ngủ không yên. Nhìn chung với tôi ưu điểm nhiều hơn vì chính chuyến đi trở thành trải nghiệm. Cảm ơn đã lắng nghe. Quý vị có câu hỏi không?
+@P Teil 2: Diskussion führen|Thảo luận khoảng 5 phút. Trao đổi lập luận, đáp lại lập luận của người kia và tóm tắt cuối cùng bạn ủng hộ hay phản đối.|Sollen Haustiere am Arbeitsplatz erlaubt sein?|Có nên cho phép thú nuôi ở nơi làm việc không?
+Tauschen Sie Ihren Standpunkt und Ihre Argumente aus.|Trao đổi quan điểm và lập luận.
+Reagieren Sie auf die Argumente Ihres Partners.|Đáp lại lập luận của người kia.
+Fassen Sie am Ende zusammen: Sind Sie dafür oder dagegen?|Cuối cùng tóm tắt: bạn ủng hộ hay phản đối?
+Hilfe: weniger Stress? Allergien? Wer kümmert sich um das Tier?|Gợi ý: bớt căng thẳng? dị ứng? ai chăm con vật?
+@s
+Ich bin grundsätzlich dafür, dass Hunde im Büro erlaubt sind. Dafür spricht vor allem, dass Tiere Stress verringern und man in der Pause an die frische Luft geht. Ihr Argument mit den Allergien verstehe ich gut. Man könnte aber bestimmte Räume festlegen, in denen keine Tiere sind. Was halten Sie davon? Sie haben recht, nicht jeder Hund ist ruhig genug. Deshalb sollte es eine Probezeit geben, und alle im Team müssten zustimmen. Zusammenfassend würde ich sagen: Ich bin dafür, sofern es klare Regeln gibt.|Về nguyên tắc tôi ủng hộ cho phép chó ở văn phòng. Điều ủng hộ chủ yếu là động vật giảm căng thẳng và giờ nghỉ ta ra ngoài hít thở. Lập luận về dị ứng của anh chị tôi hiểu rõ. Nhưng có thể quy định những phòng không có thú nuôi. Anh chị thấy sao? Anh chị nói đúng, không phải con chó nào cũng đủ yên. Vì vậy nên có thời gian thử, và cả nhóm phải đồng ý. Tóm lại tôi ủng hộ, miễn là có quy định rõ ràng.

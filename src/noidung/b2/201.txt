@@ -1,0 +1,125 @@
+#201|Freundschaft und Zusammenleben|Tình bạn và chung sống|Bàn về các mối quan hệ, mâu thuẫn và cách chung sống; nối câu chặt chẽ hơn.
+@w
+die Offenheit|sự cởi mở|Offenheit hilft in jeder Beziehung.|Sự cởi mở giúp ích cho mọi mối quan hệ.
+die Zuneigung|sự quý mến|Er zeigt seine Zuneigung nur selten.|Anh ấy hiếm khi thể hiện sự quý mến.
+die Nähe|sự gần gũi|Manche Menschen brauchen viel Nähe.|Một số người cần nhiều sự gần gũi.
+die Auseinandersetzung, -en|cuộc tranh cãi|Nach der Auseinandersetzung sprachen sie nicht mehr miteinander.|Sau cuộc tranh cãi họ không nói chuyện với nhau nữa.
+die Versöhnung|sự làm hòa|Nach der Versöhnung umarmten sie sich.|Sau khi làm hòa họ ôm nhau.
+die Rücksicht|sự quan tâm đến người khác|Nehmen Sie bitte Rücksicht auf die Nachbarn.|Xin để ý đến hàng xóm.
+die Einsamkeit|sự cô đơn|Einsamkeit betrifft auch junge Leute.|Cô đơn cũng ảnh hưởng đến người trẻ.
+die Bindung, -en|sự gắn bó|Die Bindung zu ihren Geschwistern ist eng.|Cô ấy gắn bó chặt chẽ với anh chị em.
+das Verhalten|cách cư xử|Sein Verhalten hat mich überrascht.|Cách cư xử của anh ấy làm tôi ngạc nhiên.
+die Eigenschaft, -en|đặc tính, phẩm chất|Geduld ist eine wertvolle Eigenschaft.|Kiên nhẫn là một phẩm chất quý giá.
+der Charakter, -e|tính cách|Die Zwillinge haben einen ganz verschiedenen Charakter.|Cặp song sinh có tính cách rất khác nhau.
+das Bedürfnis, -se|nhu cầu|Jeder hat das Bedürfnis nach Ruhe.|Ai cũng có nhu cầu yên tĩnh.
+die Erwartung, -en|sự kỳ vọng|Zu hohe Erwartungen führen zu Enttäuschungen.|Kỳ vọng quá cao dẫn đến thất vọng.
+die Enttäuschung, -en|sự thất vọng|Die Enttäuschung war ihr anzusehen.|Có thể thấy sự thất vọng ở cô ấy.
+das Gleichgewicht|sự cân bằng|In einer Freundschaft sollte ein Gleichgewicht herrschen.|Trong tình bạn nên có sự cân bằng.
+die Gemeinsamkeit, -en|điểm chung|Wir haben viele Gemeinsamkeiten entdeckt.|Chúng tôi đã phát hiện nhiều điểm chung.
+zuverlässige Hilfe|sự giúp đỡ đáng tin cậy|Auf dem Land gibt es oft zuverlässige Hilfe.|Ở nông thôn thường có sự giúp đỡ đáng tin cậy.
+aufmerksam|chú ý, chu đáo|Sie ist eine aufmerksame Zuhörerin.|Cô ấy là người biết lắng nghe chu đáo.
+oberflächlich|hời hợt|Viele Kontakte im Netz bleiben oberflächlich.|Nhiều mối quan hệ trên mạng vẫn hời hợt.
+vertraut|thân thuộc|Die Stimme klang mir sehr vertraut.|Giọng nói nghe rất thân thuộc với tôi.
+empfindlich|nhạy cảm|Reagier nicht so empfindlich!|Đừng phản ứng nhạy cảm như vậy!
+hilfsbereit|sẵn lòng giúp đỡ|Die Bewohner sind sehr hilfsbereit.|Cư dân rất sẵn lòng giúp đỡ.
+schüchtern|nhút nhát|Als Kind war ich sehr schüchtern.|Hồi nhỏ tôi rất nhút nhát.
+beurteilen|đánh giá|Man sollte Menschen nicht nach dem Äußeren beurteilen.|Không nên đánh giá con người qua bề ngoài.
+sich verlassen auf|tin cậy vào|Auf meine Schwester kann ich mich verlassen.|Tôi có thể tin cậy vào chị tôi.
+anvertrauen|tâm sự, giao phó|Sie hat mir ein Geheimnis anvertraut.|Cô ấy đã tâm sự với tôi một bí mật.
+vermitteln|hòa giải, truyền đạt|Eine Nachbarin hat zwischen ihnen vermittelt.|Một bà hàng xóm đã hòa giải giữa họ.
+sich auseinanderleben|dần xa cách|Nach dem Umzug haben wir uns auseinandergelebt.|Sau khi chuyển nhà chúng tôi dần xa cách.
+pflegen|chăm sóc, vun đắp|Freundschaften muss man pflegen.|Tình bạn cần được vun đắp.
+ansprechen|đề cập, bắt chuyện|Probleme sollte man früh ansprechen.|Nên đề cập vấn đề sớm.
+respektieren|tôn trọng|Bitte respektieren Sie meine Entscheidung.|Xin tôn trọng quyết định của tôi.
+sich zurückziehen|thu mình, rút lui|Nach dem Streit zog er sich zurück.|Sau trận cãi nhau anh ấy thu mình lại.
+@g indem, sodass, so … dass: cách thức và hệ quả
+: Từ nối | Ý nghĩa
+: indem | bằng cách
+: dadurch, dass | nhờ việc
+: sodass | thành ra, vì thế
+: so + tính từ …, dass | đến mức
+Tất cả mở **câu phụ**, động từ đứng cuối. Trong câu có **so + tính từ**, từ so nằm ở câu chính.
+> Man löst Konflikte, indem man offen redet. | Người ta giải quyết mâu thuẫn bằng cách nói chuyện cởi mở.
+> Er war so müde, dass er sofort einschlief. | Anh ấy mệt đến mức ngủ ngay.
+> Sie sagte nichts, sodass alle unsicher wurden. | Cô ấy không nói gì, thành ra mọi người đều lo lắng.
+@q
+c|Man lernt Leute kennen, ___ man in einen Verein geht.|indem;sodass;obwohl|Cách thức: indem.|Người ta làm quen bằng cách vào một câu lạc bộ.
+c|Es war ___ laut, dass ich nichts verstand.|so;sehr;zu|so + tính từ …, dass.|Ồn đến mức tôi không hiểu gì.
+c|Der Zug fiel aus, ___ wir ein Taxi nehmen mussten.|sodass;indem;damit|Hệ quả: sodass.|Tàu bị hủy, thành ra chúng tôi phải đi taxi.
+g|Er entschuldigte sich, ___ er ihr einen Brief schrieb.|indem|Cách thức: indem.|Anh ấy xin lỗi bằng cách viết thư cho cô ấy.
+g|Dadurch, ___ wir uns oft sehen, verstehen wir uns besser.|dass|dadurch đi với dass.|Nhờ việc hay gặp nhau chúng tôi hiểu nhau hơn.
+o|Anh ấy mệt đến mức ngủ ngay.|Er war so müde, dass er sofort einschlief.|so đứng trước tính từ, động từ cuối câu dass.
+o|Người ta giải quyết mâu thuẫn bằng cách nói chuyện cởi mở.|Man löst Konflikte, indem man offen redet.|redet đứng cuối câu phụ.
+f|Ich war so nervös, sodass ich zitterte.|Ich war so nervös, dass ich zitterte.|Đã có so trước tính từ thì chỉ dùng dass.|Tôi lo đến mức run lên.
+f|Sie hilft ihm, indem sie kocht für ihn.|Sie hilft ihm, indem sie für ihn kocht.|indem mở câu phụ nên động từ đứng cuối.|Cô ấy giúp anh bằng cách nấu ăn cho anh.
+@g dennoch, zumal, selbst wenn: nhượng bộ và lý do thêm
+: Từ | Loại câu | Ý nghĩa
+: dennoch | câu chính, động từ theo sau | tuy vậy
+: selbst wenn, auch wenn | câu phụ | ngay cả khi
+: zumal | câu phụ | nhất là vì
+: obwohl, obgleich | câu phụ | mặc dù
+**selbst wenn** nói về điều kiện, **obwohl** nói về việc có thật.
+> Sie streiten oft, dennoch bleiben sie Freunde. | Họ hay cãi nhau, tuy vậy vẫn là bạn.
+> Ich bleibe zu Hause, zumal es regnet. | Tôi ở nhà, nhất là vì trời mưa.
+> Selbst wenn er anruft, gehe ich nicht ran. | Ngay cả khi anh ấy gọi tôi cũng không nghe máy.
+@q
+c|Er hatte kaum Zeit, ___ half er mir.|dennoch;obwohl;zumal|Theo sau là động từ nên dùng dennoch.|Anh ấy hầu như không có thời gian, tuy vậy vẫn giúp tôi.
+c|Ich mag die Wohnung, ___ sie sehr hell ist.|zumal;dennoch;trotzdem|Lý do thêm, động từ cuối câu: zumal.|Tôi thích căn hộ, nhất là vì nó rất sáng.
+c|___ du dich entschuldigst, bin ich noch traurig.|Selbst wenn;Dennoch;Trotz|Điều kiện nhượng bộ: selbst wenn.|Ngay cả khi bạn xin lỗi tôi vẫn buồn.
+g|Auch ___ wir weit weg wohnen, bleiben wir in Kontakt.|wenn|auch wenn: ngay cả khi.|Ngay cả khi sống xa nhau chúng tôi vẫn giữ liên lạc.
+g|Die Reise war teuer, ___ hat sie sich gelohnt. (tuy vậy)|dennoch;trotzdem|dennoch hoặc trotzdem rồi đến động từ.|Chuyến đi đắt, tuy vậy rất đáng.
+o|Họ hay cãi nhau, tuy vậy vẫn là bạn.|Sie streiten oft, dennoch bleiben sie Freunde.|Sau dennoch là động từ bleiben.
+o|Ngay cả khi anh ấy gọi tôi cũng không nghe máy.|Selbst wenn er anruft, gehe ich nicht ran.|Câu phụ đứng trước nên gehe đứng ngay sau dấu phẩy.
+f|Es regnete, dennoch wir gingen spazieren.|Es regnete, dennoch gingen wir spazieren.|Sau dennoch động từ đứng trước chủ ngữ.|Trời mưa, tuy vậy chúng tôi vẫn đi dạo.
+f|Ich komme nicht mit, zumal ich habe Fieber.|Ich komme nicht mit, zumal ich Fieber habe.|zumal mở câu phụ nên động từ đứng cuối.|Tôi không đi cùng, nhất là vì tôi bị sốt.
+@l Freundschaft über Grenzen
+N: Frau Doktor Anders, Sie erforschen seit Jahren, wie Freundschaften entstehen. Gibt es ein Geheimnis?|Tiến sĩ Anders, chị nghiên cứu nhiều năm về việc tình bạn hình thành thế nào. Có bí quyết nào không?
+F: Kein Geheimnis, aber eine Zahl. Wir haben festgestellt, dass man etwa zweihundert gemeinsame Stunden braucht, bis aus Bekannten enge Freunde werden.|Không có bí quyết, nhưng có một con số. Chúng tôi nhận thấy cần khoảng hai trăm giờ ở bên nhau thì người quen mới thành bạn thân.
+N: Das klingt nach viel Arbeit.|Nghe có vẻ tốn nhiều công sức.
+F: Man merkt es kaum, wenn man etwas zusammen unternimmt. Reden allein reicht nämlich nicht. Gemeinsame Erlebnisse verbinden stärker als lange Gespräche.|Người ta hầu như không nhận ra khi cùng nhau làm gì đó. Bởi chỉ nói chuyện thì không đủ. Trải nghiệm chung gắn kết hơn những cuộc trò chuyện dài.
+N: Viele Freundschaften gehen nach einem Umzug zu Ende. Lässt sich das verhindern?|Nhiều tình bạn kết thúc sau khi chuyển nhà. Có tránh được không?
+F: Durchaus. Entscheidend ist, dass sich beide melden. Wenn immer nur eine Person anruft, fühlt sie sich irgendwann ausgenutzt.|Hoàn toàn được. Điều quyết định là cả hai cùng chủ động liên lạc. Nếu lúc nào cũng chỉ một người gọi, đến lúc nào đó người ấy thấy mình bị lợi dụng.
+N: Und was halten Sie von Freunden, die man nur aus dem Internet kennt?|Chị nghĩ gì về những người bạn chỉ quen trên mạng?
+F: Früher war ich skeptisch. Unsere letzte Studie hat mich jedoch überzeugt: Gerade für schüchterne Menschen sind solche Kontakte oft ein erster Schritt.|Trước đây tôi hoài nghi. Nhưng nghiên cứu gần nhất đã thuyết phục tôi: đúng với những người nhút nhát, những mối liên hệ như vậy thường là bước đầu tiên.
+N: Ihr persönlicher Rat zum Schluss?|Lời khuyên riêng của chị để kết thúc?
+F: Sprechen Sie Enttäuschungen früh an. Wer wochenlang schweigt, sodass sich Ärger sammelt, verliert Freunde schneller als jemand, der offen streitet.|Hãy nói ra sự thất vọng sớm. Ai im lặng hàng tuần đến mức bực bội dồn lại thì mất bạn nhanh hơn người cãi nhau thẳng thắn.
+@q
+c|Was verbindet Freunde laut Frau Anders am stärksten?|gemeinsame Erlebnisse;lange Gespräche;ähnliche Berufe|Gemeinsame Erlebnisse verbinden stärker als lange Gespräche.|Theo chị Anders điều gì gắn kết bạn bè nhất?|trải nghiệm chung;trò chuyện dài;nghề nghiệp giống nhau
+t|Aus Bekannten werden meist nach wenigen Treffen enge Freunde.|F|Cần khoảng hai trăm giờ ở bên nhau.|Người quen thường thành bạn thân sau vài lần gặp.
+c|Wie bleibt eine Freundschaft nach einem Umzug bestehen?|Beide müssen aktiv sein.;Man muss sich jede Woche besuchen.;Einer muss regelmäßig anrufen.|Entscheidend ist, dass sich beide melden.|Làm sao giữ tình bạn sau khi chuyển nhà?|Cả hai phải chủ động.;Phải thăm nhau hằng tuần.;Một người phải gọi thường xuyên.
+t|Frau Anders hat ihre Meinung über Internetkontakte geändert.|R|Früher war ich skeptisch. Unsere Studie hat mich überzeugt.|Chị Anders đã đổi ý về bạn quen trên mạng.
+c|Was empfiehlt sie bei Enttäuschungen?|bald darüber zu sprechen;einige Wochen zu warten;den Kontakt zu beenden|Sprechen Sie Enttäuschungen früh an.|Chị khuyên gì khi thất vọng?|sớm nói ra;đợi vài tuần;chấm dứt liên lạc
+@r Gemeinsam statt einsam: Alt und Jung unter einem Dach
+Als die Studentin Pia Wendt nach Münster zog, suchte sie monatelang vergeblich nach einem bezahlbaren Zimmer.|Khi nữ sinh viên Pia Wendt chuyển đến Münster, cô tìm phòng vừa túi tiền suốt nhiều tháng mà không được.
+Schließlich stieß sie auf ein Projekt, das Studierende mit älteren Menschen zusammenbringt, die zu viel Platz haben.|Cuối cùng cô gặp một dự án kết nối sinh viên với những người lớn tuổi có quá nhiều chỗ ở.
+Seitdem wohnt sie bei dem 82-jährigen Witwer Ernst Kolbe. Miete zahlt sie keine, nur die Nebenkosten.|Từ đó cô sống ở nhà ông Ernst Kolbe 82 tuổi, góa vợ. Cô không trả tiền thuê, chỉ trả phụ phí.
+Stattdessen gilt eine einfache Regel: Für jeden Quadratmeter hilft sie eine Stunde im Monat, indem sie einkauft, kocht oder den Rasen mäht.|Thay vào đó có một quy tắc đơn giản: mỗi mét vuông cô giúp một giờ mỗi tháng bằng cách đi chợ, nấu ăn hoặc cắt cỏ.
+Pflege gehört ausdrücklich nicht dazu. „Dafür fehlt den jungen Leuten die Ausbildung“, erklärt Projektleiter Henning Voss.|Việc chăm sóc y tế rõ ràng không nằm trong đó. „Người trẻ không được đào tạo cho việc này“, trưởng dự án Henning Voss giải thích.
+Ganz ohne Konflikte läuft es nicht. Kolbe steht um sechs Uhr auf, Wendt lernt gern bis nach Mitternacht.|Không phải không có mâu thuẫn. Ông Kolbe dậy lúc sáu giờ, còn Wendt thích học đến quá nửa đêm.
+Anfangs war das Bad morgens so laut, dass sie kaum schlafen konnte. Beide sprachen es offen an und fanden einen Kompromiss: Er benutzt nun das Gästebad im Erdgeschoss.|Lúc đầu buổi sáng phòng tắm ồn đến mức cô hầu như không ngủ được. Cả hai nói thẳng và tìm được cách thỏa hiệp: giờ ông dùng phòng tắm khách ở tầng trệt.
+Voss betont, dass nicht jede Kombination funktioniert. Etwa ein Fünftel der Wohnpartnerschaften endet vorzeitig, meist wegen unterschiedlicher Erwartungen.|Ông Voss nhấn mạnh không phải cặp nào cũng hợp. Khoảng một phần năm trường hợp kết thúc sớm, thường do kỳ vọng khác nhau.
+Deshalb gibt es vorab lange Gespräche und eine Probezeit von vier Wochen.|Vì vậy có các cuộc trò chuyện dài trước đó và thời gian thử bốn tuần.
+Für Kolbe hat sich mehr verändert als nur der Haushalt. „Meine Kinder leben in Kanada. Früher habe ich tagelang mit niemandem geredet“, sagt er. „Heute diskutieren wir beim Abendessen über Politik.“|Với ông Kolbe, thay đổi không chỉ là việc nhà. „Các con tôi sống ở Canada. Trước đây nhiều ngày liền tôi không nói chuyện với ai“, ông kể. „Giờ chúng tôi tranh luận chính trị lúc ăn tối.“
+@q
+c|Womit bezahlt Pia Wendt für ihr Zimmer?|mit Hilfe im Haushalt;mit einer niedrigen Miete;mit der Pflege des Mannes|Für jeden Quadratmeter hilft sie eine Stunde im Monat.|Pia Wendt trả cho căn phòng bằng gì?|giúp việc nhà;tiền thuê thấp;chăm sóc y tế cho ông
+t|Die Studierenden sollen die älteren Menschen auch medizinisch versorgen.|F|Pflege gehört ausdrücklich nicht dazu.|Sinh viên cũng phải chăm sóc y tế cho người lớn tuổi.
+c|Wie lösten die beiden ihr Problem?|Der Mann nutzt ein anderes Bad.;Die Studentin steht früher auf.;Sie haben feste Ruhezeiten.|Er benutzt nun das Gästebad im Erdgeschoss.|Hai người giải quyết vấn đề thế nào?|Ông dùng phòng tắm khác.;Cô sinh viên dậy sớm hơn.;Họ có giờ yên tĩnh cố định.
+c|Warum scheitern manche Wohnpartnerschaften?|Man hat Verschiedenes erwartet.;Die Zimmer sind zu klein.;Die Probezeit ist zu lang.|meist wegen unterschiedlicher Erwartungen.|Vì sao một số trường hợp thất bại?|Hai bên kỳ vọng khác nhau.;Phòng quá nhỏ.;Thời gian thử quá dài.
+t|Herr Kolbe war früher oft einsam.|R|Früher habe ich tagelang mit niemandem geredet.|Trước đây ông Kolbe thường cô đơn.
+@s Thảo luận: „Bạn quen trên mạng có thể là bạn thật sự không?“ Nêu ý kiến, phản hồi lập luận của người kia và kết luận.
+Ich bin davon überzeugt, dass Vertrauen Zeit braucht.|Tôi tin chắc rằng lòng tin cần thời gian.
+Da stimme ich Ihnen nur teilweise zu.|Điểm đó tôi chỉ đồng ý một phần với anh chị.
+Man kann Streit vermeiden, indem man Probleme früh anspricht.|Có thể tránh cãi nhau bằng cách nói ra vấn đề sớm.
+Selbst wenn wir uns selten sehen, verstehen wir uns gut.|Ngay cả khi hiếm gặp nhau chúng tôi vẫn hiểu nhau.
+@sq
+Was macht für Sie eine gute Freundschaft aus?|Für mich ist Vertrauen am wichtigsten. Ich muss mich darauf verlassen können, dass mein Freund ehrlich zu mir ist, selbst wenn es unangenehm wird. Außerdem sollte ein Gleichgewicht herrschen: Beide geben etwas, und beide hören zu. Gemeinsame Hobbys sind dagegen weniger entscheidend.|Theo bạn điều gì làm nên một tình bạn tốt?|Với tôi lòng tin là quan trọng nhất. Tôi phải tin được rằng bạn mình trung thực, ngay cả khi khó chịu. Ngoài ra nên có sự cân bằng: cả hai cùng cho đi và cùng lắng nghe. Sở thích chung thì ít quyết định hơn.
+Sollten verschiedene Generationen häufiger zusammenwohnen?|Ich halte das für eine sinnvolle Idee, zumal Wohnungen immer teurer werden. Junge Menschen bekommen ein günstiges Zimmer, während Ältere weniger einsam sind. Allerdings braucht man klare Regeln, sonst entstehen schnell Konflikte wegen Lärm oder Sauberkeit.|Các thế hệ khác nhau có nên sống chung thường xuyên hơn không?|Tôi thấy đó là ý tưởng hợp lý, nhất là vì nhà ngày càng đắt. Người trẻ có phòng giá rẻ, còn người lớn tuổi bớt cô đơn. Tuy nhiên cần quy tắc rõ ràng, nếu không dễ nảy sinh mâu thuẫn vì tiếng ồn hoặc vệ sinh.
+Wie gehen Sie mit Konflikten um?|Früher habe ich mich meistens zurückgezogen und geschwiegen. Heute spreche ich ein Problem lieber sofort an, allerdings in einem ruhigen Ton. Ich versuche, die Sicht der anderen Person zu verstehen, indem ich nachfrage. So findet man fast immer einen Kompromiss.|Bạn xử lý mâu thuẫn thế nào?|Trước đây tôi thường thu mình và im lặng. Bây giờ tôi thích nói ngay ra vấn đề, nhưng bằng giọng bình tĩnh. Tôi cố hiểu góc nhìn của người kia bằng cách hỏi lại. Như vậy hầu như luôn tìm được sự thỏa hiệp.
+@wr Diễn đàn: „Machen soziale Medien uns einsamer?“ Viết bài khoảng 150 từ.|Nêu ý kiến về mạng xã hội và sự cô đơn;Đưa ra lý do cho ý kiến;Nêu cách khác để giữ liên lạc;Nói về ưu điểm của các cách đó|140|180
+Das Thema beschäftigt mich schon lange. Meiner Ansicht nach machen soziale Medien nicht automatisch einsam, sie können Einsamkeit aber verstärken.|Chủ đề này khiến tôi suy nghĩ từ lâu. Theo tôi mạng xã hội không tự động gây cô đơn, nhưng chúng có thể làm cô đơn nặng thêm.
+Ein Grund dafür ist, dass viele Kontakte im Netz oberflächlich bleiben. Man sieht hundert schöne Bilder am Tag und bekommt das Gefühl, dass alle anderen ein besseres Leben führen.|Một lý do là nhiều mối quan hệ trên mạng vẫn hời hợt. Mỗi ngày ta thấy hàng trăm bức ảnh đẹp và có cảm giác mọi người khác sống tốt hơn mình.
+Hinzu kommt, dass man viel Zeit am Bildschirm verbringt, die dann für echte Begegnungen fehlt.|Thêm vào đó, ta dành nhiều thời gian trước màn hình, và thời gian ấy sẽ thiếu cho những cuộc gặp thật.
+Andererseits möchte ich nicht darauf verzichten, zumal meine Familie in Vietnam lebt und ich sie sonst kaum sehen würde.|Mặt khác tôi không muốn từ bỏ, nhất là vì gia đình tôi sống ở Việt Nam và nếu không thì tôi hầu như không gặp được họ.
+Es gibt jedoch gute Alternativen. Man könnte zum Beispiel regelmäßig telefonieren, einem Verein beitreten oder Nachbarn zum Essen einladen.|Tuy nhiên có những lựa chọn hay khác. Ví dụ có thể gọi điện đều đặn, tham gia một câu lạc bộ hoặc mời hàng xóm đến ăn.
+Der Vorteil liegt auf der Hand: Bei persönlichen Treffen hört man die Stimme, sieht das Gesicht und merkt sofort, wie es dem anderen geht. Dadurch entsteht Vertrauen.|Ưu điểm rất rõ: khi gặp trực tiếp ta nghe giọng nói, thấy khuôn mặt và nhận ra ngay người kia thế nào. Nhờ đó lòng tin hình thành.
+Entscheidend ist also nicht das Medium, sondern wie bewusst wir es nutzen. Wie sind eure Erfahrungen damit?|Vậy điều quyết định không phải là phương tiện, mà là ta sử dụng nó có ý thức đến đâu. Kinh nghiệm của các bạn thế nào?

@@ -1,0 +1,126 @@
+#211|Sprache, Migration und Identität|Ngôn ngữ, di cư và bản sắc|Kể về cuộc sống giữa hai nền văn hóa, dùng tiểu từ và tiền tố đúng.
+@w
+die Herkunft|nguồn gốc, xuất thân|Meine Herkunft ist ein Teil von mir.|Nguồn gốc là một phần của tôi.
+die Heimat|quê hương|Heimat ist für mich ein Gefühl.|Với tôi quê hương là một cảm giác.
+die Zugehörigkeit|sự thuộc về|Sprache schafft Zugehörigkeit.|Ngôn ngữ tạo cảm giác thuộc về.
+die Muttersprache, -n|tiếng mẹ đẻ|In der Muttersprache träumt man oft.|Người ta hay mơ bằng tiếng mẹ đẻ.
+die Mehrsprachigkeit|sự đa ngữ|Mehrsprachigkeit ist ein Vorteil im Beruf.|Biết nhiều thứ tiếng là lợi thế trong nghề nghiệp.
+der Dialekt, -e|phương ngữ|Im Dorf sprechen alle Dialekt.|Trong làng ai cũng nói phương ngữ.
+der Akzent, -e|giọng nói, âm sắc|Sie spricht fast ohne Akzent.|Cô ấy nói gần như không có giọng ngoại quốc.
+die Redewendung, -en|thành ngữ|Diese Redewendung kann man nicht wörtlich übersetzen.|Thành ngữ này không thể dịch từng chữ.
+die Umgangssprache|ngôn ngữ thường ngày|In der Umgangssprache sagt man das anders.|Trong khẩu ngữ người ta nói khác.
+der Migrant, -en|người di cư|Viele Migranten gründen eigene Firmen.|Nhiều người di cư lập công ty riêng.
+die Einwanderung|sự nhập cư|Einwanderung hat das Land verändert.|Nhập cư đã làm thay đổi đất nước.
+das Visum, Visa|thị thực|Das Visum gilt drei Monate.|Thị thực có hiệu lực ba tháng.
+die Einbürgerung, -en|việc nhập quốc tịch|Für die Einbürgerung braucht man einen Sprachtest.|Để nhập quốc tịch cần bài thi ngôn ngữ.
+die Anpassung|sự thích nghi|Anpassung bedeutet nicht, alles aufzugeben.|Thích nghi không có nghĩa là từ bỏ tất cả.
+das Heimweh|nỗi nhớ nhà|Im ersten Winter hatte ich starkes Heimweh.|Mùa đông đầu tiên tôi nhớ nhà dữ dội.
+die Fremde|nơi đất khách|In der Fremde lernt man sich selbst kennen.|Ở nơi đất khách người ta hiểu chính mình.
+die Höflichkeit|phép lịch sự|Höflichkeit zeigt sich überall anders.|Phép lịch sự ở mỗi nơi thể hiện một khác.
+fremd|xa lạ|Anfangs fühlte ich mich fremd.|Lúc đầu tôi thấy xa lạ.
+zweisprachig|song ngữ|Unsere Kinder wachsen zweisprachig auf.|Con chúng tôi lớn lên song ngữ.
+fließend|trôi chảy|Er spricht fließend Polnisch.|Anh ấy nói tiếng Ba Lan trôi chảy.
+weltoffen|cởi mở với thế giới|Die Stadt gilt als weltoffen.|Thành phố này được coi là cởi mở với thế giới.
+ungewohnt|lạ, chưa quen|Die Stille am Sonntag war ungewohnt.|Sự yên tĩnh ngày Chủ nhật thật lạ.
+selbstverständlich|đương nhiên|Hilfe ist bei uns selbstverständlich.|Với chúng tôi giúp đỡ là đương nhiên.
+auswandern|di cư ra nước ngoài|Seine Großeltern wanderten nach Kanada aus.|Ông bà anh ấy di cư sang Canada.
+sich anpassen|thích nghi|Kinder passen sich schnell an.|Trẻ con thích nghi nhanh.
+dolmetschen|phiên dịch|Meine Tochter hat beim Arzt für mich gedolmetscht.|Con gái đã phiên dịch cho tôi ở chỗ bác sĩ.
+missverstehen|hiểu lầm|Er hat meinen Witz missverstanden.|Anh ấy đã hiểu lầm câu đùa của tôi.
+umgehen mit|cư xử, xử lý|Wie gehst du mit Kritik um?|Bạn ứng xử thế nào với lời phê bình?
+beherrschen|thông thạo|Sie beherrscht vier Sprachen.|Cô ấy thông thạo bốn thứ tiếng.
+prägen|in dấu ấn, định hình|Die Kindheit prägt uns.|Tuổi thơ định hình chúng ta.
+bewahren|giữ gìn|Wir bewahren unsere Bräuche.|Chúng tôi giữ gìn phong tục của mình.
+sich verständigen|giao tiếp để hiểu nhau|Wir verständigten uns mit Händen und Füßen.|Chúng tôi ra hiệu bằng tay chân để hiểu nhau.
+@g Modalpartikeln: doch, ja, mal, eben, wohl, denn
+Tiểu từ thể hiện **thái độ** của người nói, thường không dịch từng chữ và không được nhấn.
+: Tiểu từ | Sắc thái | Ví dụ
+: denn | câu hỏi thân thiện, tò mò | Wo warst du denn?
+: mal | lời đề nghị nhẹ nhàng | Komm mal her!
+: doch | nhắc nhở, thuyết phục | Du weißt doch, dass …
+: ja | điều cả hai đã biết, ngạc nhiên | Das ist ja toll!
+: eben, halt | không thay đổi được | So ist das eben.
+: wohl | phỏng đoán | Er ist wohl krank.
+> Komm doch mit! | Đi cùng đi mà!
+> Das ist eben so. | Chuyện là vậy thôi.
+@q
+c|Wie heißt du ___? (câu hỏi thân thiện)|denn;ja;eben|Trong câu hỏi dùng denn.|Bạn tên gì thế?
+c|Er meldet sich nicht. Er schläft ___. (phỏng đoán)|wohl;mal;denn|Phỏng đoán: wohl.|Anh ấy không trả lời. Chắc là đang ngủ.
+c|Das ist ___ eine Überraschung! (ngạc nhiên)|ja;denn;halt|Ngạc nhiên: ja.|Đúng là một bất ngờ!
+g|Kannst du mir ___ helfen? (đề nghị nhẹ nhàng)|mal|Lời đề nghị: mal.|Bạn giúp tôi một chút được không?
+g|Du weißt ___, dass ich keinen Fisch mag. (nhắc nhở)|doch;ja|doch hoặc ja nhắc điều đã biết.|Bạn biết là tôi không thích cá mà.
+o|Đi cùng đi mà!|Komm doch mit!|doch đứng sau động từ, mit cuối câu.
+o|Chuyện là vậy thôi.|Das ist eben so.|eben đứng sau động từ.
+f|Mal komm her!|Komm mal her!|Tiểu từ không đứng đầu câu.|Lại đây chút nào!
+f|Denn wo wohnst du?|Wo wohnst du denn?|Tiểu từ denn đứng sau động từ và chủ ngữ.|Bạn sống ở đâu vậy?
+@g Tiền tố tách và không tách: um, über, unter, durch, wieder
+Các tiền tố này lúc tách, lúc không tách, và **nghĩa khác nhau**.
+: Tách (nhấn tiền tố) | Không tách (nhấn gốc)
+: umfahren: húc đổ | umfahren: đi vòng tránh
+: wiederholen: lấy lại | wiederholen: lặp lại, ôn lại
+: übersetzen: chở sang bờ kia | übersetzen: dịch
+Không tách thì Partizip II **không có ge**: übersetzt, wiederholt, unterschrieben.
+Luôn không tách: **be, ge, er, ver, zer, ent, emp, miss**.
+> Sie hat den Roman ins Vietnamesische übersetzt. | Cô ấy đã dịch cuốn tiểu thuyết sang tiếng Việt.
+> Er ist mit einer Fremdsprache gut umgegangen. | Anh ấy đã xử lý tốt một ngoại ngữ.
+@q
+c|Ich habe die Vokabeln dreimal ___.|wiederholt;wiedergeholt;gewiederholt|Ôn lại: không tách nên không có ge.|Tôi đã ôn từ vựng ba lần.
+c|Sie ist vor zwei Jahren ___.|umgezogen;umzogen;geumzogen|umziehen tách được: um + ge + zogen.|Hai năm trước cô ấy đã chuyển nhà.
+c|Ich ___ morgen den Vertrag.|unterschreibe;schreibe unter;unter schreibe|unterschreiben không tách.|Ngày mai tôi ký hợp đồng.
+g|Er hat mich leider ___. (missverstehen)|missverstanden|miss không tách, không có ge.|Tiếc là anh ấy đã hiểu lầm tôi.
+g|Meine Tante ist nach Australien ___. (auswandern)|ausgewandert|auswandern tách được: aus + ge + wandert.|Cô tôi đã di cư sang Úc.
+o|Cô ấy đã dịch cuốn tiểu thuyết sang tiếng Việt.|Sie hat den Roman ins Vietnamesische übersetzt.|übersetzt không có ge, đứng cuối câu.
+f|Ich habe den Text übergesetzt.|Ich habe den Text übersetzt.|Nghĩa dịch thì không tách: übersetzt.|Tôi đã dịch bài.
+f|Wir haben eine Wohnung geaussucht.|Wir haben eine Wohnung ausgesucht.|aussuchen tách được: ge đứng giữa aus và sucht.|Chúng tôi đã chọn được một căn hộ.
+f|Er umgeht gut mit Kindern.|Er geht gut mit Kindern um.|umgehen mit (cư xử) tách được: geht … um.|Anh ấy cư xử giỏi với trẻ con.
+@l Interview: Zwischen zwei Sprachen
+N: Herr Nguyen, Sie sind Schriftsteller, in Hanoi geboren und in Rostock aufgewachsen. In welcher Sprache träumen Sie eigentlich?|Anh Nguyễn, anh là nhà văn, sinh ở Hà Nội và lớn lên ở Rostock. Thật ra anh mơ bằng tiếng nào?
+M: Das hängt davon ab, wer im Traum vorkommt. Mit meiner Großmutter spreche ich natürlich Vietnamesisch, mit meinem Steuerberater leider Deutsch.|Tùy xem ai xuất hiện trong mơ. Với bà thì tất nhiên tôi nói tiếng Việt, với ông tư vấn thuế thì tiếc là tiếng Đức.
+N: Ihr neues Buch heißt „Halbe Wörter“. Warum?|Sách mới của anh tên là „Những nửa chữ“. Vì sao?
+M: So nannte meine Mutter unsere Familiensprache. Wir begannen einen Satz auf Vietnamesisch und beendeten ihn auf Deutsch. Lange habe ich mich dafür geschämt.|Mẹ tôi gọi ngôn ngữ của gia đình như vậy. Chúng tôi bắt đầu câu bằng tiếng Việt và kết thúc bằng tiếng Đức. Đã lâu tôi xấu hổ vì điều đó.
+N: Und heute?|Còn bây giờ?
+M: Heute weiß ich, dass wir damit sehr genau waren. Für manche Dinge gibt es eben nur in einer Sprache das passende Wort.|Giờ tôi biết như vậy chúng tôi rất chính xác. Có những điều chỉ một ngôn ngữ có từ phù hợp.
+N: Haben Sie ein Beispiel?|Anh có ví dụ không?
+M: Im Vietnamesischen muss ich schon beim Wort „ich“ entscheiden, wie ich zu meinem Gegenüber stehe. Das Deutsche ist da bequemer, aber auch einsamer.|Trong tiếng Việt, ngay khi nói chữ „tôi“ tôi đã phải quyết định mình có quan hệ thế nào với người đối diện. Tiếng Đức ở điểm đó tiện hơn, nhưng cũng cô đơn hơn.
+N: Was sagen Sie, wenn man Sie nach Ihrer Heimat fragt?|Anh trả lời thế nào khi người ta hỏi về quê hương?
+M: Früher habe ich eine Stadt genannt. Mittlerweile antworte ich: Heimat ist dort, wo niemand fragt, woher ich komme.|Trước đây tôi nêu tên một thành phố. Giờ tôi trả lời: quê hương là nơi không ai hỏi tôi từ đâu đến.
+@q
+c|Wovon hängt die Sprache seiner Träume ab?|von den Personen im Traum;vom Ort;von der Jahreszeit|wer im Traum vorkommt.|Ngôn ngữ trong mơ của anh phụ thuộc vào gì?|những người trong mơ;địa điểm;mùa trong năm
+c|Was bedeutet der Titel „Halbe Wörter“?|die gemischte Sprache der Familie;einen Sprachfehler;ein altes Kinderbuch|So nannte meine Mutter unsere Familiensprache.|Tên sách „Những nửa chữ“ nghĩa là gì?|ngôn ngữ pha trộn của gia đình;một tật nói;một cuốn sách thiếu nhi cũ
+t|Er schämt sich noch heute für die gemischte Sprache.|F|Lange habe ich mich geschämt. Heute weiß ich, dass wir sehr genau waren.|Đến nay anh vẫn xấu hổ vì ngôn ngữ pha trộn.
+c|Was sagt er über das Vietnamesische?|Man zeigt immer das Verhältnis zueinander.;Es ist bequemer als Deutsch.;Es hat weniger Wörter.|entscheiden, wie ich zu meinem Gegenüber stehe.|Anh nói gì về tiếng Việt?|Luôn thể hiện quan hệ với nhau.;Tiện hơn tiếng Đức.;Có ít từ hơn.
+t|Heimat ist für ihn heute eine bestimmte Stadt.|F|Früher habe ich eine Stadt genannt.|Với anh giờ quê hương là một thành phố nhất định.
+@r Der Chor der falschen Töne
+Jeden Donnerstag um neunzehn Uhr wird es laut im Gemeindehaus von Bad Lauterach.|Mỗi thứ Năm lúc mười chín giờ nhà văn hóa Bad Lauterach lại ồn ào.
+Fünfzig Menschen aus siebzehn Ländern singen hier gemeinsam, vom Kinderlied bis zur Rockballade. Noten lesen können die wenigsten.|Năm mươi người từ mười bảy nước cùng hát ở đây, từ bài thiếu nhi đến ballad rock. Rất ít người biết đọc nốt nhạc.
+Gegründet hat den Chor die pensionierte Musiklehrerin Irma Thal, nachdem sie im Bus ein Gespräch zweier Frauen gehört hatte.|Người lập dàn hợp xướng là cô giáo dạy nhạc về hưu Irma Thal, sau khi nghe hai phụ nữ nói chuyện trên xe buýt.
+Die eine hatte gerade den Sprachkurs beendet, fand aber niemanden, mit dem sie Deutsch sprechen konnte.|Một người vừa học xong khóa tiếng nhưng không tìm được ai để nói tiếng Đức.
+„Im Kurs lernt man, wie man sich beim Amt vorstellt“, sagt Thal. „Aber nicht, wie man Witze macht.“|„Trong khóa học người ta học cách giới thiệu ở cơ quan“, bà Thal nói. „Nhưng không học cách nói đùa.“
+Beim Singen verschwindet der Akzent beinahe von selbst, und wer ein Wort nicht versteht, singt einfach weiter.|Khi hát, giọng ngoại quốc gần như tự mất, và ai không hiểu một từ thì cứ hát tiếp.
+Tatsächlich bestätigen Sprachforscher, dass sich Wörter mit einer Melodie leichter einprägen.|Thật vậy, các nhà nghiên cứu ngôn ngữ xác nhận từ ngữ kèm giai điệu dễ nhớ hơn.
+Nicht alle im Ort waren begeistert. Der traditionelle Männerchor befürchtete Konkurrenz und wollte den Saal nicht teilen.|Không phải ai trong thị trấn cũng hào hứng. Dàn hợp xướng nam truyền thống sợ cạnh tranh và không muốn chia sẻ hội trường.
+Inzwischen hat er selbst Nachwuchssorgen, und die beiden Gruppen treten beim Sommerfest gemeinsam auf.|Giờ chính họ cũng lo thiếu người trẻ, và hai nhóm cùng biểu diễn ở lễ hội mùa hè.
+Der Krankenpfleger Amadou Diallo fand über den Chor seine Wohnung, seinen besten Freund und seine Arbeitsstelle. „Das Amt hat mir Formulare gegeben“, sagt er. „Hier habe ich Menschen getroffen.“|Nhờ dàn hợp xướng, điều dưỡng Amadou Diallo tìm được nhà, bạn thân nhất và chỗ làm. „Cơ quan đưa cho tôi mẫu đơn“, anh nói. „Ở đây tôi gặp được con người.“
+@q
+c|Warum gründete Frau Thal den Chor?|Einer Frau fehlte Gelegenheit zum Sprechen.;Sie suchte gute Sänger.;Das Gemeindehaus stand leer.|fand niemanden, mit dem sie Deutsch sprechen konnte.|Vì sao bà Thal lập dàn hợp xướng?|Một phụ nữ thiếu cơ hội nói chuyện.;Bà tìm ca sĩ giỏi.;Nhà văn hóa bỏ trống.
+t|Wer mitsingen will, muss Noten lesen können.|F|Noten lesen können die wenigsten.|Ai muốn hát cùng phải biết đọc nốt nhạc.
+c|Was kritisiert sie an Sprachkursen?|Es fehlt die Alltagssprache.;Sie sind zu teuer.;Es wird zu viel gesungen.|nicht, wie man Witze macht.|Bà phê bình gì về các khóa tiếng?|Thiếu ngôn ngữ đời thường.;Quá đắt.;Hát quá nhiều.
+c|Wie ist das Verhältnis zum Männerchor heute?|Beide arbeiten zusammen.;Beide streiten um den Saal.;Den Männerchor gibt es nicht mehr.|die beiden Gruppen treten gemeinsam auf.|Quan hệ với dàn hợp xướng nam giờ thế nào?|Hai bên hợp tác.;Hai bên tranh nhau hội trường.;Dàn hợp xướng nam không còn nữa.
+t|Herr Diallo hat durch den Chor Arbeit gefunden.|R|fand über den Chor seine Wohnung und seine Arbeitsstelle.|Anh Diallo tìm được việc nhờ dàn hợp xướng.
+@s Thuyết trình 4 phút: „Các cách học một ngôn ngữ mới“. Nêu các cách, miêu tả một cách kỹ hơn, ưu nhược điểm và ý kiến.
+Man lernt eine Sprache eben nicht nur im Unterricht.|Người ta đâu chỉ học ngôn ngữ trong lớp.
+Am Anfang habe ich vieles missverstanden.|Lúc đầu tôi hiểu lầm nhiều điều.
+Meine Herkunft hat mich stark geprägt.|Nguồn gốc đã in dấu ấn mạnh lên tôi.
+Haben Sie dazu noch Fragen?|Anh chị còn câu hỏi nào về điều này không?
+@sq
+Was hat Sie in Deutschland am meisten überrascht?|Überrascht hat mich vor allem, wie direkt viele Menschen ihre Meinung sagen. In Vietnam würde man Kritik eher vorsichtig andeuten. Anfangs fand ich das unhöflich, inzwischen weiß ich es zu schätzen, weil man sofort versteht, woran man ist.|Điều gì ở Đức làm bạn ngạc nhiên nhất?|Ngạc nhiên nhất là nhiều người nói ý kiến thẳng thắn thế nào. Ở Việt Nam người ta thường nói bóng gió lời phê bình một cách thận trọng. Lúc đầu tôi thấy bất lịch sự, giờ tôi trân trọng vì hiểu ngay mình đang ở đâu.
+Sollten Kinder die Sprache ihrer Eltern lernen, auch wenn sie im Ausland leben?|Auf jeden Fall. Die Sprache ist eine Brücke zu den Großeltern und zur eigenen Geschichte. Studien zeigen zudem, dass zweisprachige Kinder später leichter weitere Sprachen lernen. Man sollte sie aber nicht zwingen, sondern ihnen Bücher, Lieder und Reisen anbieten.|Trẻ em có nên học tiếng của bố mẹ dù sống ở nước ngoài không?|Chắc chắn có. Ngôn ngữ là cây cầu nối với ông bà và lịch sử của chính mình. Ngoài ra nghiên cứu cho thấy trẻ song ngữ sau này học thêm ngôn ngữ dễ hơn. Tuy nhiên không nên ép mà hãy cho các em sách, bài hát và những chuyến đi.
+Was bedeutet Heimat für Sie?|Heimat ist für mich weniger ein Ort als ein Gefühl von Vertrautheit. Wenn es nach Reis und Fischsoße duftet, bin ich sofort zu Hause, egal in welchem Land. Gleichzeitig habe ich hier Freunde gefunden. Vielleicht kann man ja mehrere Heimaten haben.|Quê hương có nghĩa gì với bạn?|Với tôi quê hương không hẳn là một nơi mà là cảm giác thân thuộc. Khi có mùi cơm và nước mắm, tôi thấy như ở nhà ngay, dù ở nước nào. Đồng thời tôi đã tìm được bạn bè ở đây. Có lẽ người ta có thể có nhiều quê hương.
+@wr Bạn học một khóa tiếng Đức buổi tối. Vì đổi ca làm bạn không đến được giờ học nữa. Viết tin nhắn cho cô giáo, bà Winkler (khoảng 100 từ).|Giải thích tình hình của bạn;Nói vì sao khóa học quan trọng với bạn;Đề nghị một giải pháp;Bày tỏ sự thông cảm nếu không được|90|125
+Sehr geehrte Frau Winkler,|Kính gửi cô Winkler,
+seit März besuche ich Ihren Abendkurs und habe schon viel gelernt. Ab nächster Woche muss ich jedoch in der Spätschicht arbeiten, sodass ich dienstags erst um 21 Uhr kommen könnte.|từ tháng Ba tôi học lớp buổi tối của cô và đã học được nhiều. Tuy nhiên từ tuần sau tôi phải làm ca chiều, nên thứ Ba phải đến 21 giờ tôi mới đến được.
+Aufhören möchte ich auf keinen Fall, denn ich will im Sommer die B2-Prüfung ablegen. Ohne Ihre Erklärungen würde mir das kaum gelingen.|Tôi nhất định không muốn bỏ, vì mùa hè tôi muốn thi B2. Không có lời giảng của cô thì tôi khó mà làm được.
+Wäre es möglich, für zwei Monate in den Vormittagskurs zu wechseln? Falls dort kein Platz frei ist, könnte ich die Aufgaben auch zu Hause bearbeiten und Ihnen per E-Mail schicken.|Tôi có thể chuyển sang lớp buổi sáng trong hai tháng không? Nếu ở đó hết chỗ, tôi có thể làm bài ở nhà và gửi email cho cô.
+Selbstverständlich habe ich Verständnis dafür, wenn das nicht geht.|Tất nhiên tôi thông cảm nếu không được.
+Vielen Dank für Ihre Mühe und mit freundlichen Grüßen|Cảm ơn cô đã vất vả, trân trọng
+Tuan Bui|Tuấn Bùi

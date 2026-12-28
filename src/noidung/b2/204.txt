@@ -1,0 +1,121 @@
+#204|Medien und Öffentlichkeit|Truyền thông và công luận|Thuật lại lời người khác và phân biệt tin thật với tin đồn.
+@w
+die Öffentlichkeit|công chúng, công luận|Die Öffentlichkeit hat ein Recht auf Information.|Công chúng có quyền được thông tin.
+die Berichterstattung|việc đưa tin|Die Berichterstattung war einseitig.|Việc đưa tin mang tính một chiều.
+die Falschmeldung, -en|tin giả|Falschmeldungen verbreiten sich rasend schnell.|Tin giả lan truyền cực nhanh.
+das Gerücht, -e|tin đồn|Das Gerücht hat sich nicht bestätigt.|Tin đồn không được xác nhận.
+die Behauptung, -en|lời khẳng định|Für diese Behauptung gibt es keinen Beweis.|Không có bằng chứng cho lời khẳng định này.
+die Redaktion, -en|ban biên tập|Die Redaktion prüft jeden Artikel.|Ban biên tập kiểm tra từng bài báo.
+die Pressefreiheit|tự do báo chí|Die Pressefreiheit steht im Grundgesetz.|Tự do báo chí được ghi trong Hiến pháp.
+der Beitrag, "-e|bài đăng, đóng góp|Der Beitrag wurde tausendfach geteilt.|Bài đăng được chia sẻ hàng nghìn lần.
+die Meinungsäußerung, -en|sự bày tỏ ý kiến|Jeder hat das Recht auf freie Meinungsäußerung.|Ai cũng có quyền tự do bày tỏ ý kiến.
+die Glaubwürdigkeit|độ tin cậy|Der Sender hat an Glaubwürdigkeit verloren.|Đài này đã mất uy tín.
+die Reichweite, -n|độ phủ, tầm với|Das Video hat eine enorme Reichweite.|Video có độ phủ rất lớn.
+der Algorithmus, Algorithmen|thuật toán|Ein Algorithmus wählt die Nachrichten aus.|Một thuật toán chọn tin tức.
+die Vielfalt|sự đa dạng|Die Vielfalt der Zeitungen nimmt ab.|Sự đa dạng của báo chí giảm đi.
+der Skandal, -e|vụ bê bối|Der Skandal wurde von zwei Reporterinnen aufgedeckt.|Vụ bê bối được hai nữ phóng viên phanh phui.
+die Stellungnahme, -n|tuyên bố lập trường|Die Firma lehnte eine Stellungnahme ab.|Công ty từ chối đưa ra tuyên bố.
+der Leserbrief, -e|thư bạn đọc|In einem Leserbrief kritisierte er den Artikel.|Trong một thư bạn đọc ông ấy phê bình bài báo.
+das Ereignis, -se|sự kiện|Das Ereignis beschäftigte das ganze Land.|Sự kiện khiến cả nước quan tâm.
+sachlich|khách quan, đúng sự việc|Bitte bleiben Sie sachlich.|Xin giữ thái độ khách quan.
+einseitig|một chiều, phiến diện|Der Bericht stellt die Lage einseitig dar.|Bài báo trình bày tình hình một chiều.
+angeblich|theo lời đồn, được cho là|Er hat angeblich nichts gewusst.|Nghe nói anh ấy không biết gì.
+seriös|đứng đắn, đáng tin|Seriöse Zeitungen nennen ihre Quellen.|Báo đứng đắn nêu nguồn tin.
+öffentlich|công khai, công cộng|Sie hat sich öffentlich entschuldigt.|Bà ấy đã công khai xin lỗi.
+verbreiten|lan truyền|Wer Lügen verbreitet, schadet allen.|Ai lan truyền lời dối trá thì làm hại mọi người.
+behaupten|khẳng định, quả quyết|Er behauptet, das Foto sei echt.|Anh ta quả quyết bức ảnh là thật.
+bestreiten|phủ nhận|Die Ministerin bestreitet die Vorwürfe.|Nữ bộ trưởng phủ nhận những lời cáo buộc.
+überprüfen|kiểm tra lại|Überprüfen Sie zuerst die Quelle.|Trước tiên hãy kiểm tra nguồn tin.
+zitieren|trích dẫn|Der Artikel zitiert einen Arzt.|Bài báo trích lời một bác sĩ.
+sich äußern zu|phát biểu về|Die Polizei wollte sich nicht dazu äußern.|Cảnh sát không muốn phát biểu về việc đó.
+enthüllen|vạch trần, tiết lộ|Die Dokumente enthüllen die Wahrheit.|Các tài liệu tiết lộ sự thật.
+verschweigen|giấu, không nói ra|Man darf Fehler nicht verschweigen.|Không được giấu sai sót.
+hinterfragen|đặt nghi vấn|Wir sollten Nachrichten öfter hinterfragen.|Chúng ta nên thường xuyên đặt nghi vấn với tin tức.
+erwähnen|nhắc đến|Diese Zahl wurde nirgends erwähnt.|Con số này không được nhắc đến ở đâu.
+@g Indirekte Rede: thuật lại lời nói với Konjunktiv I
+Báo chí dùng **Konjunktiv I** để thuật lại lời người khác mà không nhận là sự thật.
+: | sein | haben | kommen
+: er, sie | sei | habe | komme
+: sie (số nhiều) | seien | hätten | kämen
+: Quá khứ | sei gekommen | habe gesagt | 
+Khi Konjunktiv I giống Präsens (sie haben, sie kommen) thì dùng **Konjunktiv II**.
+> Der Sprecher sagt, die Lage sei ernst. | Người phát ngôn nói tình hình nghiêm trọng.
+> Sie erklärte, sie habe nichts gewusst. | Bà ấy giải thích rằng mình không biết gì.
+@q
+c|Der Minister sagt, er ___ nichts davon gewusst.|habe;sei;hast|wissen đi với haben; Konjunktiv I: habe.|Bộ trưởng nói ông không biết gì về việc đó.
+c|Die Zeugin meint, der Fahrer ___ zu schnell gefahren.|sei;habe;wird|fahren đi với sein; Konjunktiv I: sei.|Nhân chứng cho rằng tài xế đã chạy quá nhanh.
+c|Experten sagen, die Preise ___ weiter gestiegen.|seien;sei;haben|Số nhiều Konjunktiv I của sein: seien.|Chuyên gia nói giá đã tăng tiếp.
+g|Er behauptet, er ___ krank. (sein, Konjunktiv I)|sei|er sei.|Anh ấy quả quyết mình bị ốm.
+g|Sie sagt, sie ___ keine Zeit. (haben, Konjunktiv I, ngôi sie số ít)|habe|sie habe.|Cô ấy nói mình không có thời gian.
+g|Die Eltern sagen, sie ___ keine Zeit. (haben, thuật lại)|hätten|sie haben giống Präsens nên dùng Konjunktiv II: hätten.|Bố mẹ nói họ không có thời gian.
+o|Người phát ngôn nói tình hình nghiêm trọng.|Der Sprecher sagt, die Lage sei ernst.|Không có dass thì sei đứng ở vị trí 2.
+f|Sie erklärte, sie habe gestern gekommen.|Sie erklärte, sie sei gestern gekommen.|kommen đi với sein: sei gekommen.|Cô ấy giải thích hôm qua cô ấy đã đến.
+f|Er sagt, er sei kein Geld.|Er sagt, er habe kein Geld.|Có tiền là haben: er habe.|Anh ấy nói mình không có tiền.
+@g sollen và wollen: tin nghe được và lời tự nhận
+: Câu | Ý nghĩa
+: Er soll reich sein. | Nghe nói ông ấy giàu.
+: Er will nichts gesehen haben. | Ông ấy tự nói là không thấy gì.
+: Sie soll gekündigt haben. | Nghe nói cô ấy đã nghỉ việc.
+Chuyện đã xảy ra: **Partizip II + haben hoặc sein** ở cuối câu.
+**wollen** kiểu này cho thấy người nói nghi ngờ.
+> Der Sänger soll schwer krank sein. | Nghe nói ca sĩ bị bệnh nặng.
+> Sie will davon nichts gewusst haben. | Cô ấy nói là mình không biết gì về việc đó.
+@q
+c|Ich habe gehört, der Film ___ sehr gut sein.|soll;will;muss|Tin nghe được: soll.|Tôi nghe nói bộ phim rất hay.
+c|Er ___ das Buch selbst geschrieben haben, aber niemand glaubt ihm.|will;soll;darf|Tự nhận mà bị nghi ngờ: will.|Anh ta nhận là tự viết sách, nhưng không ai tin.
+c|Die Firma soll 200 Leute ___ haben.|entlassen;entließ;zu entlassen|Quá khứ: Partizip II + haben.|Nghe nói công ty đã cho 200 người nghỉ việc.
+g|Die Diebe ___ nach Spanien geflohen sein. (nghe nói)|sollen|Số nhiều: sollen.|Nghe nói bọn trộm đã trốn sang Tây Ban Nha.
+g|Sie soll nach Kanada gezogen ___.|sein|ziehen (chuyển đến) đi với sein.|Nghe nói cô ấy đã chuyển sang Canada.
+o|Nghe nói ca sĩ bị bệnh nặng.|Der Sänger soll schwer krank sein.|soll ở vị trí 2, sein cuối câu.
+o|Cô ấy nói là mình không biết gì về việc đó.|Sie will davon nichts gewusst haben.|gewusst haben đứng cuối câu.
+f|Er soll gestern angekommen haben.|Er soll gestern angekommen sein.|ankommen đi với sein.|Nghe nói hôm qua anh ấy đã đến.
+f|Der Zeuge will nichts sehen haben.|Der Zeuge will nichts gesehen haben.|Chuyện đã qua cần Partizip II: gesehen.|Nhân chứng nói là không thấy gì.
+@l Interview: Auf der Jagd nach Falschmeldungen
+N: Frau Kaya, Sie überprüfen beruflich, ob Meldungen im Netz stimmen. Womit haben Sie heute begonnen?|Chị Kaya, nghề của chị là kiểm tra tin trên mạng có đúng không. Hôm nay chị bắt đầu với việc gì?
+F: Mit einem Video, das angeblich ein Hochwasser in Köln zeigt. Es wurde seit gestern zwei Millionen Mal angesehen.|Với một video được cho là quay cảnh lụt ở Köln. Từ hôm qua nó đã có hai triệu lượt xem.
+N: Und? Ist es echt?|Thế nào? Nó có thật không?
+F: Die Bilder sind echt, aber alt. Sie stammen aus Brasilien. Auf einem Schild im Hintergrund konnten wir den Straßennamen lesen.|Hình ảnh là thật nhưng cũ. Chúng từ Brazil. Trên một tấm biển phía sau chúng tôi đọc được tên đường.
+N: Warum teilen Menschen so etwas, ohne nachzudenken?|Vì sao người ta chia sẻ những thứ như vậy mà không suy nghĩ?
+F: Weil Gefühle schneller sind als der Verstand. Wer wütend oder erschrocken ist, klickt sofort. Mit Dummheit hat das wenig zu tun, das passiert auch Professoren.|Vì cảm xúc nhanh hơn lý trí. Ai tức giận hay hoảng hốt thì bấm ngay. Điều đó ít liên quan đến sự ngu dốt, giáo sư cũng gặp.
+N: Kritiker sagen, Ihre Arbeit komme immer zu spät.|Có người phê bình rằng công việc của chị luôn đến quá muộn.
+F: Da haben sie nicht ganz unrecht. Eine Richtigstellung erreicht nur einen kleinen Teil der Menschen. Deshalb gehen wir inzwischen lieber in Schulen und erklären, wie man selbst prüft.|Họ không hoàn toàn sai. Tin đính chính chỉ đến được một phần nhỏ. Vì vậy giờ chúng tôi thích đến trường học và giải thích cách tự kiểm tra hơn.
+N: Was raten Sie den Schülern?|Chị khuyên học sinh điều gì?
+F: Drei Fragen: Wer hat das veröffentlicht? Berichten auch andere darüber? Und was möchte der Autor bei mir erreichen? Die dritte Frage ist die wichtigste, wird aber am häufigsten vergessen.|Ba câu hỏi: Ai đăng? Nơi khác có đưa tin không? Và tác giả muốn đạt điều gì ở tôi? Câu thứ ba quan trọng nhất nhưng hay bị quên nhất.
+@q
+c|Was stellte sich über das Video heraus?|Es zeigt einen anderen Ort.;Es wurde am Computer erzeugt.;Es ist aktuell und echt.|Die Bilder sind echt, aber alt. Sie stammen aus Brasilien.|Điều gì được phát hiện về video?|Nó quay một nơi khác.;Nó được tạo bằng máy tính.;Nó mới và là thật.
+t|Frau Kaya meint, dass nur ungebildete Menschen Falschmeldungen teilen.|F|das passiert auch Professoren.|Chị Kaya cho rằng chỉ người ít học mới chia sẻ tin giả.
+c|Wie reagiert sie auf die Kritik an ihrer Arbeit?|Sie stimmt teilweise zu.;Sie ist verärgert.;Sie weist sie zurück.|Da haben sie nicht ganz unrecht.|Chị phản ứng thế nào với lời phê bình?|Chị đồng ý một phần.;Chị bực mình.;Chị bác bỏ.
+c|Was macht ihr Team heute häufiger?|Schüler schulen;Videos drehen;Artikel löschen|gehen wir lieber in Schulen.|Nhóm của chị giờ làm gì nhiều hơn?|dạy học sinh;quay video;xóa bài
+t|Am wichtigsten ist die Frage nach der Absicht des Autors.|R|was möchte der Autor bei mir erreichen? Die dritte Frage ist die wichtigste.|Quan trọng nhất là câu hỏi về ý định của tác giả.
+@r Die letzte Zeitung im Tal
+Als vor zwei Jahren die Lokalzeitung im Emmertal eingestellt wurde, war das vielen Bewohnern zunächst gleichgültig.|Khi tờ báo địa phương ở Emmertal đóng cửa hai năm trước, lúc đầu nhiều cư dân thấy không quan trọng.
+„Nachrichten bekommt man ja überall“, habe er damals gedacht, erzählt der Rentner Dieter Falk.|„Tin tức thì ở đâu chẳng có“, ông Dieter Falk, người về hưu, kể rằng hồi đó ông nghĩ vậy.
+Doch bald zeigte sich, was fehlte: Niemand berichtete mehr über Sitzungen des Gemeinderats, und Gerüchte ersetzten die Fakten.|Nhưng chẳng bao lâu người ta thấy thiếu gì: không ai đưa tin về các cuộc họp hội đồng xã, và tin đồn thay thế sự thật.
+So hieß es im Netz, das Schwimmbad solle verkauft werden. Hunderte protestierten, obwohl es diesen Plan nie gegeben hatte.|Trên mạng có tin hồ bơi sắp bị bán. Hàng trăm người phản đối, dù kế hoạch này chưa từng có.
+Die frühere Redakteurin Ulla Senft wollte das nicht hinnehmen. Mit vier Freiwilligen gründete sie das „Talblatt“, das jeden zweiten Freitag erscheint.|Cựu biên tập viên Ulla Senft không chấp nhận điều đó. Cùng bốn tình nguyện viên bà lập tờ „Talblatt“, ra hai tuần một lần vào thứ Sáu.
+Finanziert wird das Blatt nicht durch Werbung, sondern durch Mitglieder, die fünf Euro im Monat zahlen. So wolle man unabhängig bleiben, betont Senft.|Tờ báo không sống nhờ quảng cáo mà nhờ hội viên đóng năm euro mỗi tháng. Bà Senft nhấn mạnh như vậy để giữ độc lập.
+Inzwischen sind es achthundert, mehr als die alte Zeitung zuletzt Abonnenten hatte.|Giờ đã có tám trăm người, nhiều hơn số người đặt báo cũ lúc cuối.
+Eine aktuelle Studie stützt ihre Erfahrung: In Orten ohne Lokalzeitung sinkt die Wahlbeteiligung, und es kandidieren weniger Menschen für politische Ämter.|Một nghiên cứu mới củng cố kinh nghiệm này: ở nơi không có báo địa phương, tỷ lệ đi bầu giảm và ít người ứng cử hơn.
+Der Bürgermeister hat das Talblatt anfangs skeptisch gesehen. Heute schickt er seine Mitteilungen pünktlich an die Redaktion.|Lúc đầu thị trưởng nhìn tờ báo với vẻ hoài nghi. Nay ông gửi thông báo đến ban biên tập đúng hạn.
+„Kritisiert zu werden ist unangenehm“, sagt er. „Aber schlimmer ist es, wenn niemand mehr hinschaut.“|„Bị phê bình thì khó chịu“, ông nói. „Nhưng tệ hơn là khi không còn ai để mắt tới.“
+@q
+c|Wie dachte Dieter Falk anfangs über das Ende der Zeitung?|Es störte ihn nicht.;Er war sehr traurig.;Er protestierte dagegen.|„Nachrichten bekommt man ja überall“.|Lúc đầu ông Dieter Falk nghĩ gì về việc báo đóng cửa?|Ông không bận tâm.;Ông rất buồn.;Ông phản đối.
+t|Die Gemeinde plante tatsächlich, das Schwimmbad zu verkaufen.|F|obwohl es diesen Plan nie gegeben hatte.|Xã thật sự định bán hồ bơi.
+c|Woher kommt das Geld für das Talblatt?|von zahlenden Mitgliedern;von der Gemeinde;von Werbekunden|durch Mitglieder, die fünf Euro im Monat zahlen.|Tiền cho tờ báo từ đâu?|từ hội viên trả phí;từ xã;từ khách quảng cáo
+c|Was zeigt die aktuelle Studie?|Ohne Lokalzeitung wählen weniger Menschen.;Zeitungen werden kaum gelesen.;Junge Leute kandidieren häufiger.|sinkt die Wahlbeteiligung.|Nghiên cứu mới cho thấy gì?|Không có báo địa phương thì ít người đi bầu.;Báo hầu như không được đọc.;Người trẻ ứng cử nhiều hơn.
+t|Der Bürgermeister hält eine kritische Zeitung inzwischen für wichtig.|R|schlimmer ist es, wenn niemand mehr hinschaut.|Giờ thị trưởng thấy một tờ báo biết phê bình là quan trọng.
+@s Thảo luận: „Trẻ em dưới 14 tuổi có nên bị cấm dùng mạng xã hội không?“ Nêu ý kiến, hỏi lại đối phương và kết luận.
+In dem Artikel heißt es, die Zahl sei gestiegen.|Trong bài báo viết rằng con số đã tăng.
+Diese Behauptung sollte man hinterfragen.|Nên đặt nghi vấn với lời khẳng định này.
+Woher haben Sie diese Information?|Anh chị lấy thông tin này từ đâu?
+Darauf können wir uns gern einigen.|Chúng ta có thể thống nhất về điều đó.
+@sq
+Woran erkennen Sie eine seriöse Nachricht?|Zuerst schaue ich, wer die Nachricht veröffentlicht hat und ob eine Quelle genannt wird. Danach suche ich, ob andere Medien ebenfalls darüber berichten. Wenn eine Überschrift sehr emotional klingt, werde ich misstrauisch. Im Zweifel teile ich den Beitrag lieber nicht.|Bạn nhận ra tin đáng tin bằng cách nào?|Trước tiên tôi xem ai đăng tin và có nêu nguồn không. Sau đó tôi tìm xem báo đài khác có đưa tin không. Nếu tiêu đề nghe quá cảm xúc, tôi sinh nghi. Khi nghi ngờ tôi thà không chia sẻ.
+Sollte man für Nachrichten im Internet bezahlen?|Ich finde schon, denn gute Berichterstattung kostet Geld. Wenn alles kostenlos ist, bestimmen am Ende die Werbekunden, was wir lesen. Allerdings darf Information kein Luxus werden. Bibliotheken könnten deshalb einen freien Zugang für alle anbieten.|Có nên trả tiền cho tin tức trên mạng không?|Tôi nghĩ có, vì đưa tin tốt thì tốn tiền. Nếu mọi thứ miễn phí, cuối cùng khách quảng cáo quyết định ta đọc gì. Tuy nhiên thông tin không được trở thành thứ xa xỉ. Vì vậy thư viện có thể mở quyền truy cập miễn phí cho mọi người.
+Was wurde zuletzt in den Nachrichten berichtet? Geben Sie es kurz wieder.|Gestern habe ich gelesen, dass die Bahn im nächsten Jahr viele Strecken erneuern will. Eine Sprecherin sagte, es werde deshalb häufiger Verspätungen geben. Die Arbeiten seien aber notwendig, weil manche Gleise über fünfzig Jahre alt seien.|Gần đây tin tức nói về gì? Hãy thuật lại ngắn gọn.|Hôm qua tôi đọc rằng năm tới đường sắt muốn làm mới nhiều tuyến. Một nữ phát ngôn viên nói rằng vì vậy sẽ chậm tàu nhiều hơn. Nhưng công việc là cần thiết vì một số đường ray đã hơn năm mươi năm tuổi.
+@wr Diễn đàn: „Sollten Smartphones in der Schule verboten werden?“ Viết bài khoảng 150 từ.|Nêu ý kiến về lệnh cấm điện thoại ở trường;Đưa ra lý do cho ý kiến;Nêu các giải pháp khác;Nói về ưu điểm của những giải pháp đó|140|180
+In meiner alten Schule lagen die Handys während des Unterrichts ständig auf dem Tisch. Deshalb habe ich zu diesem Thema eine klare Meinung.|Ở trường cũ của tôi, trong giờ học điện thoại lúc nào cũng nằm trên bàn. Vì vậy tôi có ý kiến rõ ràng về chủ đề này.
+Ich bin für strenge Regeln, aber gegen ein vollständiges Verbot. Einerseits lenken Nachrichten und Spiele stark ab. Studien haben gezeigt, dass sich Schüler schlechter konzentrieren, selbst wenn das Gerät nur neben ihnen liegt.|Tôi ủng hộ quy định nghiêm nhưng phản đối cấm hoàn toàn. Một mặt, tin nhắn và trò chơi gây mất tập trung nhiều. Các nghiên cứu cho thấy học sinh kém tập trung hơn ngay cả khi máy chỉ nằm bên cạnh.
+Andererseits gehört der Umgang mit digitalen Medien zur Bildung. Wer in der Schule nie lernt, Informationen zu überprüfen, glaubt später leichter an Falschmeldungen.|Mặt khác, việc dùng phương tiện số thuộc về giáo dục. Ai ở trường không bao giờ học cách kiểm tra thông tin thì sau này dễ tin tin giả hơn.
+Eine gute Lösung wäre, die Handys morgens in einem Schrank einzuschließen und nur für bestimmte Aufgaben auszuteilen. Außerdem könnte es ein eigenes Fach für Medienbildung geben.|Một giải pháp tốt là buổi sáng khóa điện thoại trong tủ và chỉ phát ra cho những bài nhất định. Ngoài ra có thể có một môn riêng về giáo dục truyền thông.
+Der Vorteil dieser Modelle ist, dass die Pausen wieder für Gespräche genutzt werden und die Kinder trotzdem einen vernünftigen Umgang mit der Technik lernen. Ein Verbot verschiebt das Problem nur auf den Nachmittag, während klare Regeln langfristig wirken. Was denkt ihr darüber?|Ưu điểm của các mô hình này là giờ nghỉ lại được dùng để trò chuyện mà trẻ vẫn học được cách dùng công nghệ hợp lý. Lệnh cấm chỉ đẩy vấn đề sang buổi chiều, còn quy tắc rõ ràng có tác dụng lâu dài. Các bạn nghĩ sao?

@@ -1,0 +1,123 @@
+#209|Kunst und Kultur|Nghệ thuật và văn hóa|Miêu tả tác phẩm, viết nhận xét và dùng cụm danh từ với động từ.
+@w
+die Sammlung, -en|bộ sưu tập|Die Sammlung umfasst dreihundert Fotos.|Bộ sưu tập gồm ba trăm bức ảnh.
+das Kunstwerk, -e|tác phẩm nghệ thuật|Das Kunstwerk wurde für Millionen verkauft.|Tác phẩm được bán giá hàng triệu.
+die Skulptur, -en|tượng điêu khắc|Im Garten stehen Skulpturen aus Metall.|Trong vườn có những bức tượng kim loại.
+der Eindruck, "-e|ấn tượng|Der Film machte einen starken Eindruck.|Bộ phim gây ấn tượng mạnh.
+die Kritik, -en|lời phê bình, bài bình luận|Die Kritik zum neuen Stück ist positiv.|Bài bình luận về vở kịch mới rất tích cực.
+der Geschmack|gu, khẩu vị|Über Geschmack lässt sich streiten.|Gu thì mỗi người mỗi khác.
+die Begeisterung|sự hào hứng|Das Konzert löste große Begeisterung aus.|Buổi hòa nhạc gây hào hứng lớn.
+die Bedeutung, -en|ý nghĩa|Die Bedeutung des Bildes bleibt unklar.|Ý nghĩa của bức tranh vẫn chưa rõ.
+das Vorbild, -er|hình mẫu|Als Vorbild diente eine echte Königin.|Một nữ hoàng có thật làm hình mẫu.
+die Fantasie|trí tưởng tượng|Lesen regt die Fantasie an.|Đọc sách kích thích trí tưởng tượng.
+die Hauptfigur, -en|nhân vật chính|Die Hauptfigur ist ein alter Fischer.|Nhân vật chính là một ông lão đánh cá.
+der Schauplatz, "-e|bối cảnh, nơi diễn ra|Schauplatz des Romans ist Hamburg.|Bối cảnh của tiểu thuyết là Hamburg.
+die Spannung|sự hồi hộp|Die Spannung steigt bis zur letzten Seite.|Sự hồi hộp tăng đến trang cuối.
+das Drehbuch, "-er|kịch bản phim|Sie schrieb das Drehbuch in drei Wochen.|Cô ấy viết kịch bản trong ba tuần.
+die Regie|đạo diễn|Die Regie führte eine junge Frau.|Một phụ nữ trẻ làm đạo diễn.
+die Förderung, -en|sự tài trợ|Ohne Förderung müsste das Theater schließen.|Không có tài trợ nhà hát sẽ phải đóng cửa.
+der Eintritt|vé vào cửa|Der Eintritt ist sonntags frei.|Chủ nhật vào cửa miễn phí.
+zeitgenössisch|đương đại|Zeitgenössische Musik gefällt nicht jedem.|Âm nhạc đương đại không phải ai cũng thích.
+einzigartig|độc nhất vô nhị|Diese Kirche ist weltweit einzigartig.|Nhà thờ này độc nhất trên thế giới.
+rätselhaft|bí ẩn|Ihr Lächeln wirkt rätselhaft.|Nụ cười của cô ấy trông bí ẩn.
+vielseitig|đa tài, nhiều mặt|Er ist ein vielseitiger Schauspieler.|Anh ấy là diễn viên đa tài.
+gelungen|thành công, đạt|Eine rundum gelungene Aufführung!|Một buổi diễn thành công trọn vẹn!
+langweilig wirken|có vẻ nhàm chán|Auf Kinder kann ein Museum langweilig wirken.|Với trẻ em bảo tàng có thể có vẻ nhàm chán.
+darstellen|thể hiện, miêu tả|Das Bild stellt einen Sturm dar.|Bức tranh thể hiện một cơn bão.
+schaffen|sáng tạo ra|Der Künstler schuf über tausend Werke.|Họa sĩ sáng tạo hơn một nghìn tác phẩm.
+ausdrücken|diễn đạt|Musik drückt Gefühle aus.|Âm nhạc diễn đạt cảm xúc.
+sich widmen|dành tâm sức cho|Nach der Rente widmete sie sich der Malerei.|Sau khi nghỉ hưu bà dành tâm sức cho hội họa.
+bewundern|ngưỡng mộ|Alle bewunderten das große Fenster.|Mọi người ngưỡng mộ ô cửa sổ lớn.
+verfilmen|dựng thành phim|Der Bestseller wurde bereits verfilmt.|Cuốn sách bán chạy đã được dựng thành phim.
+auffallen|gây chú ý|Mir fielen sofort die Farben auf.|Tôi chú ý ngay đến màu sắc.
+einfallen|nảy ra, nhớ ra|Der Titel fällt mir nicht ein.|Tôi không nhớ ra tên tác phẩm.
+hinterlassen|để lại|Er hinterließ hundert Briefe.|Ông ấy để lại một trăm bức thư.
+@g Nomen-Verb-Verbindungen: cụm danh từ và động từ
+Văn viết hay thay một động từ đơn giản bằng cụm cố định. Phải học cả cụm.
+: Cụm | Nghĩa tương đương
+: eine Entscheidung treffen | entscheiden
+: Kritik üben an + Dativ | kritisieren
+: eine Rolle spielen | wichtig sein
+: in Frage kommen | möglich sein
+: zur Verfügung stehen | da sein, có sẵn
+: Rücksicht nehmen auf + Akkusativ | để ý đến
+: Einfluss haben auf + Akkusativ | beeinflussen
+> Die Jury hat eine Entscheidung getroffen. | Ban giám khảo đã đưa ra quyết định.
+> Das kommt für mich nicht in Frage. | Với tôi điều đó không thể được.
+@q
+c|Wir müssen heute eine Entscheidung ___.|treffen;machen;geben|eine Entscheidung treffen.|Hôm nay chúng ta phải đưa ra quyết định.
+c|Geld ___ dabei keine Rolle.|spielt;macht;hat|eine Rolle spielen.|Ở đây tiền không quan trọng.
+c|Für Fragen steht Ihnen Herr Lang zur ___.|Verfügung;Frage;Rolle|zur Verfügung stehen.|Ông Lang sẵn sàng trả lời câu hỏi của bạn.
+g|Viele übten Kritik ___ dem Film.|an|Kritik üben an + Dativ.|Nhiều người phê bình bộ phim.
+g|Bitte nehmen Sie Rücksicht ___ die anderen Besucher.|auf|Rücksicht nehmen auf + Akkusativ.|Xin để ý đến các khách khác.
+g|Ein Umzug kommt nicht in ___. (không thể được)|Frage|in Frage kommen.|Chuyển nhà là điều không thể.
+o|Ban giám khảo đã đưa ra quyết định.|Die Jury hat eine Entscheidung getroffen.|getroffen đứng cuối câu.
+f|Ich habe eine Entscheidung gemacht.|Ich habe eine Entscheidung getroffen.|Cụm cố định là eine Entscheidung treffen.|Tôi đã đưa ra quyết định.
+f|Das Wetter macht eine große Rolle.|Das Wetter spielt eine große Rolle.|Cụm cố định là eine Rolle spielen.|Thời tiết đóng vai trò lớn.
+@g Trật tự từ giữa câu (Mittelfeld)
+Trật tự thường dùng: **thời gian, lý do, cách thức, nơi chốn** (tekamolo).
+: Quy tắc | Ví dụ
+: hai danh từ: Dativ trước Akkusativ | Ich zeige dem Gast das Bild.
+: hai đại từ: Akkusativ trước Dativ | Ich zeige es ihm.
+: đại từ trước danh từ | Ich zeige ihm das Bild.
+**nicht** đứng trước phần bị phủ định, hoặc gần cuối câu khi phủ định cả câu.
+> Sie fuhr gestern wegen des Konzerts mit dem Zug nach Bonn. | Hôm qua cô ấy đi tàu đến Bonn vì buổi hòa nhạc.
+> Ich habe es ihm schon erklärt. | Tôi đã giải thích điều đó cho anh ấy rồi.
+@q
+c|Kannst du ___ erklären? (es, mir)|es mir;mir es;das mir es|Hai đại từ: Akkusativ trước Dativ.|Bạn giải thích điều đó cho tôi được không?
+c|Er schenkt ___.|seiner Frau ein Buch;ein Buch seiner Frau es;es seiner|Hai danh từ: Dativ trước Akkusativ.|Anh ấy tặng vợ một cuốn sách.
+c|Wir gehen ___ ins Museum.|am Sonntag mit den Kindern;mit den Kindern am Sonntag oft;ins Kino am Sonntag|Thời gian trước cách thức.|Chủ nhật chúng tôi đi bảo tàng với bọn trẻ.
+g|Das Bild gefällt mir. Ich kaufe ___ meiner Schwester. (Bild, đại từ)|es|das Bild: es; đại từ đứng trước danh từ.|Tôi thích bức tranh. Tôi mua nó cho em gái.
+o|Hôm qua cô ấy đi tàu đến Bonn vì buổi hòa nhạc.|Sie fuhr gestern wegen des Konzerts mit dem Zug nach Bonn.|Thời gian, lý do, cách thức, nơi chốn.
+o|Tôi đã giải thích điều đó cho anh ấy rồi.|Ich habe es ihm schon erklärt.|es (Akkusativ) đứng trước ihm (Dativ).
+f|Ich habe ihm es gegeben.|Ich habe es ihm gegeben.|Hai đại từ: Akkusativ trước Dativ.|Tôi đã đưa nó cho anh ấy.
+f|Wir fahren nach Berlin morgen.|Wir fahren morgen nach Berlin.|Thời gian đứng trước nơi chốn.|Ngày mai chúng tôi đi Berlin.
+f|Ich nicht verstehe das Bild.|Ich verstehe das Bild nicht.|Động từ ở vị trí 2, nicht gần cuối câu.|Tôi không hiểu bức tranh.
+@l Führung: Ein Bild und sein Geheimnis
+F: Bitte treten Sie näher. Wir stehen vor dem bekanntesten Werk unserer Sammlung, der „Frau mit dem roten Schirm“ von 1911.|Xin mời lại gần. Chúng ta đang đứng trước tác phẩm nổi tiếng nhất của bộ sưu tập, „Người phụ nữ với chiếc ô đỏ“ năm 1911.
+F: Jahrzehntelang hielt man es für ein Gemälde von Wilhelm Arndt. So stand es im Katalog, und so wurde es versichert.|Hàng chục năm người ta cho rằng đây là tranh của Wilhelm Arndt. Danh mục ghi như vậy và bảo hiểm cũng theo đó.
+F: Vor drei Jahren musste der Rahmen repariert werden. Dabei entdeckte unsere Restauratorin unter der Farbe eine zweite Unterschrift: Klara Arndt, seine Frau.|Ba năm trước khung tranh phải sửa. Khi đó người phục chế của chúng tôi phát hiện dưới lớp màu một chữ ký thứ hai: Klara Arndt, vợ ông.
+F: Warum malte er seinen Namen darüber? Vermutlich ging es ums Geld. Bilder von Frauen ließen sich damals kaum verkaufen.|Vì sao ông vẽ tên mình đè lên? Có lẽ vì tiền. Thời đó tranh của phụ nữ hầu như không bán được.
+F: Aus Briefen wissen wir, dass sie einverstanden war, jedenfalls anfangs. Später schrieb sie einer Freundin, sie fühle sich wie ein Gespenst im eigenen Haus.|Qua thư từ chúng tôi biết bà đã đồng ý, ít nhất lúc đầu. Sau này bà viết cho một người bạn rằng bà cảm thấy như bóng ma trong chính nhà mình.
+F: Achten Sie nun auf den Schirm. Er ist das Einzige im Bild, was leuchtet. Die Frau dreht uns den Rücken zu, als wollte sie gehen.|Bây giờ hãy chú ý chiếc ô. Đó là thứ duy nhất rực sáng trong tranh. Người phụ nữ quay lưng về phía ta như thể muốn ra đi.
+F: Neun weitere Werke werden zurzeit untersucht. Im Herbst widmen wir Klara Arndt eine eigene Ausstellung. Kommen Sie gern wieder!|Chín tác phẩm khác đang được kiểm tra. Mùa thu chúng tôi dành riêng một triển lãm cho Klara Arndt. Mời quý vị quay lại!
+@q
+c|Wie wurde der wahre Name entdeckt?|bei einer Reparatur;durch einen Brief;durch eine Versicherung|musste der Rahmen repariert werden. Dabei entdeckte unsere Restauratorin.|Tên thật được phát hiện thế nào?|khi sửa chữa;qua một bức thư;qua hãng bảo hiểm
+c|Warum stand der Name des Mannes auf dem Bild?|Es ließ sich so besser verkaufen.;Er hatte daran mitgemalt.;Es war ein Irrtum des Museums.|Bilder von Frauen ließen sich damals kaum verkaufen.|Vì sao tên người chồng ở trên tranh?|Như vậy dễ bán hơn.;Ông cùng vẽ.;Đó là nhầm lẫn của bảo tàng.
+t|Klara Arndt war ihr Leben lang zufrieden mit der Lösung.|F|sie fühle sich wie ein Gespenst im eigenen Haus.|Klara Arndt suốt đời hài lòng với cách làm đó.
+c|Was fällt an dem Bild besonders auf?|die Farbe des Schirms;das Gesicht der Frau;der dunkle Himmel|Er ist das Einzige im Bild, was leuchtet.|Điều gì nổi bật trong tranh?|màu của chiếc ô;khuôn mặt người phụ nữ;bầu trời tối
+t|Das Museum plant eine Ausstellung über die Malerin.|R|Im Herbst widmen wir Klara Arndt eine eigene Ausstellung.|Bảo tàng dự định triển lãm về nữ họa sĩ.
+@r Opernhaus oder Kindergarten?
+Kaum ein Land leistet sich so viele Theater und Orchester wie Deutschland.|Hiếm có nước nào chi cho nhiều nhà hát và dàn nhạc như Đức.
+Rund hundertvierzig Bühnen werden von Städten und Ländern getragen. Der Verkauf der Karten deckt im Schnitt nicht einmal ein Fünftel der Kosten.|Khoảng một trăm bốn mươi nhà hát do các thành phố và bang nuôi. Tiền vé trung bình chưa bù nổi một phần năm chi phí.
+Muss das sein, wenn gleichzeitig Kindergärten geschlossen werden? Die Frage kommt in jedem Sparjahr neu auf.|Có cần thiết không khi cùng lúc nhà trẻ bị đóng cửa? Năm nào phải tiết kiệm câu hỏi này lại nổi lên.
+In der Stadt Hagenau stellte der Stadtrat im Frühjahr sogar die Schließung der Oper zur Diskussion.|Ở thành phố Hagenau mùa xuân vừa rồi hội đồng thành phố thậm chí đưa việc đóng cửa nhà hát opera ra bàn.
+Stadtrat Olaf Behrend begründete den Vorschlag mit Zahlen: Jede Karte werde mit hundertzwanzig Euro unterstützt, wovon überwiegend Gutverdienende profitierten.|Ủy viên Olaf Behrend nêu lý do bằng số liệu: mỗi vé được trợ giá một trăm hai mươi euro, mà chủ yếu người thu nhập cao hưởng lợi.
+Intendantin Livia Roth widersprach heftig. Kultur dürfe nicht wie eine Ware behandelt werden, außerdem hänge an der Oper der Arbeitsplatz von dreihundert Menschen.|Giám đốc nhà hát Livia Roth phản đối mạnh mẽ. Văn hóa không được đối xử như hàng hóa, ngoài ra việc làm của ba trăm người phụ thuộc vào nhà hát.
+Sie nahm die Kritik dennoch ernst. Seit September gibt es an jedem ersten Dienstag Karten für fünf Euro, und das Ensemble tritt auch in Schulen und Altenheimen auf.|Dù vậy bà coi trọng lời phê bình. Từ tháng Chín, thứ Ba đầu tiên mỗi tháng có vé năm euro, và đoàn cũng diễn ở trường học, viện dưỡng lão.
+Der Erfolg übertraf alle Erwartungen: Mehr als die Hälfte der Dienstagsgäste war nach eigenen Angaben noch nie zuvor in einer Oper.|Thành công vượt mọi mong đợi: hơn một nửa khách ngày thứ Ba nói rằng trước đây chưa từng đến nhà hát opera.
+Die Entscheidung über die Schließung wurde inzwischen vertagt. Behrend war übrigens an einem Dienstag da. Es habe ihm, so gibt er zu, „erstaunlich gut“ gefallen.|Quyết định đóng cửa nay đã hoãn lại. Nhân tiện, ông Behrend cũng đến vào một ngày thứ Ba. Ông thừa nhận rằng mình thấy „hay đến ngạc nhiên“.
+@q
+t|Die Theater finanzieren sich größtenteils durch Eintrittskarten.|F|Der Verkauf deckt nicht einmal ein Fünftel der Kosten.|Các nhà hát chủ yếu sống nhờ tiền vé.
+c|Was kritisiert Herr Behrend?|Vor allem Wohlhabende haben etwas davon.;Die Aufführungen sind schlecht.;Es gibt zu viele Angestellte.|wovon überwiegend Gutverdienende profitierten.|Ông Behrend phê bình điều gì?|Chủ yếu người khá giả hưởng lợi.;Các buổi diễn dở.;Có quá nhiều nhân viên.
+c|Wie reagierte die Intendantin auf die Kritik?|mit günstigen Karten;mit einem Streik;mit ihrer Kündigung|gibt es Karten für fünf Euro.|Giám đốc phản ứng thế nào với lời phê bình?|bằng vé giá rẻ;bằng đình công;bằng việc từ chức
+c|Wer kam dienstags in die Oper?|viele neue Besucher;vor allem Stammgäste;hauptsächlich Schüler|Mehr als die Hälfte war noch nie zuvor in einer Oper.|Ai đến nhà hát vào thứ Ba?|nhiều khách mới;chủ yếu khách quen;chủ yếu học sinh
+t|Die Oper wird endgültig geschlossen.|F|Die Entscheidung über die Schließung wurde vertagt.|Nhà hát opera sẽ đóng cửa hẳn.
+@s Thuyết trình 4 phút: „Một bộ phim hoặc cuốn sách“. Giới thiệu nội dung, nhân vật, điều gây ấn tượng và ai nên xem.
+Besonders beeindruckt hat mich die Hauptfigur.|Nhân vật chính đặc biệt gây ấn tượng với tôi.
+Das Werk stellt das Leben auf dem Land dar.|Tác phẩm miêu tả cuộc sống ở nông thôn.
+Musik spielt in diesem Film eine große Rolle.|Âm nhạc đóng vai trò lớn trong phim này.
+Ich kann das Buch jedem empfehlen, der gern lacht.|Tôi có thể giới thiệu cuốn sách cho bất cứ ai thích cười.
+@sq
+Welches Buch oder welcher Film hat Sie beeindruckt?|Mich hat ein Film über eine alte Klavierlehrerin sehr beeindruckt. Die Handlung ist einfach: Sie unterrichtet einen Jungen, der eigentlich gar keine Lust hat. Mit der Zeit entsteht zwischen ihnen eine tiefe Freundschaft. Mir gefiel vor allem, dass wenig gesprochen wird und die Musik alles ausdrückt.|Cuốn sách hay bộ phim nào gây ấn tượng với bạn?|Một bộ phim về bà giáo dạy piano già gây ấn tượng mạnh với tôi. Cốt truyện đơn giản: bà dạy một cậu bé vốn chẳng có hứng. Theo thời gian giữa họ nảy sinh tình bạn sâu sắc. Tôi thích nhất là phim ít lời và âm nhạc diễn đạt tất cả.
+Sollte der Staat Theater und Museen mit viel Geld unterstützen?|Ja, denn Kultur gehört meiner Meinung nach zur Bildung. Ohne Förderung würden nur noch Stücke gespielt, die viel Gewinn bringen. Die Häuser müssten sich allerdings stärker öffnen, zum Beispiel mit günstigen Karten für junge Leute, damit wirklich alle etwas davon haben.|Nhà nước có nên hỗ trợ nhiều tiền cho nhà hát và bảo tàng không?|Có, vì theo tôi văn hóa thuộc về giáo dục. Không có tài trợ thì chỉ còn diễn những vở mang lại nhiều lợi nhuận. Tuy nhiên các nhà hát cần mở cửa hơn, ví dụ vé rẻ cho người trẻ, để thật sự ai cũng được hưởng.
+Kann ein Computer Kunst schaffen?|Ein Programm kann heute Bilder erzeugen, die auf den ersten Blick beeindrucken. Für mich gehört zur Kunst aber ein Mensch, der etwas ausdrücken möchte. Eine Maschine hat keine Erfahrungen und keine Gefühle. Als Werkzeug finde ich die Technik dagegen sehr spannend.|Máy tính có thể sáng tạo nghệ thuật không?|Ngày nay một chương trình có thể tạo ra những bức tranh thoạt nhìn rất ấn tượng. Nhưng với tôi nghệ thuật cần có con người muốn diễn đạt điều gì đó. Máy không có trải nghiệm và cảm xúc. Còn như một công cụ thì tôi thấy công nghệ rất thú vị.
+@wr Bạn đã mua hai vé nhà hát, nhưng chỗ ngồi của bạn khác với vé đã đặt. Viết tin nhắn cho bà Kessler ở phòng vé (khoảng 100 từ).|Miêu tả vấn đề;Bày tỏ sự thất vọng;Công nhận điều tích cực của buổi tối;Đề nghị cách giải quyết|90|125
+Sehr geehrte Frau Kessler,|Kính gửi bà Kessler,
+am vergangenen Samstag habe ich mit meiner Mutter „Romeo und Julia“ in Ihrem Theater besucht. Gebucht hatte ich zwei Plätze in der dritten Reihe. Vor Ort bekamen wir jedoch Plätze ganz hinten neben der Tür.|thứ Bảy tuần trước tôi cùng mẹ đi xem „Romeo và Juliet“ ở nhà hát của bà. Tôi đã đặt hai chỗ ở hàng thứ ba. Nhưng khi đến chúng tôi lại được xếp chỗ tận cuối, cạnh cửa.
+Das war sehr enttäuschend, zumal es ein Geburtstagsgeschenk war und meine Mutter schlecht hört.|Điều đó rất đáng thất vọng, nhất là vì đây là quà sinh nhật và mẹ tôi nghe kém.
+Die Aufführung selbst fanden wir großartig, und auch Ihr Personal war freundlich.|Bản thân buổi diễn chúng tôi thấy tuyệt vời, và nhân viên cũng thân thiện.
+Ich schlage deshalb vor, dass Sie mir den Unterschied im Preis erstatten oder uns zwei Karten für eine andere Vorstellung anbieten.|Vì vậy tôi đề nghị bà hoàn lại phần chênh lệch giá hoặc tặng chúng tôi hai vé cho một buổi khác.
+Über eine baldige Antwort würde ich mich freuen.|Tôi mong sớm nhận được trả lời.
+Mit freundlichen Grüßen|Trân trọng
+Mai Dang|Mai Đặng

@@ -1,0 +1,120 @@
+#206|Umwelt und Energie|Môi trường và năng lượng|Hiểu câu dài có cụm tính từ mở rộng và tranh luận về chính sách khí hậu.
+@w
+die Energiewende|quá trình chuyển đổi năng lượng|Die Energiewende kostet viel Geld.|Chuyển đổi năng lượng tốn nhiều tiền.
+der Ausstoß|lượng khí thải|Der Ausstoß von Treibhausgasen sinkt langsam.|Lượng khí nhà kính thải ra giảm chậm.
+das Treibhausgas, -e|khí nhà kính|Methan ist ein starkes Treibhausgas.|Mê-tan là khí nhà kính mạnh.
+die Erderwärmung|sự nóng lên của trái đất|Die Erderwärmung lässt Gletscher schmelzen.|Trái đất nóng lên làm sông băng tan.
+der Rohstoff, -e|nguyên liệu thô|Viele Rohstoffe werden knapp.|Nhiều nguyên liệu đang khan hiếm.
+die Windkraft|năng lượng gió|Windkraft liefert viel Strom.|Năng lượng gió cung cấp nhiều điện.
+die Solaranlage, -n|hệ thống điện mặt trời|Auf dem Dach steht eine Solaranlage.|Trên mái có hệ thống điện mặt trời.
+die Artenvielfalt|đa dạng sinh học|Monokulturen schaden der Artenvielfalt.|Độc canh gây hại cho đa dạng sinh học.
+das Bewusstsein|ý thức, nhận thức|Das Bewusstsein für die Umwelt wächst.|Ý thức về môi trường tăng lên.
+die Maßnahme, -n|biện pháp|Diese Maßnahme reicht nicht aus.|Biện pháp này không đủ.
+der Aufwand|công sức, chi phí|Der Aufwand hat sich gelohnt.|Công sức bỏ ra là xứng đáng.
+der Verzicht|sự từ bỏ|Verzicht fällt vielen schwer.|Từ bỏ là việc khó với nhiều người.
+das Naturschutzgebiet, -e|khu bảo tồn thiên nhiên|Im Naturschutzgebiet darf man nicht zelten.|Trong khu bảo tồn không được cắm trại.
+die Lebensgrundlage, -n|nền tảng sống|Sauberes Wasser ist unsere Lebensgrundlage.|Nước sạch là nền tảng sống của chúng ta.
+der Fußabdruck, "-e|dấu chân|Mein ökologischer Fußabdruck ist zu groß.|Dấu chân sinh thái của tôi quá lớn.
+die Abgase (Pl.)|khí xả|Abgase belasten die Stadtluft.|Khí xả làm ô nhiễm không khí thành phố.
+die Dürre, -n|hạn hán|Die Dürre zerstörte die Ernte.|Hạn hán phá hủy mùa màng.
+die Ernte, -n|mùa màng, vụ thu hoạch|Die Ernte fiel dieses Jahr schlecht aus.|Vụ thu hoạch năm nay kém.
+klimaneutral|trung hòa khí hậu|Die Stadt will bis 2035 klimaneutral sein.|Thành phố muốn trung hòa khí hậu trước năm 2035.
+ökologisch|thuộc sinh thái|Ökologische Landwirtschaft braucht mehr Fläche.|Nông nghiệp sinh thái cần nhiều đất hơn.
+wirksam|có hiệu lực, hiệu quả|Welche Lösung ist wirklich wirksam?|Giải pháp nào thật sự hiệu quả?
+knapp|khan hiếm, sít sao|Trinkwasser wird im Sommer knapp.|Nước uống khan hiếm vào mùa hè.
+langfristig|về lâu dài|Langfristig sparen wir damit Geld.|Về lâu dài nhờ đó ta tiết kiệm tiền.
+verringern|làm giảm|Wir müssen unseren Müll verringern.|Chúng ta phải giảm rác.
+beschleunigen|đẩy nhanh|Neue Gesetze beschleunigen den Ausbau.|Luật mới đẩy nhanh việc mở rộng.
+gefährden|gây nguy hiểm|Der Verkehr gefährdet die Tiere.|Giao thông gây nguy hiểm cho động vật.
+aussterben|tuyệt chủng|Jeden Tag sterben Arten aus.|Mỗi ngày có loài tuyệt chủng.
+erzeugen|sản xuất, tạo ra|Die Anlage erzeugt Strom für fünfzig Haushalte.|Hệ thống tạo ra điện cho năm mươi hộ.
+sich einsetzen für|đấu tranh vì, ủng hộ|Sie setzt sich für den Wald ein.|Cô ấy đấu tranh vì rừng.
+umsteigen auf|chuyển sang dùng|Viele steigen auf das Fahrrad um.|Nhiều người chuyển sang đi xe đạp.
+ausbauen|mở rộng, xây thêm|Die Stadt baut die Radwege aus.|Thành phố mở rộng đường xe đạp.
+schmelzen|tan chảy|Das Eis schmilzt schneller als erwartet.|Băng tan nhanh hơn dự kiến.
+@g Partizip als Adjektiv und erweitertes Attribut
+: Loại | Ý nghĩa | Ví dụ
+: Partizip I | đang làm, chủ động | die steigenden Preise
+: Partizip II | đã xong, thường bị động | die verkaufte Wohnung
+Báo chí nhét cả câu quan hệ vào giữa mạo từ và danh từ:
+> die Häuser, die im Krieg zerstört wurden | những ngôi nhà bị phá hủy trong chiến tranh
+> die im Krieg zerstörten Häuser | những ngôi nhà bị phá hủy trong chiến tranh
+Cách đọc: tìm danh từ trước, rồi đọc phần ở giữa. **Partizip I = Infinitiv + d + đuôi tính từ**.
+@q
+c|die ___ Temperaturen (Temperaturen, die steigen)|steigenden;gestiegenen;steigen|Đang tăng: Partizip I + đuôi en.|nhiệt độ đang tăng
+c|das gestern ___ Gesetz|beschlossene;beschließende;beschlossen|Đã được thông qua: Partizip II + đuôi e.|luật được thông qua hôm qua
+c|ein ___ Kind (ein Kind, das schläft)|schlafendes;geschlafenes;schlafende|Partizip I; ein + danh từ das: đuôi es.|một đứa trẻ đang ngủ
+g|die stark ___ Straße (befahren, Partizip II)|befahrene|befahren + e.|con đường có nhiều xe chạy
+g|mit ___ Augen (weinen, Partizip I)|weinenden|weinend + en (Dativ số nhiều).|với đôi mắt đang khóc
+g|die im Labor ___ Proben (untersuchen, Partizip II)|untersuchten|untersucht + en.|các mẫu được kiểm tra trong phòng thí nghiệm
+o|những ngôi nhà bị phá hủy trong chiến tranh|die im Krieg zerstörten Häuser|mạo từ + cụm bổ sung + Partizip + danh từ.
+f|Die gestern gekauften Fahrrad ist kaputt.|Das gestern gekaufte Fahrrad ist kaputt.|das Fahrrad: das … gekaufte.|Chiếc xe đạp mua hôm qua bị hỏng.
+f|Er half der weinende Frau.|Er half der weinenden Frau.|Dativ sau helfen: der weinenden Frau.|Anh ấy giúp người phụ nữ đang khóc.
+@g Từ nối của văn viết: somit, folglich, hingegen, sofern, es sei denn
+: Từ | Loại | Ý nghĩa
+: somit, folglich, infolgedessen | trạng từ, động từ theo sau | do đó
+: hingegen, dagegen | trạng từ | ngược lại
+: sofern | câu phụ | miễn là, nếu
+: es sei denn | câu chính theo sau | trừ khi
+> Der Strom wird teurer, folglich sparen die Leute. | Điện đắt lên, do đó người ta tiết kiệm.
+> Wir fahren Rad, es sei denn, es regnet. | Chúng tôi đi xe đạp, trừ khi trời mưa.
+> Er isst viel Fleisch, sie hingegen lebt vegan. | Anh ấy ăn nhiều thịt, còn cô ấy ăn thuần chay.
+@q
+c|Es regnete monatelang nicht, ___ fiel die Ernte schlecht aus.|folglich;sofern;hingegen|Hệ quả, sau đó là động từ: folglich.|Nhiều tháng không mưa, do đó mùa màng thất bát.
+c|Du darfst mitkommen, ___ du pünktlich bist.|sofern;somit;dagegen|Điều kiện, động từ cuối câu: sofern.|Bạn được đi cùng, miễn là đúng giờ.
+c|Ich nehme das Rad, ___, es schneit.|es sei denn;sofern;folglich|Ngoại lệ: es sei denn.|Tôi đi xe đạp, trừ khi trời có tuyết.
+g|Die Kosten steigen, ___ müssen wir sparen. (do đó)|somit;folglich;infolgedessen;daher;deshalb|Trạng từ chỉ hệ quả đứng trước động từ.|Chi phí tăng, do đó chúng ta phải tiết kiệm.
+g|Im Süden scheint die Sonne, im Norden ___ regnet es. (ngược lại)|hingegen;dagegen|hingegen hoặc dagegen nêu sự đối lập.|Miền nam nắng, còn miền bắc thì mưa.
+o|Điện đắt lên, do đó người ta tiết kiệm.|Der Strom wird teurer, folglich sparen die Leute.|Sau folglich là động từ sparen.
+o|Chúng tôi đi xe đạp, trừ khi trời mưa.|Wir fahren Rad, es sei denn, es regnet.|Sau es sei denn là câu chính.
+f|Der Bus kam nicht, folglich wir gingen zu Fuß.|Der Bus kam nicht, folglich gingen wir zu Fuß.|Sau folglich động từ đứng trước chủ ngữ.|Xe buýt không đến, do đó chúng tôi đi bộ.
+f|Wir können anfangen, sofern sind alle da.|Wir können anfangen, sofern alle da sind.|sofern mở câu phụ nên động từ đứng cuối.|Chúng ta có thể bắt đầu nếu mọi người đã có mặt.
+@l Radiodiskussion: Windräder vor der Haustür
+N: In Hollfeld sollen sechs Windräder gebaut werden. Darüber diskutieren die Bürgermeisterin Astrid Lohmann und der Landwirt Jürgen Pohl. Herr Pohl, Sie sind dagegen?|Ở Hollfeld dự định xây sáu tua-bin gió. Bàn về việc này có nữ thị trưởng Astrid Lohmann và nông dân Jürgen Pohl. Ông Pohl, ông phản đối?
+M: Nicht gegen Windkraft an sich, sondern gegen diesen Standort. Dort brüten seltene Vögel, und die nächsten Häuser stehen nur achthundert Meter entfernt.|Không phải phản đối điện gió nói chung mà phản đối địa điểm này. Ở đó có chim hiếm làm tổ, và nhà gần nhất chỉ cách tám trăm mét.
+F: Die Vögel nehmen wir ernst. Deshalb werden die Anlagen in der Brutzeit tagsüber abgeschaltet. Das steht bereits im Vertrag.|Chúng tôi coi trọng chuyện chim. Vì vậy trong mùa sinh sản các tua-bin sẽ tắt ban ngày. Điều đó đã ghi trong hợp đồng.
+N: Wer verdient eigentlich an dem Projekt?|Thật ra ai hưởng lợi từ dự án?
+F: Die Bürger selbst! Jeder kann ab fünfhundert Euro Anteile kaufen, und mit den Einnahmen sanieren wir die Schule.|Chính người dân! Ai cũng có thể mua cổ phần từ năm trăm euro, và với nguồn thu chúng tôi sửa trường học.
+M: Wer keine fünfhundert Euro übrig hat, bekommt nur den Schatten. Das finde ich ungerecht.|Ai không dư năm trăm euro thì chỉ nhận được bóng râm. Tôi thấy bất công.
+F: Diesen Einwand verstehe ich. Wir überlegen deshalb, den Strompreis für alle Haushalte im Ort zu senken.|Tôi hiểu ý kiến này. Vì vậy chúng tôi cân nhắc giảm giá điện cho mọi hộ trong xã.
+M: Das wäre immerhin ein Anfang. Schriftlich hätte ich es trotzdem gern.|Ít ra đó là một khởi đầu. Nhưng tôi vẫn muốn có bằng văn bản.
+N: Wie geht es weiter?|Tiếp theo sẽ thế nào?
+F: Am zwölften Mai stimmen die Einwohner ab. Dieses Ergebnis gilt, auch wenn es mir persönlich nicht gefallen sollte.|Ngày mười hai tháng Năm người dân bỏ phiếu. Kết quả đó có giá trị, dù cá nhân tôi có thể không thích.
+@q
+c|Was stört Herrn Pohl?|der geplante Ort;Windkraft allgemein;die hohen Baukosten|Nicht gegen Windkraft an sich, sondern gegen diesen Standort.|Điều gì làm ông Pohl không hài lòng?|địa điểm dự kiến;điện gió nói chung;chi phí xây cao
+t|Zum Schutz der Vögel stehen die Anlagen zeitweise still.|R|in der Brutzeit tagsüber abgeschaltet.|Để bảo vệ chim, các tua-bin có lúc ngừng chạy.
+c|Wofür soll das Geld verwendet werden?|für die Schule;für neue Straßen;für den Naturschutz|mit den Einnahmen sanieren wir die Schule.|Tiền sẽ dùng vào việc gì?|cho trường học;cho đường mới;cho bảo vệ thiên nhiên
+c|Was verlangt Herr Pohl am Ende?|eine schriftliche Zusage;kostenlosen Strom;mehr Abstand|Schriftlich hätte ich es trotzdem gern.|Cuối cùng ông Pohl đòi điều gì?|cam kết bằng văn bản;điện miễn phí;khoảng cách xa hơn
+t|Die Bürgermeisterin entscheidet allein über das Projekt.|F|stimmen die Einwohner ab. Dieses Ergebnis gilt.|Nữ thị trưởng một mình quyết định dự án.
+@r Das Dorf, das seinen Strom selbst macht
+In Feldheim, einem 130 Einwohner zählenden Dorf in Brandenburg, ist Strom deutlich günstiger als im übrigen Land.|Ở Feldheim, một làng 130 dân tại Brandenburg, điện rẻ hơn rõ rệt so với phần còn lại của đất nước.
+Der Grund steht rund um den Ort: Dutzende Windräder, eine Solaranlage und eine mit Gülle und Mais betriebene Biogasanlage.|Lý do nằm quanh làng: hàng chục tua-bin gió, một hệ thống điện mặt trời và một nhà máy khí sinh học chạy bằng phân chuồng và ngô.
+Alles begann in den Neunzigerjahren mit einem Studenten, der auf den windigen Feldern vier Windräder aufstellen wollte.|Mọi thứ bắt đầu vào những năm chín mươi với một sinh viên muốn dựng bốn tua-bin trên cánh đồng lộng gió.
+Die Bauern waren misstrauisch, ließen sich jedoch überzeugen, weil er von Anfang an offen mit ihnen sprach.|Nông dân nghi ngờ, nhưng đã bị thuyết phục vì ngay từ đầu anh nói chuyện cởi mở với họ.
+Entscheidend war ein späterer Schritt: Als der Netzbetreiber sein Leitungsnetz nicht verkaufen wollte, legte das Dorf kurzerhand ein eigenes.|Bước quyết định đến sau: khi công ty lưới điện không chịu bán đường dây, làng liền tự kéo đường dây riêng.
+Jeder angeschlossene Haushalt beteiligte sich mit 3000 Euro. Seitdem bezahlen die Bewohner nur den tatsächlich entstehenden Preis.|Mỗi hộ được nối đóng 3000 euro. Từ đó cư dân chỉ trả giá thực tế.
+Das hat Folgen über die Stromrechnung hinaus. Eine Firma, die Teile für Solaranlagen herstellt, siedelte sich an, sodass es im Ort praktisch keine Arbeitslosen gibt.|Điều đó có hệ quả vượt ra ngoài hóa đơn điện. Một công ty sản xuất linh kiện điện mặt trời đã đến, nên trong làng gần như không có người thất nghiệp.
+Jährlich reisen Tausende Besucher an, darunter Fachleute aus Japan und Südkorea.|Mỗi năm hàng nghìn khách đến, trong đó có chuyên gia từ Nhật và Hàn Quốc.
+Lässt sich das Modell kopieren? Nur begrenzt, meinen Experten. In dicht besiedelten Gegenden fehle schlicht der Platz.|Mô hình này có sao chép được không? Chỉ một phần, các chuyên gia nói. Ở vùng đông dân đơn giản là thiếu chỗ.
+Übertragen lasse sich hingegen die Methode: die Menschen früh einbeziehen und am Gewinn beteiligen.|Ngược lại, cái có thể áp dụng là phương pháp: cho người dân tham gia sớm và chia lợi nhuận.
+@q
+c|Womit begann die Entwicklung in Feldheim?|mit der Idee eines Studenten;mit einem Gesetz;mit einer großen Firma|begann in den Neunzigerjahren mit einem Studenten.|Sự phát triển ở Feldheim bắt đầu từ đâu?|từ ý tưởng của một sinh viên;từ một đạo luật;từ một công ty lớn
+c|Warum baute das Dorf ein eigenes Netz?|Es konnte das alte nicht kaufen.;Das alte war kaputt.;Der Staat verlangte es.|Als der Netzbetreiber sein Leitungsnetz nicht verkaufen wollte.|Vì sao làng tự xây lưới điện?|Không mua được lưới cũ.;Lưới cũ hỏng.;Nhà nước yêu cầu.
+t|Die Haushalte bekamen den Anschluss geschenkt.|F|Jeder angeschlossene Haushalt beteiligte sich mit 3000 Euro.|Các hộ được nối điện miễn phí.
+c|Welche weitere Folge hatte das Projekt?|Es entstanden Arbeitsplätze.;Viele Bewohner zogen weg.;Der Tourismus ging zurück.|es im Ort praktisch keine Arbeitslosen gibt.|Dự án còn có hệ quả nào khác?|Việc làm được tạo ra.;Nhiều cư dân chuyển đi.;Du lịch giảm.
+t|Experten halten das Modell überall für möglich.|F|Nur begrenzt. In dicht besiedelten Gegenden fehle der Platz.|Chuyên gia cho rằng mô hình khả thi ở mọi nơi.
+@s Thảo luận: „Có nên cấm các chuyến bay ngắn trong nước không?“ Nêu ý kiến, lập luận, đáp lại và kết luận.
+Der ständig steigende Verbrauch macht mir Sorgen.|Mức tiêu thụ tăng liên tục làm tôi lo lắng.
+Langfristig wäre das die wirksamste Maßnahme.|Về lâu dài đó là biện pháp hiệu quả nhất.
+Das mag sein, aber die Bahn ist oft unpünktlich.|Có thể là vậy, nhưng tàu hỏa hay trễ giờ.
+Unter diesen Umständen könnte ich zustimmen.|Trong hoàn cảnh đó tôi có thể đồng ý.
+@sq
+Was tun Sie persönlich für die Umwelt?|Ich fahre im Alltag fast nur mit dem Rad und kaufe Kleidung meistens gebraucht. Außerdem haben wir zu Hause den Fleischkonsum verringert. Auf Flüge ganz zu verzichten fällt mir allerdings schwer, weil meine Familie weit weg lebt. Dafür fliege ich nur alle zwei Jahre.|Cá nhân bạn làm gì cho môi trường?|Hằng ngày tôi hầu như chỉ đi xe đạp và thường mua quần áo cũ. Ngoài ra ở nhà chúng tôi đã giảm ăn thịt. Tuy nhiên bỏ hẳn máy bay thì khó, vì gia đình tôi ở xa. Bù lại tôi chỉ bay hai năm một lần.
+Wer trägt die größere Verantwortung: der Einzelne oder die Politik?|Beide sind gefragt, doch ohne klare Gesetze ändert sich zu wenig. Ein Einzelner kann keinen Bahnhof bauen und keine Kraftwerke abschalten. Andererseits reagiert die Politik erst, wenn genügend Bürger Druck machen. Insofern beginnt die Veränderung bei uns.|Ai chịu trách nhiệm lớn hơn: cá nhân hay chính trị?|Cả hai đều cần, nhưng không có luật rõ ràng thì thay đổi quá ít. Một cá nhân không thể xây nhà ga hay đóng nhà máy điện. Mặt khác chính trị chỉ phản ứng khi đủ người dân gây sức ép. Theo nghĩa đó thay đổi bắt đầu từ chúng ta.
+Wären Sie mit einem Windrad in Ihrer Nähe einverstanden?|Grundsätzlich ja, sofern der Abstand groß genug ist und die Anwohner davon profitieren. Schließlich wollen alle Strom haben, aber niemand möchte die Anlage sehen. Wichtig wäre mir, dass die Gemeinde früh informiert und die Bürger mitentscheiden lässt.|Bạn có đồng ý có tua-bin gió gần nhà không?|Về nguyên tắc có, miễn là khoảng cách đủ xa và dân quanh đó được lợi. Rốt cuộc ai cũng muốn có điện nhưng không ai muốn nhìn thấy tua-bin. Với tôi quan trọng là xã thông báo sớm và để dân cùng quyết định.
+@wr Diễn đàn: „Weniger Plastik im Alltag: Wie kann das gelingen?“ Viết bài khoảng 150 từ.|Nêu ý kiến về việc dùng nhựa hằng ngày;Giải thích vì sao nhựa vẫn được dùng nhiều;Nêu các khả năng giảm nhựa;Nói về ưu điểm của các khả năng đó|140|180
+Wer heute im Supermarkt einkauft, trägt oft mehr Verpackung als Essen nach Hause. Das halte ich für ein ernstes Problem, denn Kunststoff bleibt Hunderte von Jahren in der Natur.|Ai đi siêu thị ngày nay thường mang về nhà nhiều bao bì hơn đồ ăn. Tôi cho đó là vấn đề nghiêm trọng, vì nhựa tồn tại hàng trăm năm trong tự nhiên.
+Trotzdem wird so viel davon verwendet, weil es billig, leicht und hygienisch ist. Hersteller sparen Kosten, und Lebensmittel halten länger.|Dù vậy nhựa vẫn được dùng nhiều vì rẻ, nhẹ và vệ sinh. Nhà sản xuất tiết kiệm chi phí và thực phẩm giữ được lâu hơn.
+Meiner Meinung nach gibt es mehrere Möglichkeiten, den Verbrauch zu verringern. Verbraucher könnten eigene Behälter mitbringen und auf dem Markt einkaufen. Wirksamer wären allerdings gesetzliche Maßnahmen, zum Beispiel ein Pfand auf alle Verpackungen.|Theo tôi có nhiều cách để giảm mức tiêu thụ. Người tiêu dùng có thể mang hộp riêng và mua ở chợ. Tuy nhiên biện pháp luật pháp sẽ hiệu quả hơn, ví dụ tiền cọc cho mọi loại bao bì.
+Ein solches System hat den Vorteil, dass sich umweltfreundliches Verhalten finanziell lohnt. Außerdem gelangt weniger Müll ins Meer, und wertvolle Rohstoffe können wiederverwendet werden.|Hệ thống như vậy có ưu điểm là hành vi thân thiện môi trường có lợi về tiền. Ngoài ra ít rác ra biển hơn và nguyên liệu quý được tái sử dụng.
+Ganz ohne Plastik wird es vermutlich nie gehen, etwa in der Medizin. Im Alltag hingegen könnten wir alle deutlich bewusster einkaufen. Ich habe vor einem Jahr damit angefangen, und unser Müll hat sich fast halbiert. Habt ihr weitere Vorschläge?|Có lẽ không bao giờ hoàn toàn không cần nhựa, chẳng hạn trong y tế. Còn trong đời thường tất cả chúng ta có thể mua sắm có ý thức hơn hẳn. Một năm trước tôi đã bắt đầu, và rác nhà tôi giảm gần một nửa. Các bạn có đề xuất nào khác không?

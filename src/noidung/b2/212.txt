@@ -1,0 +1,121 @@
+#212|Technik, Ethik und Zukunft|Công nghệ, đạo đức và tương lai|Tranh luận về trí tuệ nhân tạo, dự đoán tương lai và ôn thi B2.
+@w
+der Fortschrittsglaube|niềm tin vào tiến bộ|Der Fortschrittsglaube war früher größer.|Trước đây niềm tin vào tiến bộ lớn hơn.
+die Überwachung|sự giám sát|Die Überwachung öffentlicher Plätze ist umstritten.|Việc giám sát nơi công cộng gây tranh cãi.
+die Privatsphäre|đời tư|Jeder hat ein Recht auf Privatsphäre.|Ai cũng có quyền riêng tư.
+die Automatisierung|tự động hóa|Die Automatisierung verändert viele Berufe.|Tự động hóa làm thay đổi nhiều nghề.
+der Datenmissbrauch|lạm dụng dữ liệu|Vor Datenmissbrauch sollte man sich schützen.|Nên tự bảo vệ trước việc lạm dụng dữ liệu.
+das Gewissen|lương tâm|Eine Maschine hat kein Gewissen.|Máy móc không có lương tâm.
+die Grundlage, -n|nền tảng, cơ sở|Vertrauen ist die Grundlage jeder Zusammenarbeit.|Lòng tin là nền tảng của mọi hợp tác.
+die Bequemlichkeit|sự tiện lợi, lười biếng|Aus Bequemlichkeit geben wir viele Daten preis.|Vì tiện lợi ta tiết lộ nhiều dữ liệu.
+der Nutzen|lợi ích|Der Nutzen ist größer als der Schaden.|Lợi ích lớn hơn tác hại.
+die Vernetzung|sự kết nối|Die Vernetzung nimmt weltweit zu.|Sự kết nối tăng lên trên toàn thế giới.
+das Gerät im Haushalt|thiết bị trong nhà|Fast jedes Gerät im Haushalt ist online.|Gần như mọi thiết bị trong nhà đều nối mạng.
+die Anwendung, -en|ứng dụng, sự áp dụng|Die Anwendung ist einfach zu bedienen.|Ứng dụng này dễ dùng.
+die Zuverlässigkeit|độ tin cậy|Bei Bremsen zählt nur die Zuverlässigkeit.|Với phanh chỉ độ tin cậy là quan trọng.
+die Raumfahrt|ngành du hành vũ trụ|Die Raumfahrt verschlingt Milliarden.|Du hành vũ trụ ngốn hàng tỷ.
+die Entscheidungsfreiheit|quyền tự do quyết định|Wir dürfen unsere Entscheidungsfreiheit nicht verlieren.|Ta không được đánh mất quyền tự do quyết định.
+die Haftung|trách nhiệm pháp lý|Die Haftung bei Unfällen ist ungeklärt.|Trách nhiệm khi tai nạn chưa được làm rõ.
+der Durchbruch, "-e|bước đột phá|Den Forschern gelang ein Durchbruch.|Các nhà nghiên cứu đạt được bước đột phá.
+bahnbrechend|mang tính đột phá|Es war eine bahnbrechende Entdeckung.|Đó là một phát hiện mang tính đột phá.
+menschlich|thuộc về con người|Fehler sind menschlich.|Sai sót là chuyện con người.
+ausgereift|hoàn thiện, chín muồi|Die Technik ist noch nicht ausgereift.|Công nghệ chưa hoàn thiện.
+bedenklich|đáng lo ngại|Diese Entwicklung finde ich bedenklich.|Tôi thấy sự phát triển này đáng lo.
+unvermeidlich|không tránh khỏi|Veränderungen sind unvermeidlich.|Thay đổi là không tránh khỏi.
+selbstfahrend|tự lái|Selbstfahrende Busse gibt es schon in einigen Städten.|Một số thành phố đã có xe buýt tự lái.
+steuern|điều khiển|Das Licht lässt sich per Stimme steuern.|Đèn có thể điều khiển bằng giọng nói.
+speichern|lưu trữ|Die Uhr speichert alle Werte.|Đồng hồ lưu mọi chỉ số.
+erleichtern|làm cho dễ dàng hơn|Maschinen erleichtern die Arbeit.|Máy móc giúp công việc dễ hơn.
+übernehmen|đảm nhận|Computer übernehmen einfache Aufgaben.|Máy tính đảm nhận việc đơn giản.
+missbrauchen|lạm dụng|Persönliche Daten werden oft missbraucht.|Dữ liệu cá nhân hay bị lạm dụng.
+abwägen|cân nhắc|Man muss Chancen und Gefahren abwägen.|Phải cân nhắc cơ hội và nguy cơ.
+voraussagen|dự báo|Niemand kann die Zukunft voraussagen.|Không ai dự báo được tương lai.
+verzichtbar|có thể bỏ|Viele Funktionen sind verzichtbar.|Nhiều chức năng có thể bỏ.
+in Kauf nehmen|chấp nhận (điều bất lợi)|Dafür nehme ich Nachteile in Kauf.|Vì điều đó tôi chấp nhận bất lợi.
+@g Futur II: việc sẽ xong và phỏng đoán về quá khứ
+Cấu trúc: **werden + Partizip II + haben hoặc sein**
+: Cách dùng | Ví dụ
+: xong trước một mốc tương lai | Bis 2030 werden wir es geschafft haben.
+: phỏng đoán về việc đã qua | Er wird den Zug verpasst haben.
+Phỏng đoán hay đi với **wohl, wahrscheinlich, sicher**.
+> Bis Freitag werde ich den Bericht geschrieben haben. | Đến thứ Sáu tôi sẽ viết xong báo cáo.
+> Sie wird wohl schon nach Hause gegangen sein. | Có lẽ cô ấy đã về nhà rồi.
+@q
+c|In zehn Jahren ___ sich vieles verändert haben.|wird;hat;würde|Futur II: wird … verändert haben.|Mười năm nữa nhiều thứ sẽ đã thay đổi.
+c|Er wird wohl eingeschlafen ___.|sein;haben;werden|einschlafen đi với sein.|Có lẽ anh ấy đã ngủ quên.
+c|Bis morgen werden wir alles ___ haben.|erledigt;erledigen;zu erledigen|Futur II cần Partizip II: erledigt.|Đến mai chúng tôi sẽ xong mọi việc.
+g|Bis Juni werde ich die Prüfung bestanden ___.|haben|bestehen đi với haben.|Đến tháng Sáu tôi sẽ đã thi đỗ.
+g|Die Gäste ___ schon angekommen sein. (werden)|werden|Số nhiều: werden.|Khách chắc đã đến rồi.
+o|Đến thứ Sáu tôi sẽ viết xong báo cáo.|Bis Freitag werde ich den Bericht geschrieben haben.|geschrieben haben đứng cuối câu.
+o|Có lẽ cô ấy đã về nhà rồi.|Sie wird wohl schon nach Hause gegangen sein.|gegangen sein đứng cuối câu.
+f|Bis 2040 werden Roboter viele Berufe übernehmen haben.|Bis 2040 werden Roboter viele Berufe übernommen haben.|Futur II cần Partizip II: übernommen.|Đến năm 2040 robot sẽ đã đảm nhận nhiều nghề.
+f|Er wird den Schlüssel vergessen sein.|Er wird den Schlüssel vergessen haben.|vergessen đi với haben.|Chắc anh ấy đã quên chìa khóa.
+@g Dẫn dắt bài nói và bài viết ở mức B2
+: Mục đích | Mẫu câu
+: mở đầu | Im Folgenden möchte ich auf … eingehen.
+: lập luận | Dafür spricht vor allem, dass …
+: phản biện | Dem lässt sich entgegenhalten, dass …
+: nhượng bộ | Es stimmt zwar, dass …, dennoch …
+: kết luận | Alles in allem überwiegen …
+**je nachdem, ob** nghĩa là tùy xem. **insofern … als** nghĩa là ở chỗ.
+> Dafür spricht vor allem, dass Zeit gespart wird. | Điều ủng hộ chủ yếu là tiết kiệm được thời gian.
+> Das kommt darauf an, wie man die Technik nutzt. | Điều đó tùy vào cách ta dùng công nghệ.
+@q
+c|Dem lässt sich ___, dass Menschen Fehler machen.|entgegenhalten;eingehen;überwiegen|Phản biện: Dem lässt sich entgegenhalten.|Có thể phản biện rằng con người mắc lỗi.
+c|Im Folgenden möchte ich ___ die Risiken eingehen.|auf;an;für|eingehen auf + Akkusativ.|Sau đây tôi muốn đi vào các rủi ro.
+c|Wir entscheiden spontan, je ___, ob es regnet.|nachdem;danach;mehr|je nachdem, ob: tùy xem.|Chúng tôi quyết định tùy hứng, tùy xem trời có mưa không.
+g|Alles in ___ überwiegen die Vorteile.|allem|alles in allem: nhìn chung.|Nhìn chung ưu điểm nhiều hơn.
+g|Das kommt ___ an, wer die Daten bekommt.|darauf|ankommen auf + câu phụ: darauf.|Điều đó tùy vào việc ai nhận dữ liệu.
+o|Điều ủng hộ chủ yếu là tiết kiệm được thời gian.|Dafür spricht vor allem, dass Zeit gespart wird.|gespart wird đứng cuối câu phụ.
+o|Điều đó tùy vào cách ta dùng công nghệ.|Das kommt darauf an, wie man die Technik nutzt.|an đứng cuối vế một, nutzt cuối câu phụ.
+f|Es stimmt zwar, dass Roboter teuer sind, dennoch sie lohnen sich.|Es stimmt zwar, dass Roboter teuer sind, dennoch lohnen sie sich.|Sau dennoch động từ đứng trước chủ ngữ.|Đúng là robot đắt, tuy vậy chúng đáng giá.
+f|Ich möchte an dieses Thema eingehen.|Ich möchte auf dieses Thema eingehen.|eingehen đi với auf + Akkusativ.|Tôi muốn đi sâu vào chủ đề này.
+@l Podiumsgespräch: Wenn der Computer die Diagnose stellt
+N: Darf eine Maschine über unsere Gesundheit entscheiden? Es diskutieren die Radiologin Beate Fink und der Philosoph Konrad Weiss.|Máy móc có được quyết định về sức khỏe của ta không? Tham gia thảo luận có bác sĩ X-quang Beate Fink và triết gia Konrad Weiss.
+F: Entscheiden soll sie nicht, aber mitdenken. Unser Programm hat zwölftausend Röntgenbilder geprüft und dabei Tumore gefunden, die uns entgangen waren.|Quyết định thì không, nhưng cùng suy nghĩ thì có. Chương trình của chúng tôi đã kiểm tra mười hai nghìn phim X-quang và tìm ra các khối u mà chúng tôi bỏ sót.
+M: Beeindruckend. Mich interessiert allerdings, was mit den Bildern passiert, auf denen es Gespenster sieht.|Ấn tượng thật. Nhưng tôi quan tâm chuyện gì xảy ra với những phim mà nó nhìn thấy ma.
+F: Ein berechtigter Einwand. In etwa sieben Prozent der Fälle schlägt es grundlos Alarm. Deshalb sieht immer ein Arzt darüber.|Ý kiến xác đáng. Khoảng bảy phần trăm trường hợp nó báo động vô cớ. Vì vậy luôn có một bác sĩ xem lại.
+M: Heute noch. Meine Sorge ist die Gewohnheit. Wer zehn Jahre lang erlebt, dass das Programm recht hat, widerspricht ihm irgendwann nicht mehr.|Hôm nay thì còn. Điều tôi lo là thói quen. Ai suốt mười năm thấy chương trình đúng thì đến lúc nào đó sẽ không phản đối nó nữa.
+F: Das beobachte ich tatsächlich bei jungen Kollegen. Wir trainieren sie deshalb regelmäßig ohne Computer.|Đúng là tôi thấy điều đó ở đồng nghiệp trẻ. Vì vậy chúng tôi thường xuyên luyện cho họ không dùng máy tính.
+N: Wer haftet eigentlich, wenn etwas schiefgeht?|Thật ra ai chịu trách nhiệm khi có sự cố?
+M: Genau da wird es schwierig. Einen Algorithmus kann man nicht vor Gericht stellen. Solange das nicht geklärt ist, wäre ich vorsichtig.|Chính chỗ đó mới khó. Không thể đưa thuật toán ra tòa. Chừng nào chưa làm rõ điều đó tôi vẫn thận trọng.
+F: Nach geltendem Recht trägt der behandelnde Arzt die Verantwortung, und das soll meiner Meinung nach so bleiben.|Theo luật hiện hành bác sĩ điều trị chịu trách nhiệm, và theo tôi nên giữ như vậy.
+N: Gewinnen die Patienten am Ende Zeit mit ihrem Arzt?|Cuối cùng bệnh nhân có thêm thời gian với bác sĩ không?
+F: Das hoffe ich. Die Gefahr ist nur, dass die gesparte Zeit für noch mehr Patienten genutzt wird.|Tôi hy vọng vậy. Nguy cơ chỉ là thời gian tiết kiệm được lại dùng cho nhiều bệnh nhân hơn nữa.
+@q
+c|Was ist laut Frau Fink der Vorteil des Programms?|Es entdeckt übersehene Krankheiten.;Es macht keine Fehler.;Es ersetzt teure Ärzte.|Tumore gefunden, die uns entgangen waren.|Theo bà Fink ưu điểm của chương trình là gì?|Phát hiện bệnh bị bỏ sót.;Không mắc lỗi.;Thay thế bác sĩ đắt tiền.
+t|Das Programm meldet manchmal Krankheiten, die es nicht gibt.|R|In etwa sieben Prozent schlägt es grundlos Alarm.|Đôi khi chương trình báo những bệnh không có.
+c|Wovor hat Herr Weiss am meisten Sorge?|Ärzte vertrauen der Maschine zu sehr.;Die Geräte werden zu teuer.;Patienten lehnen die Technik ab.|widerspricht ihm irgendwann nicht mehr.|Ông Weiss lo nhất điều gì?|Bác sĩ tin máy quá mức.;Thiết bị quá đắt.;Bệnh nhân từ chối công nghệ.
+c|Wer ist nach geltendem Recht verantwortlich?|der Arzt;der Hersteller;das Krankenhaus|trägt der behandelnde Arzt die Verantwortung.|Theo luật hiện hành ai chịu trách nhiệm?|bác sĩ;nhà sản xuất;bệnh viện
+t|Frau Fink ist sicher, dass Ärzte künftig mehr Zeit für jeden Patienten haben.|F|Das hoffe ich. Die Gefahr ist nur, dass die Zeit für noch mehr Patienten genutzt wird.|Bà Fink chắc chắn sau này bác sĩ có nhiều thời gian hơn cho mỗi bệnh nhân.
+@r Mit den Toten chatten
+Drei Monate nach dem Tod ihres Vaters bekam Miriam Lang eine Nachricht von ihm: „Hast du heute schon etwas gegessen?“|Ba tháng sau khi cha mất, Miriam Lang nhận được tin nhắn từ ông: „Hôm nay con ăn gì chưa?“
+Geschrieben hatte sie ein Programm, das mit tausenden alten Nachrichten des Verstorbenen gefüttert worden war.|Người viết là một chương trình được nạp hàng nghìn tin nhắn cũ của người đã khuất.
+Weltweit bieten Firmen inzwischen solche digitalen Doppelgänger an, manche sogar mit Stimme und bewegtem Bild.|Trên thế giới nay có nhiều công ty cung cấp những bản sao số như vậy, một số còn có cả giọng nói và hình động.
+Lang fand das zunächst tröstlich. „Der Ton stimmte genau, sogar seine schlechten Witze waren da“, erinnert sie sich.|Lúc đầu Lang thấy được an ủi. „Giọng điệu đúng y, có cả những câu đùa nhạt của ông“, chị nhớ lại.
+Nach einigen Wochen merkte sie jedoch, dass sie Verabredungen absagte, um mit dem Programm zu schreiben. Sie kündigte das Abonnement.|Nhưng sau vài tuần chị nhận ra mình hủy hẹn để nhắn tin với chương trình. Chị đã hủy đăng ký.
+Die Trauerforscherin Nele Brandis will die Technik nicht grundsätzlich verurteilen. Manchen helfe sie, Unausgesprochenes nachzuholen.|Nhà nghiên cứu về tang chế Nele Brandis không muốn lên án công nghệ này về nguyên tắc. Với một số người nó giúp nói ra điều chưa kịp nói.
+Problematisch werde es, wenn der Abschied dadurch immer weiter verschoben werde. Trauer brauche ein Ende, ein Geschäftsmodell dagegen brauche treue Kunden.|Vấn đề nảy sinh khi vì thế sự chia tay cứ bị trì hoãn mãi. Nỗi đau cần có hồi kết, còn mô hình kinh doanh thì cần khách trung thành.
+Auch rechtlich ist vieles offen. Darf man die Nachrichten eines Menschen verwenden, der niemals zugestimmt hat?|Về pháp lý cũng còn nhiều điều bỏ ngỏ. Có được dùng tin nhắn của một người chưa bao giờ đồng ý không?
+Juristen fordern deshalb, dass man schon zu Lebzeiten schriftlich festlegen kann, was mit den eigenen Daten geschehen soll.|Vì vậy các luật gia yêu cầu mỗi người có thể ghi lại khi còn sống dữ liệu của mình sẽ được xử lý thế nào.
+Lang hat für sich eine Antwort gefunden. Die echten Nachrichten ihres Vaters hat sie ausdrucken und binden lassen. „Ein Buch antwortet nicht“, sagt sie. „Genau das ist das Gute daran.“|Lang đã tìm được câu trả lời cho mình. Chị cho in và đóng thành sách những tin nhắn thật của cha. „Cuốn sách không trả lời“, chị nói. „Đó chính là điều tốt.“
+@q
+c|Woher kam die Nachricht an Miriam Lang?|von einem Computerprogramm;von einem Bekannten;von ihrem Bruder|Geschrieben hatte sie ein Programm.|Tin nhắn đến Miriam Lang từ đâu?|từ một chương trình máy tính;từ một người quen;từ anh trai
+c|Warum hörte sie damit auf?|Sie vernachlässigte ihre Kontakte.;Das Programm war zu teuer.;Die Antworten klangen falsch.|dass sie Verabredungen absagte.|Vì sao chị dừng lại?|Chị bỏ bê các mối quan hệ.;Chương trình quá đắt.;Câu trả lời nghe không đúng.
+t|Frau Brandis lehnt die Technik in jedem Fall ab.|F|will die Technik nicht grundsätzlich verurteilen.|Bà Brandis phản đối công nghệ này trong mọi trường hợp.
+c|Was verlangen die Juristen?|Jeder soll selbst über seine Daten bestimmen.;Die Firmen sollen verboten werden.;Die Familie soll entscheiden.|schriftlich festlegen kann, was mit den eigenen Daten geschehen soll.|Các luật gia yêu cầu gì?|Mỗi người tự quyết về dữ liệu của mình.;Cấm các công ty này.;Gia đình quyết định.
+t|Frau Lang hat die Nachrichten ihres Vaters aufbewahrt.|R|ausdrucken und binden lassen.|Chị Lang đã giữ lại tin nhắn của cha.
+@s Thảo luận: „Robot có nên chăm sóc người già không?“ Nêu ý kiến, lập luận, đáp lại và kết luận.
+Dafür spricht, dass überall Pflegekräfte fehlen.|Điều ủng hộ là đâu đâu cũng thiếu điều dưỡng.
+Dem lässt sich entgegenhalten, dass Nähe wichtig ist.|Có thể phản biện rằng sự gần gũi rất quan trọng.
+In zwanzig Jahren wird sich vieles verändert haben.|Hai mươi năm nữa nhiều thứ sẽ đã thay đổi.
+Alles in allem überwiegen für mich die Vorteile.|Nhìn chung với tôi ưu điểm nhiều hơn.
+@sq
+Wie wird sich unsere Arbeit durch künstliche Intelligenz verändern?|In zehn Jahren werden Programme vermutlich viele Routineaufgaben übernommen haben, zum Beispiel in Büros und Banken. Berufe, in denen Mitgefühl zählt, bleiben meiner Ansicht nach bestehen. Dem lässt sich entgegenhalten, dass neue Stellen entstehen. Darauf müssen sich Schulen rechtzeitig einstellen.|Trí tuệ nhân tạo sẽ làm thay đổi công việc của chúng ta thế nào?|Mười năm nữa có lẽ các chương trình sẽ đã đảm nhận nhiều việc lặp lại, ví dụ ở văn phòng và ngân hàng. Theo tôi những nghề cần sự đồng cảm sẽ còn. Có thể phản biện rằng việc làm mới xuất hiện. Trường học phải chuẩn bị kịp thời cho điều đó.
+Welche Daten würden Sie niemals preisgeben?|Meine Gesundheitsdaten und mein Bankkonto gehen niemanden etwas an. Bei Fotos bin ich ebenfalls vorsichtig, vor allem wenn Kinder zu sehen sind. Andererseits benutze ich eine Karte, die ständig meinen Standort kennt. Ganz konsequent bin ich also nicht.|Dữ liệu nào bạn không bao giờ tiết lộ?|Dữ liệu sức khỏe và tài khoản ngân hàng của tôi không liên quan đến ai. Với ảnh tôi cũng thận trọng, nhất là khi có trẻ em. Mặt khác tôi dùng bản đồ luôn biết vị trí của mình. Vậy là tôi cũng không hoàn toàn nhất quán.
+Würden Sie in ein selbstfahrendes Auto steigen?|Ehrlich gesagt hätte ich am Anfang ein ungutes Gefühl. Statistisch gesehen passieren die meisten Unfälle durch menschliche Fehler, insofern wäre die Technik wohl sicherer. Ungeklärt ist jedoch, wer bei einem Unfall haftet. Sobald das geregelt ist, würde ich es ausprobieren.|Bạn có ngồi vào ô tô tự lái không?|Thành thật mà nói lúc đầu tôi sẽ thấy không yên tâm. Theo thống kê phần lớn tai nạn do lỗi con người, vì thế công nghệ có lẽ an toàn hơn. Nhưng chưa rõ ai chịu trách nhiệm khi tai nạn. Khi điều đó được quy định tôi sẽ thử.
+@wr Diễn đàn: „Kameras an öffentlichen Plätzen: Schutz oder Kontrolle?“ Viết bài khoảng 150 từ.|Nêu ý kiến về camera ở nơi công cộng;Đưa ra lý do;Nêu các khả năng khác để tăng an toàn;Nói về ưu điểm của các khả năng đó|140|180
+Am Bahnhof meiner Stadt hängen seit diesem Jahr zwanzig neue Kameras. Viele fühlen sich dadurch sicherer, ich sehe die Entwicklung eher kritisch.|Từ năm nay ở nhà ga thành phố tôi có hai mươi camera mới. Nhiều người thấy an toàn hơn, còn tôi nhìn sự phát triển này khá phê phán.
+Es stimmt zwar, dass die Polizei mit den Aufnahmen manche Täter findet. Verhindert wird eine Straftat dadurch jedoch selten, denn wer betrunken oder wütend ist, denkt nicht an eine Kamera. Das zeigen auch die Zahlen aus anderen Städten. Außerdem wird das Verhalten vieler unschuldiger Menschen gespeichert, und niemand weiß genau, wer die Daten später nutzt.|Đúng là nhờ hình ảnh cảnh sát tìm được một số thủ phạm. Nhưng hiếm khi ngăn được tội phạm, vì ai say hay tức giận thì không nghĩ đến camera. Số liệu từ các thành phố khác cũng cho thấy điều đó. Ngoài ra hành vi của nhiều người vô tội bị lưu lại, và không ai biết chính xác sau này ai dùng dữ liệu.
+Wirksamer fände ich helle Beleuchtung und mehr Personal am Abend. Auch ein Notrufknopf an jeder Haltestelle wäre eine gute Möglichkeit, ebenso Kurse, in denen man lernt, bei Streit richtig zu reagieren.|Tôi thấy hiệu quả hơn là đèn sáng và nhiều nhân viên hơn vào buổi tối. Nút gọi khẩn cấp ở mỗi trạm cũng là một khả năng tốt, cũng như các khóa học cách phản ứng đúng khi có xung đột.
+Der Vorteil liegt darin, dass bei Gefahr sofort jemand helfen kann, statt dass man am nächsten Tag ein Video auswertet. Alles in allem brauchen wir also mehr Menschen und nicht mehr Technik. Fühlt ihr euch durch Kameras sicherer?|Ưu điểm là có người giúp ngay, thay vì hôm sau mới xem lại video. Nhìn chung chúng ta cần nhiều con người hơn chứ không phải nhiều công nghệ hơn. Các bạn có thấy an toàn hơn nhờ camera không?
