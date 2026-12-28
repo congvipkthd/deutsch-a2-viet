@@ -46,17 +46,36 @@ jobs:
           mkdir anh
           APP=dd/Build/Products/Debug-iphonesimulator/IgelDeutsch.app
           xcrun simctl shutdown "$SIM"
-          RT=$(xcrun simctl list runtimes -j | jq -r '[.runtimes[]|select(.isAvailable and (.identifier|test("iOS")))]|sort_by(.version|split(".")|map(tonumber))|last.identifier')
-          for ten in "iPhone SE (3rd generation)" "iPhone 13 mini" "iPhone 17" "iPhone 18 Pro Max" "iPhone Duo"; do
-            ID=$(xcrun simctl create "thu $ten" "$ten" "$RT") || { echo "Không có $ten"; continue; }
-            xcrun simctl boot "$ID" && xcrun simctl bootstatus "$ID" -b > /dev/null
+          for ten in "iPhone SE (3rd generation)" "iPhone 17e" "iPhone 18 Pro Max" "iPhone Duo"; do
+            ID=$(xcrun simctl list devices available -j | jq -r --arg t "$ten" 'first(.devices[][]|select(.name==$t)|.udid) // empty')
+            for rt in $(xcrun simctl list runtimes available -j | jq -r '.runtimes[]|select(.identifier|test("iOS"))|.identifier'); do
+              [ -n "$ID" ] || ID=$(xcrun simctl create "$ten" "$ten" "$rt" 2>/dev/null) || ID=
+            done
+            [ -n "$ID" ] || { echo "Máy Mac này không có $ten"; continue; }
+            xcrun simctl boot "$ID"; xcrun simctl bootstatus "$ID" -b > /dev/null
+            xcrun simctl uninstall "$ID" io.github.congvipkthd.igeldeutsch || true
             xcrun simctl install "$ID" "$APP"
             xcrun simctl launch "$ID" io.github.congvipkthd.igeldeutsch
             sleep 15
-            xcrun simctl io "$ID" screenshot "anh/$(echo "$ten" | tr -d '()' | tr ' ' '-').png"
-            xcrun simctl delete "$ID"
+            F="anh/$(echo "$ten" | tr -d '()' | tr ' ' '-')"
+            # máy gập có hai màn hình, phải chụp từng màn hình
+            xcrun simctl io "$ID" screenshot "$F.png" || for m in 1 3; do xcrun simctl io "$ID" screenshot --display=$m "$F-$m.png" || true; done
+            xcrun simctl shutdown "$ID"
           done
           ls -l anh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ios
+          path: |
+            anh
+            xcode.log
+            bien-dich.log
+  ipa:
+    runs-on: xcode-27
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
       - name: Dựng file cài .ipa (chưa ký)
         run: |
           set -o pipefail
@@ -71,11 +90,3 @@ jobs:
         with:
           name: ipa
           path: IgelDeutsch.ipa
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: ios
-          path: |
-            anh
-            xcode.log
-            bien-dich.log

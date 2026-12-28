@@ -3,7 +3,7 @@
 const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');
 const D=path.join(__dirname,'../docs/igel'),OUT=process.argv[2],PORT=8455,T={html:'text/html',js:'text/javascript',css:'text/css',json:'application/json',mp3:'audio/mpeg',woff2:'font/woff2',png:'image/png',webmanifest:'application/manifest+json'};
 const srv=http.createServer((q,r)=>{let p=decodeURI(q.url.split('?')[0]);if(p.endsWith('/'))p+='index.html';const f=path.join(D,p);if(!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':T[f.split('.').pop()]||'application/octet-stream'});fs.createReadStream(f).pipe(r)});
-const SIZES=[['SE phóng to',320,568],['8, SE',375,667],['mini, X, 11 Pro',375,812],['12 đến 16e',390,844],['17',402,874],['Plus, 11',414,896],['Pro Max',440,956],['nằm ngang nhỏ',568,320],['nằm ngang',874,402],['màn hình gập',700,800]];
+const SIZES=[['SE phóng to',320,568],['8, SE',375,667],['mini, X, 11 Pro',375,812],['12 đến 16e',390,844],['17',402,874],['Plus, 11',414,896],['Pro Max',440,956],['nằm ngang nhỏ',568,320],['nằm ngang',874,402],['Duo gập',466,678],['Duo mở',669,951]];
 let fail=0;const ok=(c,m)=>{console.log(c?'ĐẠT ':'HỎNG',m);if(!c)fail++};
 const routes=()=>{const R=['hoc','lt','tv','gt','nghe','doc','np','so','lich','on','sua','thi','td',...C.exams.map(x=>'thi-'+x.id)];
  for(const u of C.units)for(const k of['','-x0','-x1','-w','-g0','-g1','-l','-r','-s','-wr','-t'])R.push('bai-'+u.id+k);return R};
