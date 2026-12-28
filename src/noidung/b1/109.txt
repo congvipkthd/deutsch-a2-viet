@@ -54,7 +54,7 @@ g|Wegen ___ Hitze ist die Schule geschlossen. (die)|der|die Hitze, Genitiv: der.
 g|Trotz des ___ kamen alle. (der Regen)|Regens|Danh từ giống đực ở Genitiv thêm s: Regens.|Mặc dù mưa mọi người vẫn đến.
 o|Mặc dù lạnh cô ấy vẫn đi xe đạp.|Trotz der Kälte fährt sie Rad.|trotz + Genitiv, động từ vị trí 2.
 f|Wegen der Regen bleiben wir zu Hause.|Wegen des Regens bleiben wir zu Hause.|der Regen ở Genitiv: des Regens.|Vì mưa chúng tôi ở nhà.
-f|Trotz es regnet, fahren wir Rad.|Obwohl es regnet, fahren wir Rad.|trotz là giới từ, đi với danh từ. Trước cả câu phải dùng obwohl.|Mặc dù trời mưa chúng tôi vẫn đi xe đạp.
+f|Trotz es regnet, fahren wir Rad.|Obwohl es regnet, fahren wir Rad. = Trotz des Regens fahren wir Rad. = Trotz Regen fahren wir Rad.|trotz là giới từ, đi với danh từ. Trước cả câu phải dùng obwohl.|Mặc dù trời mưa chúng tôi vẫn đi xe đạp.
 @g ohne … zu, statt … zu, um … zu
 : Cấu trúc | Ý nghĩa
 : um … zu | để

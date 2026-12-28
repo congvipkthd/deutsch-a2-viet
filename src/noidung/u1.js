@@ -73,9 +73,9 @@ f|Ich besuche mein Onkel.|Ich besuche meinen Onkel.|besuchen + Akkusativ, der On
 > Ich habe meine Tante besucht. | Tôi đã thăm dì tôi.
 > Wir sind nach Köln gefahren. | Chúng tôi đã đi Köln.
 > Was hast du gestern gemacht? | Hôm qua bạn đã làm gì?`,
-q:`c|Wir ___ gestern ins Kino gegangen.|sind;haben;waren|gehen là di chuyển: sind gegangen.
+q:`c|Wir ___ gestern ins Kino gegangen.|sind;haben;werden|gehen là di chuyển: sind gegangen.
 c|Ich habe einen Brief ___.|geschrieben;geschreibt;schreiben|schreiben – geschrieben (bất quy tắc).
-c|Er ___ zu Hause geblieben.|ist;hat;war|bleiben luôn đi với sein.
+c|Er ___ zu Hause geblieben.|ist;hat;wird|bleiben luôn đi với sein.
 g|Hast du den Film ___ (sehen)?|gesehen|sehen – gesehen.
 g|Sie haben im Mai ___ (heiraten).|geheiratet|heiraten có gốc kết thúc bằng t nên thêm -et: geheiratet.
 g|Ich ___ um acht Uhr gekommen. (haben/sein)|bin|kommen đi với sein: ich bin gekommen.

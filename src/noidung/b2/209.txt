@@ -71,7 +71,7 @@ g|Das Bild gefällt mir. Ich kaufe ___ meiner Schwester. (Bild, đại từ)|es|
 o|Hôm qua cô ấy đi tàu đến Bonn vì buổi hòa nhạc.|Sie fuhr gestern wegen des Konzerts mit dem Zug nach Bonn.|Thời gian, lý do, cách thức, nơi chốn.
 o|Tôi đã giải thích điều đó cho anh ấy rồi.|Ich habe es ihm schon erklärt.|es (Akkusativ) đứng trước ihm (Dativ).
 f|Ich habe ihm es gegeben.|Ich habe es ihm gegeben.|Hai đại từ: Akkusativ trước Dativ.|Tôi đã đưa nó cho anh ấy.
-f|Wir fahren nach Berlin morgen.|Wir fahren morgen nach Berlin.|Thời gian đứng trước nơi chốn.|Ngày mai chúng tôi đi Berlin.
+f|Wir fahren nach Berlin morgen.|Wir fahren morgen nach Berlin. = Morgen fahren wir nach Berlin.|Thời gian đứng trước nơi chốn.|Ngày mai chúng tôi đi Berlin.
 f|Ich nicht verstehe das Bild.|Ich verstehe das Bild nicht.|Động từ ở vị trí 2, nicht gần cuối câu.|Tôi không hiểu bức tranh.
 @l Führung: Ein Bild und sein Geheimnis
 F: Bitte treten Sie näher. Wir stehen vor dem bekanntesten Werk unserer Sammlung, der „Frau mit dem roten Schirm“ von 1911.|Xin mời lại gần. Chúng ta đang đứng trước tác phẩm nổi tiếng nhất của bộ sưu tập, „Người phụ nữ với chiếc ô đỏ“ năm 1911.
@@ -91,7 +91,7 @@ t|Das Museum plant eine Ausstellung über die Malerin.|R|Im Herbst widmen wir Kl
 Kaum ein Land leistet sich so viele Theater und Orchester wie Deutschland.|Hiếm có nước nào chi cho nhiều nhà hát và dàn nhạc như Đức.
 Rund hundertvierzig Bühnen werden von Städten und Ländern getragen. Der Verkauf der Karten deckt im Schnitt nicht einmal ein Fünftel der Kosten.|Khoảng một trăm bốn mươi nhà hát do các thành phố và bang nuôi. Tiền vé trung bình chưa bù nổi một phần năm chi phí.
 Muss das sein, wenn gleichzeitig Kindergärten geschlossen werden? Die Frage kommt in jedem Sparjahr neu auf.|Có cần thiết không khi cùng lúc nhà trẻ bị đóng cửa? Năm nào phải tiết kiệm câu hỏi này lại nổi lên.
-In der Stadt Hagenau stellte der Stadtrat im Frühjahr sogar die Schließung der Oper zur Diskussion.|Ở thành phố Hagenau mùa xuân vừa rồi hội đồng thành phố thậm chí đưa việc đóng cửa nhà hát opera ra bàn.
+In einer Stadt in Hessen stellte der Stadtrat im Frühjahr sogar die Schließung der Oper zur Diskussion.|Ở một thành phố thuộc bang Hessen mùa xuân vừa rồi hội đồng thành phố thậm chí đưa việc đóng cửa nhà hát opera ra bàn.
 Stadtrat Olaf Behrend begründete den Vorschlag mit Zahlen: Jede Karte werde mit hundertzwanzig Euro unterstützt, wovon überwiegend Gutverdienende profitierten.|Ủy viên Olaf Behrend nêu lý do bằng số liệu: mỗi vé được trợ giá một trăm hai mươi euro, mà chủ yếu người thu nhập cao hưởng lợi.
 Intendantin Livia Roth widersprach heftig. Kultur dürfe nicht wie eine Ware behandelt werden, außerdem hänge an der Oper der Arbeitsplatz von dreihundert Menschen.|Giám đốc nhà hát Livia Roth phản đối mạnh mẽ. Văn hóa không được đối xử như hàng hóa, ngoài ra việc làm của ba trăm người phụ thuộc vào nhà hát.
 Sie nahm die Kritik dennoch ernst. Seit September gibt es an jedem ersten Dienstag Karten für fünf Euro, und das Ensemble tritt auch in Schulen und Altenheimen auf.|Dù vậy bà coi trọng lời phê bình. Từ tháng Chín, thứ Ba đầu tiên mỗi tháng có vé năm euro, và đoàn cũng diễn ở trường học, viện dưỡng lão.

@@ -12,12 +12,16 @@ const KIND={c:'Chọn đáp án đúng',g:'Điền vào chỗ trống',o:'Xếp 
 const FIELD='lang="de" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false"';
 
 /* Từ vựng -> câu hỏi */
+/* Hai từ gần nghĩa không được cùng làm đáp án nhiễu; khi viết, từ khác mang trọn nghĩa đang hỏi cũng được tính đúng */
+const senses=v=>v.split(/[,;]/).map(s=>s.replace(/\(.*?\)/g,'').trim()).filter(Boolean);
+const near=(a,b)=>senses(a.vi).some(s=>senses(b.vi).includes(s));
 const vItem=(w,kind,pool)=>{const b=bare(w.de);
  if(kind==='v3'&&!artCls(w.de))kind='v1';
- if(kind==='v1'||kind==='h'){const src=kind==='h'?[w.ev,...rnd(pool.filter(x=>x!==w&&x.ev!==w.ev)).slice(0,2).map(x=>x.ev)]:[w.vi,...rnd(pool.filter(x=>x!==w&&x.vi!==w.vi&&!artCls(x.de)===!artCls(w.de))).slice(0,2).map(x=>x.vi)];
+ if(kind==='v1'||kind==='h'){const src=kind==='h'?[w.ev,...rnd(pool.filter(x=>x!==w&&x.ev!==w.ev)).slice(0,2).map(x=>x.ev)]:[w.vi,...rnd(pool.filter(x=>x!==w&&!near(x,w)&&!artCls(x.de)===!artCls(w.de))).slice(0,2).map(x=>x.vi)];
   return{t:kind,q:kind==='h'?w.ex:b,o:src,vi:kind==='h'?w.ev:w.vi,w:'„'+w.ex+'“ nghĩa là: '+w.ev,wid:w.id}}
  if(kind==='v3')return{t:'v3',q:b.slice(4),o:[w.de.slice(0,3),...['der','die','das'].filter(a=>a!==w.de.slice(0,3))],vi:w.vi,w:'Học luôn cả cụm: '+w.de+'. Mạo từ phải nhớ cùng với từ.',wid:w.id};
  const a=[b];if(/\(Pl\.\)/.test(w.de))a.push(b.slice(4));
+ for(const x of pool)if(x!==w&&senses(w.vi).every(s=>senses(x.vi).includes(s))&&!artCls(x.de)===!artCls(w.de))a.push(bare(x.de));
  return{t:'v2',vi:w.vi,a,q:'',w:'Ví dụ: „'+w.ex+'“ ('+w.ev+')',wid:w.id}};
 const dItem=w=>({t:'d',a:[w.ex],vi:w.ev,q:'',w:'Nghe lại câu, chú ý đuôi từ và chữ hoa của danh từ.'});
 

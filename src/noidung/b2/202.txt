@@ -47,7 +47,7 @@ Tân ngữ của động từ thành **Genitiv**: die Daten auswerten, **die Aus
 @q
 c|Bevor die Prüfung beginnt = ___ Beginn der Prüfung|vor;nach;bei|bevor tương ứng với vor + Dativ.|Trước khi kỳ thi bắt đầu
 c|Die ___ der Ergebnisse dauerte lange.|Auswertung;auswerten;ausgewertet|Sau mạo từ die là danh từ: Auswertung.|Việc phân tích kết quả kéo dài.
-c|___ Lernen höre ich keine Musik.|Beim;Zum;Nach|wenn ich lerne = beim Lernen.|Khi học tôi không nghe nhạc.
+c|___ Lernen höre ich keine Musik.|Beim;Seit;Nach|wenn ich lerne = beim Lernen.|Khi học tôi không nghe nhạc.
 g|Trotz seiner ___ kam er zur Vorlesung. (krank, danh từ)|Krankheit|obwohl er krank war = trotz seiner Krankheit.|Mặc dù bị bệnh anh ấy vẫn đến nghe giảng.
 g|Nach ___ Ankunft rief sie sofort an. (sie, Dativ)|ihrer|nach + Dativ, die Ankunft: ihrer.|Sau khi đến nơi cô ấy gọi điện ngay.
 g|Zum ___ braucht man Geduld. (lernen)|Lernen|um zu lernen = zum Lernen, viết hoa.|Để học cần sự kiên nhẫn.
@@ -70,13 +70,13 @@ c|___ des schlechten Wetters fiel der Ausflug aus.|Aufgrund;Mithilfe;Anhand|Nguy
 c|___ einer App lerne ich neue Wörter.|Mithilfe;Infolge;Angesichts|Phương tiện: mithilfe.|Nhờ một ứng dụng tôi học từ mới.
 c|Er erklärte den Begriff ___ einer Zeichnung.|anhand;infolge;aufgrund|Dựa vào vật minh họa: anhand.|Anh ấy giải thích khái niệm dựa vào một hình vẽ.
 g|Infolge ___ Streiks blieben viele zu Hause. (der)|des|infolge + Genitiv, der Streik: des.|Do đình công nhiều người ở nhà.
-g|Aufgrund ___ Krankheit bleibt die Bibliothek geschlossen.|von|Không có mạo từ: aufgrund von + Dativ.|Vì có người ốm nên thư viện đóng cửa.
+g|Aufgrund ___ Krankheit bleibt die Bibliothek geschlossen. (giới từ, không dùng mạo từ)|von|Không có mạo từ: aufgrund von + Dativ.|Vì có người ốm nên thư viện đóng cửa.
 o|Dựa vào một ví dụ cô ấy giải thích quy tắc.|Anhand eines Beispiels erklärt sie die Regel.|anhand + Genitiv: eines Beispiels.
 o|Do được quan tâm nhiều nên có khóa thứ hai.|Aufgrund des großen Interesses gibt es einen zweiten Kurs.|aufgrund + Genitiv, động từ gibt ở vị trí 2.
-f|Aufgrund dem Regen sind wir geblieben.|Aufgrund des Regens sind wir geblieben.|aufgrund đi với Genitiv.|Do mưa chúng tôi đã ở lại.
+f|Aufgrund dem Regen sind wir geblieben.|Aufgrund des Regens sind wir geblieben. = Aufgrund von Regen sind wir geblieben.|aufgrund đi với Genitiv.|Do mưa chúng tôi đã ở lại.
 f|Mithilfe des Lehrerin fand sie die Lösung.|Mithilfe der Lehrerin fand sie die Lösung.|die Lehrerin ở Genitiv: der Lehrerin.|Nhờ cô giáo cô ấy tìm ra lời giải.
 @l Vortrag: Was beim Lernen wirklich hilft
-M: Guten Tag, meine Damen und Herren. Ich beschäftige mich an der Universität Ulm mit der Frage, wie unser Gehirn lernt. Heute möchte ich drei Irrtümer vorstellen.|Kính chào quý vị. Ở Đại học Ulm tôi nghiên cứu việc bộ não chúng ta học thế nào. Hôm nay tôi xin giới thiệu ba điều nhầm tưởng.
+M: Guten Tag, meine Damen und Herren. Ich beschäftige mich an der Universität mit der Frage, wie unser Gehirn lernt. Heute möchte ich drei Irrtümer vorstellen.|Kính chào quý vị. Ở trường đại học tôi nghiên cứu việc bộ não chúng ta học thế nào. Hôm nay tôi xin giới thiệu ba điều nhầm tưởng.
 M: Der erste Irrtum lautet: Es gibt verschiedene Lerntypen, also Menschen, die besser durch Hören oder durch Sehen lernen. Dafür haben Forscher trotz vieler Versuche keine Belege gefunden.|Nhầm tưởng thứ nhất: có các kiểu người học khác nhau, tức là người học tốt hơn bằng nghe hoặc bằng nhìn. Dù thử nghiệm nhiều, các nhà nghiên cứu không tìm thấy bằng chứng.
 M: Der zweite Irrtum betrifft das Markieren. Studierende streichen gern ganze Seiten bunt an. Das fühlt sich fleißig an, bringt aber wenig.|Nhầm tưởng thứ hai liên quan đến việc tô màu. Sinh viên thích tô màu cả trang. Cảm giác chăm chỉ, nhưng ít tác dụng.
 M: Wesentlich wirksamer ist es, das Buch zu schließen und sich selbst Fragen zu stellen. In unseren Tests behielten diese Studierenden nach einer Woche fast doppelt so viel.|Hiệu quả hơn nhiều là gập sách lại và tự đặt câu hỏi. Trong các bài thử của chúng tôi, những sinh viên này sau một tuần nhớ gần gấp đôi.

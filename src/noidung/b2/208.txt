@@ -41,15 +41,15 @@ Quá khứ: **hätte hoặc wäre + Partizip II**.
 > Er tut so, als ob er reich wäre. | Anh ta làm như thể mình giàu.
 > Sie sieht aus, als hätte sie nicht geschlafen. | Cô ấy trông như thể chưa ngủ.
 @q
-c|Er spricht, als ob er alles ___.|wüsste;weiß;gewusst|als ob + Konjunktiv II: wüsste.|Anh ta nói như thể biết hết mọi thứ.
+c|Er spricht, als ob er alles ___.|wüsste;wissen;gewusst|als ob + Konjunktiv II: wüsste.|Anh ta nói như thể biết hết mọi thứ.
 c|Du siehst aus, als ___ du krank.|wärst;bist;hättest|als + động từ Konjunktiv II ngay sau: wärst.|Bạn trông như thể bị ốm.
 c|Sie tut so, ___ sie mich nicht kennen würde.|als ob;als;obwohl|Động từ ở cuối câu nên dùng als ob.|Cô ấy làm như thể không quen tôi.
 g|Es klingt, als ___ jemand an der Tür. (sein, Konjunktiv II)|wäre|als + wäre.|Nghe như thể có ai ở cửa.
 g|Er gibt Geld aus, als ob er Millionen ___. (haben)|hätte|als ob … hätte.|Anh ta tiêu tiền như thể có hàng triệu.
 o|Anh ta làm như thể mình giàu.|Er tut so, als ob er reich wäre.|Với als ob động từ wäre đứng cuối.
 o|Cô ấy trông như thể chưa ngủ.|Sie sieht aus, als hätte sie nicht geschlafen.|Sau als là hätte, geschlafen cuối câu.
-f|Er tut so, als ob er ist müde.|Er tut so, als ob er müde wäre.|Điều không có thật dùng Konjunktiv II, động từ cuối câu.|Anh ta làm như thể mệt.
-f|Es sieht aus, als es regnen würde.|Es sieht aus, als würde es regnen.|Chỉ có als thì động từ đứng ngay sau als.|Trông như thể trời sắp mưa.
+f|Er tut so, als ob er ist müde.|Er tut so, als ob er müde wäre. = Er tut so, als wäre er müde. = Er tut so, als ob er müde sei. = Er tut so, als ob er müde ist.|Điều không có thật dùng Konjunktiv II, động từ cuối câu.|Anh ta làm như thể mệt.
+f|Es sieht aus, als es regnen würde.|Es sieht aus, als würde es regnen. = Es sieht aus, als ob es regnen würde.|Chỉ có als thì động từ đứng ngay sau als.|Trông như thể trời sắp mưa.
 @g ohne dass, anstatt dass, zu … als dass
 Khi **hai chủ ngữ khác nhau**, không dùng được ohne … zu và um … zu.
 : Cùng chủ ngữ | Khác chủ ngữ
@@ -66,7 +66,7 @@ c|Der Koffer ist zu schwer, ___ ich ihn tragen könnte.|als dass;sodass;ohne das
 g|Anstatt ___ zu reparieren, werfen viele Geräte weg. (sie, đại từ)|sie|anstatt sie zu reparieren: đại từ đứng trước zu.|Thay vì sửa, nhiều người vứt thiết bị đi.
 g|Ich spreche langsam, ___ mich alle verstehen.|damit|Hai chủ ngữ khác nhau: damit.|Tôi nói chậm để mọi người hiểu tôi.
 o|Anh ấy mua ô tô mà vợ không biết.|Er kaufte das Auto, ohne dass seine Frau es wusste.|ohne dass mở câu phụ, wusste cuối câu.
-f|Sie kaufte alles, ohne zu ihr Mann fragte.|Sie kaufte alles, ohne dass ihr Mann fragte.|Hai chủ ngữ khác nhau: ohne dass.|Cô ấy mua hết mà chồng không hỏi.
+f|Sie kaufte alles, ohne zu ihr Mann fragte.|Sie kaufte alles, ohne dass ihr Mann fragte. = Sie kaufte alles, ohne ihren Mann zu fragen.|Hai chủ ngữ khác nhau: ohne dass.|Cô ấy mua hết mà chồng không hỏi.
 f|Er geht einkaufen, anstatt er kocht.|Er geht einkaufen, anstatt zu kochen.|Cùng chủ ngữ: anstatt zu + Infinitiv.|Anh ấy đi mua đồ thay vì nấu ăn.
 f|Ich helfe dir, um du schneller fertig wirst.|Ich helfe dir, damit du schneller fertig wirst.|Hai chủ ngữ khác nhau dùng damit.|Tôi giúp bạn để bạn xong nhanh hơn.
 @l Radiogespräch: Ein Jahr lang nichts kaufen

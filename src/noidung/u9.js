@@ -80,7 +80,7 @@ g|Ich habe am ___ (20.) Juni Geburtstag.|zwanzigsten|am + Dativ: zwanzigsten.
 o|Trời mưa, vì vậy chúng tôi ở nhà.|Es regnet, deshalb bleiben wir zu Hause.|deshalb + động từ + chủ ngữ.
 o|Thứ Bảy mình đi xem phim nhé?|Wollen wir am Samstag ins Kino gehen?|Wollen wir … ?: gợi ý cùng làm.
 f|Ich bin müde, deshalb ich gehe ins Bett.|Ich bin müde, deshalb gehe ich ins Bett.|Sau deshalb là động từ.
-f|Trotzdem es regnet, wir gehen raus.|Es regnet, trotzdem gehen wir raus.|trotzdem không mở câu phụ, mà nối hai câu chính.`}],
+f|Trotzdem es regnet, wir gehen raus.|Es regnet, trotzdem gehen wir raus. = Obwohl es regnet, gehen wir raus. = Wir gehen raus, obwohl es regnet. = Es regnet. Trotzdem gehen wir raus.|trotzdem không mở câu phụ, mà nối hai câu chính.`}],
 l:{t:"Eine Party planen",d:`M: Du, Hanna, Emre wird am Samstag dreißig. Wollen wir eine Überraschungsparty machen?|Này Hanna, thứ Bảy Emre tròn ba mươi. Mình làm tiệc bất ngờ nhé?
 F: Super Idee! Aber wo? Meine Wohnung ist zu klein.|Ý hay! Nhưng ở đâu? Căn hộ của mình nhỏ quá.
 M: Wir können im Park grillen. Das Wetter soll gut werden.|Mình có thể nướng đồ ở công viên. Nghe nói thời tiết sẽ đẹp.

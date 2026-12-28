@@ -41,7 +41,7 @@ Jan hat die Küche selbst gebaut. Beim Umzug hat er sich am Rücken verletzt, ab
 Am 20. machen wir eine kleine Feier für alle Freunde. Kannst du kommen?|Ngày 20 bọn mình làm bữa tiệc nhỏ cho tất cả bạn bè. Bạn đến được không?
 Du kannst bei uns schlafen, wir haben jetzt ein Gästezimmer.|Bạn ngủ lại nhà mình được, giờ bọn mình có phòng cho khách.
 Bring bitte nichts mit, nur gute Laune! Und vielleicht deine Gitarre?|Đừng mang gì cả, chỉ cần tâm trạng vui! Và có thể mang đàn guitar nhé?
-Ruf mich bitte bis Sonntag an, damit ich planen kann.|Gọi cho mình trước Chủ nhật để mình sắp xếp nhé.
+Ruf mich bitte bis Sonntag an, damit ich planen kann.|Gọi cho mình chậm nhất Chủ nhật để mình sắp xếp nhé.
 Liebe Grüße, Steffi|Thân mến, Steffi`,
 q:`c|Warum hat Steffi lange nicht geschrieben?|Tại sao lâu rồi Steffi không viết?|Sie hatte viel zu tun.;Sie war krank.;Sie war im Urlaub.|Cô có nhiều việc.;Cô bị ốm.;Cô đi nghỉ.|weil bei uns so viel los war: có quá nhiều việc.
 c|Die neue Wohnung …|Căn hộ mới …|gefällt den Kindern.;liegt näher bei der Arbeit.;ist kleiner als die alte.|làm bọn trẻ thích.;gần chỗ làm hơn.;nhỏ hơn căn cũ.|Có vườn, bọn trẻ ở ngoài trời cả ngày. Đường đi làm lại xa hơn.

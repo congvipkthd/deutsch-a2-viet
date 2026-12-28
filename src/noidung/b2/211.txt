@@ -47,7 +47,7 @@ Tiểu từ thể hiện **thái độ** của người nói, thường không d
 c|Wie heißt du ___? (câu hỏi thân thiện)|denn;ja;eben|Trong câu hỏi dùng denn.|Bạn tên gì thế?
 c|Er meldet sich nicht. Er schläft ___. (phỏng đoán)|wohl;mal;denn|Phỏng đoán: wohl.|Anh ấy không trả lời. Chắc là đang ngủ.
 c|Das ist ___ eine Überraschung! (ngạc nhiên)|ja;denn;halt|Ngạc nhiên: ja.|Đúng là một bất ngờ!
-g|Kannst du mir ___ helfen? (đề nghị nhẹ nhàng)|mal|Lời đề nghị: mal.|Bạn giúp tôi một chút được không?
+g|Kannst du mir ___ helfen? (đề nghị nhẹ nhàng)|mal;bitte;bitte mal;mal bitte|Lời đề nghị: mal.|Bạn giúp tôi một chút được không?
 g|Du weißt ___, dass ich keinen Fisch mag. (nhắc nhở)|doch;ja|doch hoặc ja nhắc điều đã biết.|Bạn biết là tôi không thích cá mà.
 o|Đi cùng đi mà!|Komm doch mit!|doch đứng sau động từ, mit cuối câu.
 o|Chuyện là vậy thôi.|Das ist eben so.|eben đứng sau động từ.
@@ -62,7 +62,7 @@ Các tiền tố này lúc tách, lúc không tách, và **nghĩa khác nhau**.
 Không tách thì Partizip II **không có ge**: übersetzt, wiederholt, unterschrieben.
 Luôn không tách: **be, ge, er, ver, zer, ent, emp, miss**.
 > Sie hat den Roman ins Vietnamesische übersetzt. | Cô ấy đã dịch cuốn tiểu thuyết sang tiếng Việt.
-> Er ist mit einer Fremdsprache gut umgegangen. | Anh ấy đã xử lý tốt một ngoại ngữ.
+> Sie ist mit der Kritik gut umgegangen. | Cô ấy đã xử lý tốt lời phê bình.
 @q
 c|Ich habe die Vokabeln dreimal ___.|wiederholt;wiedergeholt;gewiederholt|Ôn lại: không tách nên không có ge.|Tôi đã ôn từ vựng ba lần.
 c|Sie ist vor zwei Jahren ___.|umgezogen;umzogen;geumzogen|umziehen tách được: um + ge + zogen.|Hai năm trước cô ấy đã chuyển nhà.

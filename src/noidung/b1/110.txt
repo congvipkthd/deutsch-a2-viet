@@ -47,7 +47,7 @@ Nhóm này gồm: người và vật giống đực tận cùng **e** (der Kolle
 @q
 c|Ich helfe dem ___.|Studenten;Student;Students|der Student thuộc n-Deklination: dem Studenten.|Tôi giúp cậu sinh viên.
 c|Der ___ wohnt im dritten Stock.|Junge;Jungen;Junges|Nominativ số ít không thêm n.|Cậu bé sống ở tầng ba.
-c|Das ist das Auto meines ___.|Nachbarn;Nachbars;Nachbar|Genitiv: meines Nachbarn.|Đó là xe của hàng xóm tôi.
+c|Das ist das Auto meines ___.|Nachbarn;Nachbarns;Nachbar|Genitiv: meines Nachbarn.|Đó là xe của hàng xóm tôi.
 g|Sprechen Sie bitte mit ___ Schulz. (Herr)|Herrn|mit + Dativ: Herrn.|Xin hãy nói chuyện với ông Schulz.
 g|Der Film handelt von einem jungen ___. (Polizist)|Polizisten|von + Dativ, từ đuôi ist: Polizisten.|Phim nói về một cảnh sát trẻ.
 g|Ich habe den ___ angerufen. (Kunde)|Kunden|Akkusativ: den Kunden.|Tôi đã gọi cho khách hàng.
@@ -112,7 +112,7 @@ In meiner Präsentation geht es um das Neujahrsfest.|Bài thuyết trình của 
 Ich habe gestern etwas Interessantes gelesen.|Hôm qua tôi đã đọc một điều thú vị.
 @sq
 Welches Fest ist in Ihrer Heimat am wichtigsten?|Am wichtigsten ist das Neujahrsfest Tet. Die ganze Familie kommt zusammen, und die Kinder bekommen Geld in roten Umschlägen. Man isst besondere Kuchen aus Reis.|Lễ nào quan trọng nhất ở quê bạn?|Quan trọng nhất là Tết. Cả gia đình sum họp, và trẻ em nhận tiền trong phong bì đỏ. Người ta ăn bánh chưng làm từ gạo.
-Welches Buch oder welchen Film können Sie empfehlen?|Ich empfehle den Film „Das Leben der Anderen“. Er spielt in der DDR und handelt von einem Polizisten, der einen Schriftsteller beobachtet. Der Film ist spannend und traurig.|Bạn có thể giới thiệu cuốn sách hoặc bộ phim nào?|Tôi giới thiệu phim „Das Leben der Anderen“ (Cuộc sống của những người khác). Phim diễn ra ở Đông Đức và kể về một cảnh sát theo dõi một nhà văn. Phim hồi hộp và buồn.
+Welches Buch oder welchen Film können Sie empfehlen?|Ich empfehle den Film „Das Leben der Anderen“. Er spielt in der DDR und handelt von einem Geheimpolizisten, der einen Schriftsteller beobachtet. Der Film ist spannend und traurig.|Bạn có thể giới thiệu cuốn sách hoặc bộ phim nào?|Tôi giới thiệu phim „Das Leben der Anderen“ (Cuộc sống của những người khác). Phim diễn ra ở Đông Đức và kể về một mật vụ theo dõi một nhà văn. Phim hồi hộp và buồn.
 Warum sollte man Geschichte lernen?|Wenn man die Vergangenheit kennt, versteht man die Gegenwart besser. Außerdem sollte man die Fehler von früher nicht wiederholen. Mein Großvater hat mir viel vom Krieg erzählt.|Vì sao nên học lịch sử?|Khi biết quá khứ, người ta hiểu hiện tại tốt hơn. Ngoài ra không nên lặp lại sai lầm ngày trước. Ông tôi đã kể cho tôi nhiều về chiến tranh.
 @wr Bạn đã đi xem hòa nhạc cuối tuần trước. Viết email cho bạn Felix (khoảng 80 từ).|Miêu tả buổi hòa nhạc;Nói điều bạn thích nhất và lý do;Đề nghị cùng đi một sự kiện|75|100
 Lieber Felix,|Felix thân mến,

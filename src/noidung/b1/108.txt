@@ -21,7 +21,7 @@ großzügig|hào phóng|Das ist ein großzügiges Geschenk.|Đó là một món 
 preiswert|giá phải chăng|Hier isst man gut und preiswert.|Ở đây ăn ngon và giá phải chăng.
 reklamieren|khiếu nại hàng|Sie hat die kaputte Lampe reklamiert.|Cô ấy đã khiếu nại cái đèn hỏng.
 zurückgeben|trả lại|Kann ich die Schuhe zurückgeben?|Tôi có thể trả lại giày không?
-überweisen|chuyển khoản|Bitte überweisen Sie den Betrag bis Montag.|Xin chuyển số tiền trước thứ Hai.
+überweisen|chuyển khoản|Bitte überweisen Sie den Betrag bis Montag.|Xin chuyển số tiền chậm nhất vào thứ Hai.
 sich leisten|đủ tiền mua|Ein neues Auto können wir uns nicht leisten.|Chúng tôi không đủ tiền mua xe mới.
 abheben|rút tiền|Ich hebe schnell Geld ab.|Tôi đi rút tiền nhanh.
 liefern|giao hàng|Wir liefern auch am Samstag.|Chúng tôi giao cả thứ Bảy.

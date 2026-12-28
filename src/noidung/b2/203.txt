@@ -40,9 +40,9 @@ delegieren|giao việc|Gute Chefs delegieren Aufgaben.|Sếp giỏi biết giao 
 : man | người ta | Man kann das ändern.
 **sein + zu**: nghĩa có thể hay phải tùy ngữ cảnh. Động từ tách có zu ở giữa: ab**zu**geben.
 > Das Problem lässt sich leicht lösen. | Vấn đề có thể giải quyết dễ dàng.
-> Das Formular ist bis Montag abzugeben. | Mẫu đơn phải nộp trước thứ Hai.
+> Das Formular ist bis Montag abzugeben. | Mẫu đơn phải nộp chậm nhất vào thứ Hai.
 @q
-c|Der Termin ___ sich leider nicht verschieben.|lässt;kann;wird|sich lassen + Infinitiv: có thể được.|Lịch hẹn tiếc là không dời được.
+c|Der Termin ___ sich leider nicht verschieben.|lässt;ist;hat|sich lassen + Infinitiv: có thể được.|Lịch hẹn tiếc là không dời được.
 c|Die Fragen sind schriftlich ___.|zu beantworten;beantworten;zu beantwortet|sein + zu + Infinitiv.|Các câu hỏi phải được trả lời bằng văn bản.
 c|Ihre Schrift ist kaum ___.|lesbar;lesen;gelesen|đuôi bar: có thể đọc được.|Chữ của cô ấy hầu như không đọc được.
 g|Diese Aufgabe ist allein nicht ___ schaffen.|zu|sein + zu + Infinitiv.|Nhiệm vụ này một mình không làm nổi.
@@ -50,7 +50,7 @@ g|Alte Geräte ___ sich oft reparieren. (lassen)|lassen|Geräte số nhiều: la
 g|Das Wasser kann man trinken. Es ist ___.|trinkbar|trinken + bar.|Nước này uống được.
 o|Vấn đề có thể giải quyết dễ dàng.|Das Problem lässt sich leicht lösen.|lässt sich ở giữa, lösen cuối câu.
 f|Das Fenster lässt nicht öffnen.|Das Fenster lässt sich nicht öffnen.|Thiếu sich: sich öffnen lassen.|Cửa sổ không mở được.
-f|Die Rechnung ist bis Freitag bezahlen.|Die Rechnung ist bis Freitag zu bezahlen.|sein cần zu trước động từ.|Hóa đơn phải được thanh toán trước thứ Sáu.
+f|Die Rechnung ist bis Freitag bezahlen.|Die Rechnung ist bis Freitag zu bezahlen.|sein cần zu trước động từ.|Hóa đơn phải được thanh toán chậm nhất vào thứ Sáu.
 @g Passiv Perfekt, Plusquamperfekt và Zustandspassiv
 : Thì | Cấu trúc | Ví dụ
 : Perfekt | ist + Partizip II + worden | Er ist entlassen worden.
@@ -107,7 +107,7 @@ c|Was kritisiert Frau Mohn an solchen Modellen?|Es gibt versteckte Machtverhält
 t|Die Firma findet nur schwer neue Mitarbeiter.|F|auf eine freie Stelle kommen achtzig Bewerbungen.|Công ty khó tìm nhân viên mới.
 @s Thảo luận: „Mọi nhân viên có nên biết lương của nhau không?“ Nêu lập luận, đáp lại ý kiến phản đối và kết luận.
 Dieses Problem lässt sich nicht so einfach lösen.|Vấn đề này không dễ giải quyết như vậy.
-Die Unterlagen sind bis Freitag einzureichen.|Hồ sơ phải nộp trước thứ Sáu.
+Die Unterlagen sind bis Freitag einzureichen.|Hồ sơ phải nộp chậm nhất vào thứ Sáu.
 Ihr Argument leuchtet mir ein, trotzdem sehe ich ein Risiko.|Lập luận của anh chị hợp lý, dù vậy tôi thấy có rủi ro.
 Lassen Sie uns einen Kompromiss finden.|Chúng ta hãy tìm một thỏa hiệp.
 @sq

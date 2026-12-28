@@ -50,7 +50,7 @@ g|Ihr ___ euch mehr bewegen. (sollen)|solltet|ihr solltet.|Các bạn nên vận
 g|Sie ___ einen Yogakurs machen. (können, Sie)|könnten|Gợi ý lịch sự: Sie könnten.|Ông có thể học một khóa yoga.
 g|An seiner Stelle würde ich auf Zucker ___. (verzichten)|verzichten|Infinitiv ở cuối câu.|Nếu là anh ấy, tôi sẽ kiêng đường.
 o|Nếu là bạn, tôi sẽ đi bác sĩ.|An deiner Stelle würde ich zum Arzt gehen.|Sau An deiner Stelle là würde rồi đến ich.
-f|An deiner Stelle ich würde mehr schlafen.|An deiner Stelle würde ich mehr schlafen.|Động từ đứng vị trí 2, trước ich.|Nếu là bạn, tôi sẽ ngủ nhiều hơn.
+f|An deiner Stelle ich würde mehr schlafen.|An deiner Stelle würde ich mehr schlafen. = Ich würde an deiner Stelle mehr schlafen.|Động từ đứng vị trí 2, trước ich.|Nếu là bạn, tôi sẽ ngủ nhiều hơn.
 f|Du solltest zum Arzt zu gehen.|Du solltest zum Arzt gehen.|Sau sollte không có zu.|Bạn nên đi bác sĩ.
 @g Động từ phản thân với Dativ
 Khi câu đã có tân ngữ **Akkusativ**, đại từ phản thân đứng ở **Dativ**.

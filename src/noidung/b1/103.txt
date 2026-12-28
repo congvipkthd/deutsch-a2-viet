@@ -70,7 +70,7 @@ g|Wir suchen sowohl Köche ___ auch Kellner.|als|sowohl … als auch.|Chúng tô
 o|Anh ấy không có thời gian cũng không có tiền.|Er hat weder Zeit noch Geld.|weder đứng trước phần thứ nhất, noch trước phần thứ hai.
 o|Cô ấy nói được cả tiếng Đức lẫn tiếng Anh.|Sie spricht sowohl Deutsch als auch Englisch.|sowohl … als auch nối hai phần ngang nhau.
 f|Ich habe weder keine Zeit noch Lust.|Ich habe weder Zeit noch Lust.|weder đã là phủ định nên bỏ keine.|Tôi không có thời gian cũng không có hứng.
-f|Entweder kommst du heute und morgen.|Entweder kommst du heute oder morgen.|entweder luôn đi với oder.|Hoặc hôm nay hoặc ngày mai bạn đến.
+f|Entweder kommst du heute und morgen.|Entweder kommst du heute oder morgen. = Du kommst entweder heute oder morgen.|entweder luôn đi với oder.|Hoặc hôm nay hoặc ngày mai bạn đến.
 @l Im Vorstellungsgespräch
 F: Herr Tran, Sie haben sich um die Stelle als Lagerleiter beworben. Erzählen Sie bitte kurz von sich.|Anh Trần, anh đã nộp đơn vào vị trí trưởng kho. Xin anh kể ngắn gọn về mình.
 M: Gern. Ich habe eine Ausbildung zum Fachlageristen gemacht und arbeite seit fünf Jahren bei einer Möbelfirma.|Vâng. Tôi đã học nghề quản lý kho và làm ở một công ty nội thất năm năm nay.
@@ -82,7 +82,7 @@ F: Und eine Schwäche?|Còn điểm yếu?
 M: Ich kann schlecht Nein sagen. Daran arbeite ich gerade.|Tôi khó nói lời từ chối. Tôi đang rèn luyện điều đó.
 F: Bei uns gibt es Schichtarbeit, entweder früh oder spät. Ist das ein Problem?|Chỗ chúng tôi làm theo ca, hoặc ca sớm hoặc ca muộn. Có vấn đề gì không?
 M: Nein, aber freitags muss ich um 17 Uhr meine Tochter abholen.|Không ạ, nhưng thứ Sáu tôi phải đón con gái lúc 17 giờ.
-F: Dafür finden wir eine Lösung. Der Vertrag ist zuerst auf ein Jahr befristet. Wir melden uns bis Mittwoch.|Chúng tôi sẽ tìm giải pháp. Hợp đồng lúc đầu có thời hạn một năm. Chúng tôi sẽ báo trước thứ Tư.
+F: Dafür finden wir eine Lösung. Der Vertrag ist zuerst auf ein Jahr befristet. Wir melden uns bis Mittwoch.|Chúng tôi sẽ tìm giải pháp. Hợp đồng lúc đầu có thời hạn một năm. Chậm nhất thứ Tư chúng tôi sẽ báo.
 @q
 c|Warum sucht Herr Tran eine neue Arbeit?|Seine Firma zieht ins Ausland.;Er verdient zu wenig.;Er hat Streit mit dem Chef.|Die Firma zieht nach Polen um.|Vì sao anh Trần tìm việc mới?|Công ty anh chuyển ra nước ngoài.;Anh kiếm quá ít.;Anh cãi nhau với sếp.
 t|Herr Tran hat noch keine Erfahrung im Lager.|F|Anh đã học nghề kho và làm năm năm.|Anh Trần chưa có kinh nghiệm làm kho.

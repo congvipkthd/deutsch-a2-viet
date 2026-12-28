@@ -70,7 +70,7 @@ c|Gestern ___ zwei Artikel veröffentlicht.|wurden;wurde;werden|zwei Artikel là
 g|Die Sendung ___ letztes Jahr beendet. (werden, Präteritum)|wurde|die Sendung số ít: wurde.|Chương trình đã bị dừng năm ngoái.
 g|Diese Bilder dürfen nicht geteilt ___.|werden|dürfen + Partizip II + werden.|Những hình này không được chia sẻ.
 o|Dữ liệu phải được bảo vệ.|Die Daten müssen geschützt werden.|geschützt werden đứng cuối câu.
-o|Bộ phim được quay ở Berlin năm 2020.|Der Film wurde 2020 in Berlin gedreht.|wurde vị trí 2, gedreht cuối câu.
+o|Bộ phim được quay ở Berlin năm 2020.|Der Film wurde 2020 in Berlin gedreht. = Der Film wurde in Berlin 2020 gedreht.|wurde vị trí 2, gedreht cuối câu.
 f|Das Problem kann gelöst sein werden.|Das Problem kann gelöst werden.|Chỉ cần Partizip II + werden.|Vấn đề có thể được giải quyết.
 f|Das Haus würde 1950 gebaut.|Das Haus wurde 1950 gebaut.|Quá khứ là wurde, không có dấu.|Ngôi nhà được xây năm 1950.
 @l Ein Interview im Radio

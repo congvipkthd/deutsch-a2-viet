@@ -18,7 +18,7 @@ der Fußabdruck, "-e|dấu chân|Mein ökologischer Fußabdruck ist zu groß.|D�
 die Abgase (Pl.)|khí xả|Abgase belasten die Stadtluft.|Khí xả làm ô nhiễm không khí thành phố.
 die Dürre, -n|hạn hán|Die Dürre zerstörte die Ernte.|Hạn hán phá hủy mùa màng.
 die Ernte, -n|mùa màng, vụ thu hoạch|Die Ernte fiel dieses Jahr schlecht aus.|Vụ thu hoạch năm nay kém.
-klimaneutral|trung hòa khí hậu|Die Stadt will bis 2035 klimaneutral sein.|Thành phố muốn trung hòa khí hậu trước năm 2035.
+klimaneutral|trung hòa khí hậu|Die Stadt will bis 2035 klimaneutral sein.|Thành phố muốn đạt trung hòa khí hậu chậm nhất năm 2035.
 ökologisch|thuộc sinh thái|Ökologische Landwirtschaft braucht mehr Fläche.|Nông nghiệp sinh thái cần nhiều đất hơn.
 wirksam|có hiệu lực, hiệu quả|Welche Lösung ist wirklich wirksam?|Giải pháp nào thật sự hiệu quả?
 knapp|khan hiếm, sít sao|Trinkwasser wird im Sommer knapp.|Nước uống khan hiếm vào mùa hè.
@@ -63,7 +63,7 @@ f|Er half der weinende Frau.|Er half der weinenden Frau.|Dativ sau helfen: der w
 c|Es regnete monatelang nicht, ___ fiel die Ernte schlecht aus.|folglich;sofern;hingegen|Hệ quả, sau đó là động từ: folglich.|Nhiều tháng không mưa, do đó mùa màng thất bát.
 c|Du darfst mitkommen, ___ du pünktlich bist.|sofern;somit;dagegen|Điều kiện, động từ cuối câu: sofern.|Bạn được đi cùng, miễn là đúng giờ.
 c|Ich nehme das Rad, ___, es schneit.|es sei denn;sofern;folglich|Ngoại lệ: es sei denn.|Tôi đi xe đạp, trừ khi trời có tuyết.
-g|Die Kosten steigen, ___ müssen wir sparen. (do đó)|somit;folglich;infolgedessen;daher;deshalb|Trạng từ chỉ hệ quả đứng trước động từ.|Chi phí tăng, do đó chúng ta phải tiết kiệm.
+g|Die Kosten steigen, ___ müssen wir sparen. (do đó)|somit;folglich;infolgedessen;daher;deshalb;also;deswegen;darum;demnach|Trạng từ chỉ hệ quả đứng trước động từ.|Chi phí tăng, do đó chúng ta phải tiết kiệm.
 g|Im Süden scheint die Sonne, im Norden ___ regnet es. (ngược lại)|hingegen;dagegen|hingegen hoặc dagegen nêu sự đối lập.|Miền nam nắng, còn miền bắc thì mưa.
 o|Điện đắt lên, do đó người ta tiết kiệm.|Der Strom wird teurer, folglich sparen die Leute.|Sau folglich là động từ sparen.
 o|Chúng tôi đi xe đạp, trừ khi trời mưa.|Wir fahren Rad, es sei denn, es regnet.|Sau es sei denn là câu chính.

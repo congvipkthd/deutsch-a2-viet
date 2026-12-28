@@ -93,12 +93,12 @@ M: Meistens ich. Sie sagt, im Beruf kocht sie schon genug.|Thường là tôi. C
 c|Wer hat Jan zum Kochkurs angemeldet?|ein Freund;seine Frau;er selbst|Ein Freund hatte mich zu einem Kochkurs angemeldet.|Ai đã đăng ký khóa nấu ăn cho Jan?|một người bạn;vợ anh ấy;chính anh ấy
 t|Jan hatte vor dem Kurs seine Arbeit verloren.|R|Ich hatte damals gerade meine Arbeit verloren.|Trước khóa học Jan đã mất việc.
 c|Was war Jans Frau in dem Kurs?|die Lehrerin;eine Teilnehmerin;die Köchin im Restaurant|Sie war die Lehrerin!|Vợ Jan làm gì trong khóa học?|giáo viên;một học viên;đầu bếp của nhà hàng
-t|Beim ersten Treffen hat Jan für sie gekocht.|F|Họ đi nhà hàng Ý, Jan không nấu.|Ở buổi hẹn đầu tiên Jan đã nấu ăn cho cô ấy.
+t|Beim ersten Essen zu zweit hat Jan gekocht.|F|Họ đi nhà hàng Ý, Jan không nấu.|Trong bữa ăn đầu tiên của hai người, Jan đã nấu.
 c|Warum kocht Jan heute meistens?|Seine Frau kocht schon bei der Arbeit.;Er kocht besser als sie.;Sie kocht nicht gern.|im Beruf kocht sie schon genug.|Vì sao bây giờ Jan thường nấu ăn?|Vợ anh đã nấu ở chỗ làm rồi.;Anh nấu ngon hơn cô ấy.;Cô ấy không thích nấu ăn.
 @r Drei Generationen unter einem Dach
 Familie Brandt lebt anders als die meisten Familien in Deutschland.|Gia đình Brandt sống khác với đa số gia đình ở Đức.
 In ihrem Haus bei Kassel wohnen drei Generationen: die Großeltern, die Eltern und zwei Kinder.|Trong ngôi nhà gần Kassel của họ có ba thế hệ: ông bà, bố mẹ và hai đứa con.
-„Nachdem mein Vater einen Unfall gehabt hatte, konnte er nicht mehr allein leben“, erzählt Sabine Brandt.|„Sau khi bị tai nạn, bố tôi không thể sống một mình nữa“, Sabine Brandt kể.
+„Nachdem mein Vater einen Unfall gehabt hatte, brauchte er jeden Tag Hilfe“, erzählt Sabine Brandt.|„Sau khi bị tai nạn, ngày nào bố tôi cũng cần giúp đỡ“, Sabine Brandt kể.
 Deshalb haben sie und ihr Mann vor sechs Jahren das alte Haus der Großeltern umgebaut.|Vì vậy sáu năm trước chị và chồng đã sửa lại ngôi nhà cũ của ông bà.
 Heute hat jede Generation eine eigene Wohnung, aber der Garten und die große Küche gehören allen.|Ngày nay mỗi thế hệ có căn hộ riêng, nhưng khu vườn và căn bếp lớn là của chung.
 Die Vorteile sind klar: Die Großeltern holen die Kinder von der Schule ab, und Sabine kann wieder ganztags arbeiten.|Lợi ích rất rõ: ông bà đón cháu ở trường, và Sabine lại có thể làm việc cả ngày.
@@ -108,7 +108,7 @@ Natürlich gibt es auch Konflikte.|Tất nhiên cũng có xung đột.
 Einmal im Monat setzen sich deshalb alle zusammen und sprechen offen über Probleme.|Vì vậy mỗi tháng một lần cả nhà ngồi lại và nói thẳng về các vấn đề.
 Der zwölfjährige Leo ist zufrieden: „Wenn Mama schimpft, gehe ich einfach zu Oma.“|Leo mười hai tuổi thì hài lòng: „Khi mẹ mắng, cháu chỉ việc sang chỗ bà.“
 @q
-c|Warum hat die Familie das Haus umgebaut?|Der Großvater brauchte Hilfe.;Die Kinder wollten einen Garten.;Das Haus war zu teuer.|Sau tai nạn ông không thể sống một mình.|Vì sao gia đình sửa lại nhà?|Ông cần được giúp đỡ.;Bọn trẻ muốn có vườn.;Ngôi nhà quá đắt.
+c|Warum hat die Familie das Haus umgebaut?|Der Großvater brauchte Hilfe.;Die Kinder wollten einen Garten.;Das Haus war zu teuer.|Sau tai nạn ngày nào ông cũng cần giúp đỡ.|Vì sao gia đình sửa lại nhà?|Ông cần được giúp đỡ.;Bọn trẻ muốn có vườn.;Ngôi nhà quá đắt.
 t|Alle Generationen benutzen die große Küche.|R|die große Küche gehören allen.|Mọi thế hệ đều dùng căn bếp lớn.
 c|Was machen die Großeltern?|Sie holen die Kinder ab.;Sie kaufen für alle ein.;Sie arbeiten im Garten.|Die Großeltern holen die Kinder von der Schule ab.|Ông bà làm gì?|Họ đón bọn trẻ.;Họ đi mua đồ cho cả nhà.;Họ làm vườn.
 t|In der Familie gibt es nie Streit.|F|Natürlich gibt es auch Konflikte.|Trong gia đình không bao giờ có cãi vã.

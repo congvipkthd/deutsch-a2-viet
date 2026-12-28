@@ -89,14 +89,14 @@ c|Was erwartet Herr Osei?|Bald haben alle Heime solche Geräte.;Die Geräte werd
 c|Wovor hat Frau Brandt Angst?|dass Arbeitsplätze verloren gehen;dass der Roboter kaputtgeht;dass die Bewohner zu viel trinken|dass man am Ende Stellen streicht.|Chị Brandt sợ điều gì?|mất chỗ làm;rô-bốt hỏng;các cụ uống quá nhiều
 t|Herr Osei findet klare Regeln wichtig.|R|Deshalb brauchen wir klare Regeln.|Anh Osei thấy quy định rõ ràng là quan trọng.
 @r So wohnen wir im Jahr 2050
-Wie wird unser Alltag in 25 Jahren aussehen? Ein Team der Universität Aachen hat dazu 2000 Menschen und zwanzig Experten befragt.|Cuộc sống hằng ngày của chúng ta 25 năm nữa sẽ ra sao? Một nhóm của Đại học Aachen đã hỏi 2000 người và hai mươi chuyên gia.
+Wie wird unser Alltag in 25 Jahren aussehen? Ein Forschungsteam hat dazu 2000 Menschen und zwanzig Experten befragt.|Cuộc sống hằng ngày của chúng ta 25 năm nữa sẽ ra sao? Một nhóm nghiên cứu đã hỏi 2000 người và hai mươi chuyên gia.
 Die Experten sind sich einig, dass Wohnungen kleiner werden. Dafür wird es in den Häusern mehr gemeinsame Räume geben, zum Beispiel Küchen, Werkstätten und Gärten auf dem Dach.|Các chuyên gia đồng ý rằng căn hộ sẽ nhỏ hơn. Bù lại trong các tòa nhà sẽ có nhiều phòng chung hơn, ví dụ bếp, xưởng và vườn trên mái.
 Heizung, Licht und Waschmaschine werden sich automatisch einschalten, wenn der Strom billig ist.|Lò sưởi, đèn và máy giặt sẽ tự bật khi giá điện rẻ.
 Viele Befragte finden das praktisch. Fast die Hälfte hat jedoch Angst, dass zu viele Daten gesammelt werden.|Nhiều người được hỏi thấy tiện. Tuy nhiên gần một nửa sợ quá nhiều dữ liệu bị thu thập.
 Überraschend ist ein anderes Ergebnis: Auf die Frage, was sie sich am meisten wünschen, nannten nur wenige moderne Technik.|Một kết quả khác gây bất ngờ: khi được hỏi mong muốn điều gì nhất, chỉ ít người nêu công nghệ hiện đại.
 Auf Platz eins standen nette Nachbarn, auf Platz zwei ein Park in der Nähe.|Đứng đầu là hàng xóm tốt, thứ hai là một công viên gần nhà.
 „Die Technik wird sich ändern, die Menschen nicht so sehr“, sagt Projektleiterin Ines Falk.|„Công nghệ sẽ thay đổi, con người thì không nhiều lắm“, trưởng dự án Ines Falk nói.
-Die Universität baut jetzt ein Testhaus, in dem ab Herbst zwölf Familien wohnen werden.|Trường đại học đang xây một ngôi nhà thử nghiệm, từ mùa thu mười hai gia đình sẽ sống ở đó.
+Das Team baut jetzt ein Testhaus, in dem ab Herbst zwölf Familien wohnen werden.|Nhóm nghiên cứu đang xây một ngôi nhà thử nghiệm, từ mùa thu mười hai gia đình sẽ sống ở đó.
 @q
 c|Wie werden die Wohnungen laut Experten?|kleiner als heute;größer als heute;genauso wie heute|dass Wohnungen kleiner werden.|Theo chuyên gia các căn hộ sẽ thế nào?|nhỏ hơn bây giờ;lớn hơn bây giờ;y như bây giờ
 t|Geräte sollen sich selbst einschalten, wenn der Strom wenig kostet.|R|automatisch einschalten, wenn der Strom billig ist.|Thiết bị sẽ tự bật khi điện rẻ.
@@ -117,4 +117,4 @@ Ich glaube nicht, dass Bücher aus Papier bald verschwinden werden.|Tôi không 
 Einerseits sind digitale Bücher sehr praktisch, besonders auf Reisen. Man kann hundert Romane in einem kleinen Gerät mitnehmen.|Một mặt sách điện tử rất tiện, nhất là khi đi du lịch. Có thể mang trăm cuốn tiểu thuyết trong một thiết bị nhỏ.
 Andererseits mögen viele Menschen das Gefühl von echtem Papier, und Kinderbücher mit Bildern sind gedruckt einfach schöner.|Mặt khác nhiều người thích cảm giác giấy thật, và sách tranh thiếu nhi in ra đơn giản là đẹp hơn.
 Ich selbst lese unterwegs auf dem Handy, aber abends im Bett nehme ich lieber ein richtiges Buch. So werden meine Augen nicht müde.|Bản thân tôi đọc trên điện thoại khi đi đường, nhưng buổi tối trên giường tôi thích sách thật hơn. Như vậy mắt tôi không mỏi.
-Vermutlich werden also beide Formen noch lange nebeneinander bleiben.|Có lẽ cả hai hình thức sẽ cùng tồn tại.
+Vermutlich werden also beide Formen noch lange nebeneinander bleiben.|Vì vậy có lẽ cả hai hình thức sẽ còn song song tồn tại lâu dài.

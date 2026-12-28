@@ -11,7 +11,7 @@ function q(l,next){const p=l.split('|'),[t]=p;
  const v=next();
  if(t=='c'){const o=p[2].split(';');const[a,b]=v.split('|');if(b&&b.split(';').length!=o.length)E('opt',l,v);if(o.length!=3)E('n',l);return{t,q:p[1],o,vi:a,ov:b?b.split(';'):null,w:p[3]}}
  if(t=='g')return{t,q:p[1],a:p[2].split(';'),vi:v,w:p[3]};
- if(t=='f')return{t,q:p[1],a:[p[2]],vi:v,w:p[3]};
+ if(t=='f')return{t,q:p[1],a:p[2].split(' = '),vi:v,w:p[3]};
  if(t=='t'){if(!/^[RF]$/.test(p[2]))E('tf',l);return{t,q:p[1],a:p[2],vi:v,w:p[3]}}
  E('type',l)}
 const units=U.map(u=>{let i=0;const nx=()=>{const v=tr[u.id][i++];if(v===undefined)E('no tr',u.id,i);return v||''};
@@ -35,7 +35,7 @@ function q2(l){const p=l.split('|'),t=p[0],bad=()=>E('q2',l),n=p.length;if(p.som
  if(t=='c'){const o=p[2].split(';'),ov=p[5]?p[5].split(';'):null;if(n<5||n>6||o.length!=3||new Set(o).size!=3||(ov&&ov.length!=3))bad();return{t,q:p[1],o,vi:p[4],ov,w:p[3]}}
  if(t=='o'){if(n!=4)bad();return{t,vi:p[1],a:p[2].split(' = '),w:p[3]}}
  if(n!=5)bad();if(t=='g')return{t,q:p[1],a:p[2].split(';'),vi:p[4],w:p[3]};
- if(t=='f'){if(p[1]==p[2])bad();return{t,q:p[1],a:[p[2]],vi:p[4],w:p[3]}}
+ if(t=='f'){if(p[1]==p[2])bad();return{t,q:p[1],a:p[2].split(' = '),vi:p[4],w:p[3]}}
  if(t=='t'){if(!/^[RF]$/.test(p[2]))bad();return{t,q:p[1],a:p[2],vi:p[4],w:p[3]}}bad()}
 function unit2(txt,lv,f){const [h,...r]=txt.trim().split('\n'),[id,de,vi,can]=h.slice(1).split('|'),S=[];if(!can||f!=id+'.txt')E('head',f);
  for(const l of r){if(l[0]=='@'){const i=l.indexOf(' ');S.push({k:i<0?l.slice(1):l.slice(1,i),t:i<0?'':l.slice(i+1),x:[]})}else S[S.length-1].x.push(l)}

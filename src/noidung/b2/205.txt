@@ -60,10 +60,10 @@ Phỏng đoán về quá khứ: **Partizip II + haben hoặc sein**: Er muss es 
 > Der Zug dürfte bald ankommen. | Tàu có lẽ sắp đến.
 @q
 c|Er hat hohes Fieber. Er ___ krank sein.|muss;dürfte nicht;soll nicht|Có bằng chứng rõ: muss.|Anh ấy sốt cao. Hẳn là anh ấy bị ốm.
-c|Das ___ nicht wahr sein! Ich habe sie gerade gesehen.|kann;muss;dürfte|Loại trừ: kann nicht.|Không thể là thật! Tôi vừa gặp cô ấy.
+c|Das ___ nicht wahr sein! Ich habe sie gerade gesehen.|kann;muss;will|Loại trừ: kann nicht.|Không thể là thật! Tôi vừa gặp cô ấy.
 c|Das Medikament ___ in etwa einer Stunde wirken. (rất có thể)|dürfte;will;mag nicht|Khả năng cao: dürfte.|Thuốc có lẽ sẽ có tác dụng sau khoảng một giờ.
 g|Sie muss den Termin vergessen ___.|haben|vergessen đi với haben.|Hẳn là cô ấy đã quên lịch hẹn.
-g|Es ___ sein, dass er schläft. (có thể)|kann;könnte|kann hoặc könnte: có thể.|Có thể là anh ấy đang ngủ.
+g|Es ___ sein, dass er schläft. (có thể)|kann;könnte;mag|kann hoặc könnte: có thể.|Có thể là anh ấy đang ngủ.
 o|Tàu có lẽ sắp đến.|Der Zug dürfte bald ankommen.|dürfte ở vị trí 2, ankommen cuối câu.
 o|Đèn sáng, hẳn là cô ấy ở nhà.|Das Licht brennt, sie muss zu Hause sein.|sein đứng cuối câu.
 f|Er muss schon gegangen haben.|Er muss schon gegangen sein.|gehen đi với sein.|Hẳn là anh ấy đã đi rồi.
@@ -76,7 +76,7 @@ F: Viele glauben, ein langer Urlaub löse das Problem. Untersuchungen zeigen jed
 F: Wirkungsvoller sind kleine Pausen, und zwar bevor man müde wird. Fünf Minuten pro Stunde genügen.|Hiệu quả hơn là những lần nghỉ nhỏ, và phải trước khi thấy mệt. Mỗi giờ năm phút là đủ.
 F: Allerdings zählt nicht jede Pause. Wer in dieser Zeit private Nachrichten beantwortet, gönnt dem Gehirn keine Ruhe. Schauen Sie lieber aus dem Fenster oder gehen Sie ein paar Schritte.|Tuy nhiên không phải lần nghỉ nào cũng tính. Ai trả lời tin nhắn riêng lúc đó thì không cho não nghỉ. Hãy nhìn ra cửa sổ hoặc đi vài bước.
 F: Auch die Betriebe sind gefragt. Solange Vorgesetzte selbst durcharbeiten, traut sich niemand, aufzustehen.|Các công ty cũng phải góp sức. Chừng nào sếp còn làm không nghỉ thì chẳng ai dám đứng dậy.
-F: Mein Patient arbeitet übrigens wieder, vier Tage die Woche. Er sagt, er habe früher anhalten sollen. Lassen Sie es nicht so weit kommen.|Bệnh nhân của tôi giờ đã đi làm lại, bốn ngày một tuần. Anh nói đáng lẽ phải dừng sớm hơn. Đừng để đến mức đó.
+F: Mein Patient arbeitet übrigens wieder, vier Tage die Woche. Er sagt, er hätte früher anhalten sollen. Lassen Sie es nicht so weit kommen.|Bệnh nhân của tôi giờ đã đi làm lại, bốn ngày một tuần. Anh nói đáng lẽ phải dừng sớm hơn. Đừng để đến mức đó.
 @q
 c|Welche Warnzeichen hatte der Patient?|Er schlief schlecht und war vergesslich.;Er hatte starke Schmerzen.;Er trieb keinen Sport mehr.|Er schlief schlecht, vergaß Termine.|Bệnh nhân có dấu hiệu cảnh báo nào?|Anh ngủ kém và hay quên.;Anh đau dữ dội.;Anh không chơi thể thao nữa.
 t|Ein langer Urlaub wirkt laut Vortrag mehrere Monate.|F|nach zwei bis drei Wochen verschwunden.|Theo bài nói, kỳ nghỉ dài có tác dụng nhiều tháng.

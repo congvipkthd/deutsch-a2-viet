@@ -37,7 +37,7 @@ Báo chí dùng **Konjunktiv I** để thuật lại lời người khác mà kh
 : | sein | haben | kommen
 : er, sie | sei | habe | komme
 : sie (số nhiều) | seien | hätten | kämen
-: Quá khứ | sei gekommen | habe gesagt | 
+: Quá khứ | sei gewesen | habe gehabt | sei gekommen
 Khi Konjunktiv I giống Präsens (sie haben, sie kommen) thì dùng **Konjunktiv II**.
 > Der Sprecher sagt, die Lage sei ernst. | Người phát ngôn nói tình hình nghiêm trọng.
 > Sie erklärte, sie habe nichts gewusst. | Bà ấy giải thích rằng mình không biết gì.
@@ -61,7 +61,7 @@ Chuyện đã xảy ra: **Partizip II + haben hoặc sein** ở cuối câu.
 > Der Sänger soll schwer krank sein. | Nghe nói ca sĩ bị bệnh nặng.
 > Sie will davon nichts gewusst haben. | Cô ấy nói là mình không biết gì về việc đó.
 @q
-c|Ich habe gehört, der Film ___ sehr gut sein.|soll;will;muss|Tin nghe được: soll.|Tôi nghe nói bộ phim rất hay.
+c|Ich habe gehört, der Film ___ sehr gut sein.|soll;will;darf|Tin nghe được: soll.|Tôi nghe nói bộ phim rất hay.
 c|Er ___ das Buch selbst geschrieben haben, aber niemand glaubt ihm.|will;soll;darf|Tự nhận mà bị nghi ngờ: will.|Anh ta nhận là tự viết sách, nhưng không ai tin.
 c|Die Firma soll 200 Leute ___ haben.|entlassen;entließ;zu entlassen|Quá khứ: Partizip II + haben.|Nghe nói công ty đã cho 200 người nghỉ việc.
 g|Die Diebe ___ nach Spanien geflohen sein. (nghe nói)|sollen|Số nhiều: sollen.|Nghe nói bọn trộm đã trốn sang Tây Ban Nha.

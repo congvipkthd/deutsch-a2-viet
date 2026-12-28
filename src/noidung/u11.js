@@ -60,7 +60,7 @@ g|Er fragt, ___ wir morgen Zeit haben. (có … không)|ob|Có hay không: ob.
 o|Bạn có biết nhà ga ở đâu không? (lịch sự)|Wissen Sie, wo der Bahnhof ist?|ist ở cuối câu.
 o|Bạn có thể nói chậm hơn không? (lịch sự)|Könnten Sie bitte langsamer sprechen? = Könnten Sie langsamer sprechen bitte?|Könnten Sie + nguyên mẫu ở cuối.
 f|Ich weiß nicht, wo wohnt er.|Ich weiß nicht, wo er wohnt.|Trong câu gián tiếp động từ ở cuối.
-f|Weißt du, dass der Film gut ist oder nicht?|Weißt du, ob der Film gut ist?|Liệu có … không: ob, không phải dass.`},
+f|Weißt du, dass der Film gut ist oder nicht?|Weißt du, ob der Film gut ist? = Weißt du, ob der Film gut ist oder nicht?|Liệu có … không: ob, không phải dass.`},
 {t:"Động từ đi kèm giới từ",x:`Học động từ cùng giới từ và cách:
 : Động từ | Nghĩa
 : warten auf + Akk | đợi

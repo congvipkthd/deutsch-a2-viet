@@ -71,7 +71,7 @@ c|Hast du Lust, uns ___?|zu besuchen;besuchen;besuchst|Lust haben + zu + Infinit
 g|Vergiss nicht, die Hausverwaltung ___. (anrufen)|anzurufen|Động từ tách: zu ở giữa: anzurufen.|Đừng quên gọi cho ban quản lý nhà.
 g|Sie brauchen heute nicht ___ arbeiten.|zu|nicht brauchen + zu.|Hôm nay bạn không cần làm việc.
 o|Tôi cố gắng giữ yên lặng.|Ich versuche, leise zu sein.|zu sein đứng cuối câu.
-o|Cấm chơi bóng trong sân.|Es ist verboten, im Hof Fußball zu spielen.|Es ist verboten + zu + Infinitiv ở cuối.
+o|Cấm chơi bóng trong sân.|Es ist verboten, im Hof Fußball zu spielen. = Es ist verboten, Fußball im Hof zu spielen.|Es ist verboten + zu + Infinitiv ở cuối.
 f|Ich habe keine Zeit, die Wohnung putzen.|Ich habe keine Zeit, die Wohnung zu putzen.|Sau keine Zeit haben cần zu.|Tôi không có thời gian lau dọn căn hộ.
 f|Du musst den Müll zu trennen.|Du musst den Müll trennen.|Sau müssen không có zu.|Bạn phải phân loại rác.
 @l Wasser an der Decke

@@ -77,7 +77,7 @@ g|Ich ___ (müssen) gestern lange arbeiten.|musste|müssen – musste.
 g|___ (sein) du am Wochenende zu Hause?|Warst|du warst.
 g|Meine Eltern ___ (wollen) nicht umziehen.|wollten|sie wollten.
 o|Hồi nhỏ tôi không biết bơi.|Als Kind konnte ich nicht schwimmen.|konnte ở vị trí 2, nguyên mẫu cuối câu.
-f|Gestern ich war müde.|Gestern war ich müde.|Động từ ở vị trí 2.
+f|Gestern ich war müde.|Gestern war ich müde. = Ich war gestern müde.|Động từ ở vị trí 2.
 f|Er musst gestern arbeiten.|Er musste gestern arbeiten.|Präteritum của er: musste.`}],
 l:{t:"Zu spät zur Arbeit",d:`F: Guten Morgen, Herr Pham. Es ist schon halb zehn!|Chào anh Phạm. Đã chín rưỡi rồi đấy!
 M: Entschuldigung, Frau Keller. Heute Morgen ist alles schiefgegangen.|Xin lỗi chị Keller. Sáng nay mọi thứ hỏng hết.

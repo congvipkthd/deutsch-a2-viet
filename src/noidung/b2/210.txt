@@ -68,7 +68,7 @@ g|___ Patientin wurde sofort geholfen. (die, Dativ)|Der|helfen + Dativ: der Pati
 o|Người ta tranh luận nhiều.|Es wird viel diskutiert.|es đứng ở vị trí 1, diskutiert cuối câu.
 o|Các gia đình cần được giúp đỡ.|Den Familien muss geholfen werden.|Dativ số nhiều: den Familien.
 f|Die Kinder werden geholfen.|Den Kindern wird geholfen.|helfen giữ Dativ và động từ ở số ít: wird.|Bọn trẻ được giúp đỡ.
-f|Der Baum wurde von den Blitz getroffen.|Der Baum wurde vom Blitz getroffen.|von + Dativ: von dem = vom.|Cái cây bị sét đánh.
+f|Der Baum wurde von den Blitz getroffen.|Der Baum wurde vom Blitz getroffen. = Der Baum wurde von dem Blitz getroffen.|von + Dativ: von dem = vom.|Cái cây bị sét đánh.
 @l Diskussion: Wählen ab sechzehn
 N: Sollen Jugendliche schon mit sechzehn an allen Wahlen teilnehmen dürfen? Bei mir sind die Schülersprecherin Lena Roth und der Politologe Erik Sommer.|Thanh thiếu niên mười sáu tuổi có nên được tham gia mọi cuộc bầu cử không? Cùng tôi có đại diện học sinh Lena Roth và nhà chính trị học Erik Sommer.
 F: Unbedingt. Wir müssen mit den Entscheidungen von heute am längsten leben. Außerdem dürfen wir arbeiten und Steuern zahlen, aber nicht mitbestimmen.|Nhất định rồi. Chúng em phải sống lâu nhất với những quyết định hôm nay. Ngoài ra chúng em được đi làm, đóng thuế nhưng không được cùng quyết định.
@@ -90,7 +90,7 @@ t|Wer früh wählt, geht später häufiger zur Wahl.|R|Wer früh zum ersten Mal 
 Eines Morgens fand die Busfahrerin Sandra Kühn einen Brief der Regierung in ihrer Post und hielt ihn zunächst für einen Scherz.|Một buổi sáng, nữ tài xế xe buýt Sandra Kühn nhận được thư của chính phủ và lúc đầu tưởng là trò đùa.
 Man lud sie ein, mit 159 anderen Menschen über die Ernährung der Zukunft zu beraten. Ausgewählt worden war sie durch ein Losverfahren.|Người ta mời chị cùng 159 người khác bàn về dinh dưỡng trong tương lai. Chị được chọn bằng cách bốc thăm.
 Solche Bürgerräte sollen die Gesellschaft im Kleinen abbilden: Alter, Geschlecht, Schulabschluss und Herkunft werden berücksichtigt.|Các hội đồng công dân như vậy phản ánh xã hội thu nhỏ: tuổi, giới tính, bằng cấp và xuất thân đều được tính đến.
-An neun Wochenenden hörten die Teilnehmer Fachleute an, stritten in kleinen Gruppen und stimmten schließlich über Empfehlungen ab.|Trong chín cuối tuần người tham gia nghe chuyên gia, tranh luận theo nhóm nhỏ và cuối cùng biểu quyết các khuyến nghị.
+An neun Terminen hörten die Teilnehmer Fachleute an, stritten in kleinen Gruppen und stimmten schließlich über Empfehlungen ab.|Trong chín buổi họp người tham gia nghe chuyên gia, tranh luận theo nhóm nhỏ và cuối cùng biểu quyết các khuyến nghị.
 „Neben mir saß ein Metzger, gegenüber eine Veganerin“, erzählt Kühn. „Am Anfang dachte ich, das gibt Krieg. Am Ende haben sie zusammen gekocht.“|„Bên cạnh tôi là một người bán thịt, đối diện là một người ăn chay“, chị Kühn kể. „Lúc đầu tôi nghĩ sẽ có chiến tranh. Cuối cùng họ nấu ăn cùng nhau.“
 Verbindlich sind die Ergebnisse allerdings nicht. Das Parlament muss sie lediglich zur Kenntnis nehmen.|Tuy nhiên kết quả không có tính bắt buộc. Quốc hội chỉ phải ghi nhận.
 Genau das bemängelt der Jurist Paul Ehlers: Würden Vorschläge ignoriert, wachse die Enttäuschung, statt dass Vertrauen entstehe.|Đó chính là điều luật gia Paul Ehlers phê bình: nếu các đề xuất bị phớt lờ thì sự thất vọng tăng lên thay vì hình thành lòng tin.

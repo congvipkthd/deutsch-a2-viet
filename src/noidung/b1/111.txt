@@ -71,7 +71,7 @@ g|Wenn du mir helfen ___, wären wir schneller. (können)|könntest|du könntest
 o|Nếu giàu tôi sẽ quyên góp nhiều.|Wenn ich reich wäre, würde ich viel spenden.|wäre cuối vế wenn, vế chính bắt đầu bằng würde.
 o|Giá mà tôi có nhiều thời gian hơn!|Wenn ich doch mehr Zeit hätte!|Câu ước: wenn … doch … + Konjunktiv II cuối câu.
 f|Wenn ich Zeit habe, würde ich dir helfen, aber ich habe keine.|Wenn ich Zeit hätte, würde ich dir helfen, aber ich habe keine.|Điều không có thật nên cả hai vế dùng Konjunktiv II.|Nếu có thời gian tôi sẽ giúp bạn, nhưng tôi không có.
-f|Wenn ich würde reich sein, würde ich reisen.|Wenn ich reich wäre, würde ich reisen.|sein dùng wäre, đứng cuối vế wenn.|Nếu giàu tôi sẽ đi du lịch.
+f|Wenn ich würde reich sein, würde ich reisen.|Wenn ich reich wäre, würde ich reisen. = Wenn ich reich sein würde, würde ich reisen.|sein dùng wäre, đứng cuối vế wenn.|Nếu giàu tôi sẽ đi du lịch.
 @l Warum engagieren Sie sich?
 N: In unserer Sendung geht es heute um das Ehrenamt. Bei mir sind Frau Dogan und Herr Petersen. Frau Dogan, was machen Sie genau?|Chương trình hôm nay nói về công việc tình nguyện. Bên tôi là chị Dogan và ông Petersen. Chị Dogan, cụ thể chị làm gì?
 F: Ich begleite Menschen, die neu in Deutschland sind, zu Behörden. Als ich selbst hierherkam, hat mir niemand geholfen. Daran erinnere ich mich noch gut.|Tôi đi cùng những người mới đến Đức tới các cơ quan. Khi chính tôi đến đây, không ai giúp tôi. Tôi vẫn nhớ rõ điều đó.
@@ -116,4 +116,4 @@ Ich finde ein soziales Jahr sinnvoll, aber es sollte freiwillig bleiben.|Tôi th
 Ein großer Vorteil ist, dass junge Leute viel über das Leben lernen. Sie übernehmen Verantwortung und lernen verschiedene Menschen kennen.|Một ưu điểm lớn là người trẻ học được nhiều về cuộc sống. Họ nhận trách nhiệm và làm quen nhiều người khác nhau.
 Eine Freundin von mir hat in einem Altenheim gearbeitet. Danach wusste sie, dass sie Ärztin werden wollte.|Một người bạn gái của tôi đã làm ở nhà dưỡng lão. Sau đó cô ấy biết mình muốn trở thành bác sĩ.
 Andererseits möchten manche sofort Geld verdienen oder studieren.|Mặt khác, một số người muốn kiếm tiền hoặc học đại học ngay.
-Wenn man alle zwingen würde, wären einige unzufrieden, und das wäre auch für die Patienten in den Krankenhäusern und Altenheimen schlecht.|Nếu bắt buộc tất cả, một số người sẽ không hài lòng, và điều đó cũng không tốt cho bệnh nhân.
+Wenn man alle zwingen würde, wären einige unzufrieden, und das wäre auch für die Patienten in den Krankenhäusern und Altenheimen schlecht.|Nếu bắt buộc tất cả, một số người sẽ không hài lòng, và điều đó cũng không tốt cho người bệnh trong bệnh viện và nhà dưỡng lão.

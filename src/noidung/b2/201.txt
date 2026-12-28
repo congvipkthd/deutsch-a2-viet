@@ -50,7 +50,7 @@ g|Er entschuldigte sich, ___ er ihr einen Brief schrieb.|indem|Cách thức: ind
 g|Dadurch, ___ wir uns oft sehen, verstehen wir uns besser.|dass|dadurch đi với dass.|Nhờ việc hay gặp nhau chúng tôi hiểu nhau hơn.
 o|Anh ấy mệt đến mức ngủ ngay.|Er war so müde, dass er sofort einschlief.|so đứng trước tính từ, động từ cuối câu dass.
 o|Người ta giải quyết mâu thuẫn bằng cách nói chuyện cởi mở.|Man löst Konflikte, indem man offen redet.|redet đứng cuối câu phụ.
-f|Ich war so nervös, sodass ich zitterte.|Ich war so nervös, dass ich zitterte.|Đã có so trước tính từ thì chỉ dùng dass.|Tôi lo đến mức run lên.
+f|Ich war so nervös, sodass ich zitterte.|Ich war so nervös, dass ich zitterte. = Ich war nervös, sodass ich zitterte.|Đã có so trước tính từ thì chỉ dùng dass.|Tôi lo đến mức run lên.
 f|Sie hilft ihm, indem sie kocht für ihn.|Sie hilft ihm, indem sie für ihn kocht.|indem mở câu phụ nên động từ đứng cuối.|Cô ấy giúp anh bằng cách nấu ăn cho anh.
 @g dennoch, zumal, selbst wenn: nhượng bộ và lý do thêm
 : Từ | Loại câu | Ý nghĩa
