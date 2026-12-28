@@ -1,0 +1,120 @@
+#112|Zukunft und Technik|Tương lai và công nghệ|Nói về dự định, phỏng đoán tương lai và bàn về ưu, nhược điểm của công nghệ.
+@w
+die Technik|kỹ thuật, công nghệ|Die Technik macht große Fortschritte.|Công nghệ có những bước tiến lớn.
+die Erfindung, -en|phát minh|Das Rad ist eine wichtige Erfindung.|Bánh xe là một phát minh quan trọng.
+die Entwicklung, -en|sự phát triển|Die Entwicklung geht sehr schnell.|Sự phát triển diễn ra rất nhanh.
+die Forschung, -en|nghiên cứu|Die Forschung kostet viel Geld.|Nghiên cứu tốn nhiều tiền.
+der Wissenschaftler, -|nhà khoa học|Wissenschaftler warnen vor den Folgen.|Các nhà khoa học cảnh báo về hậu quả.
+der Roboter, -|rô-bốt|Der Roboter putzt die Wohnung.|Rô-bốt lau dọn căn hộ.
+die künstliche Intelligenz|trí tuệ nhân tạo|Die künstliche Intelligenz verändert viele Berufe.|Trí tuệ nhân tạo làm thay đổi nhiều nghề.
+die Gefahr, -en|mối nguy hiểm|Die Gefahr ist noch nicht vorbei.|Nguy hiểm vẫn chưa qua.
+das Risiko, Risiken|rủi ro|Das Risiko ist mir zu groß.|Rủi ro quá lớn với tôi.
+die Lösung, -en|giải pháp|Wir haben noch keine Lösung.|Chúng tôi chưa có giải pháp.
+der Vorsatz, "-e|quyết tâm|An Silvester fassen viele gute Vorsätze.|Đêm giao thừa nhiều người đặt quyết tâm.
+der Zweifel, -|nghi ngờ|Ich habe keine Zweifel daran.|Tôi không nghi ngờ gì về điều đó.
+digital|kỹ thuật số|Viele Schulen arbeiten schon digital.|Nhiều trường đã dùng kỹ thuật số.
+automatisch|tự động|Die Tür öffnet sich automatisch.|Cửa mở tự động.
+vermutlich|phỏng đoán là|Er kommt vermutlich später.|Có lẽ anh ấy đến sau.
+möglich|có thể|Ist eine Zahlung in Raten möglich?|Có thể trả góp không?
+überraschend|bất ngờ|Das Ergebnis war überraschend.|Kết quả thật bất ngờ.
+nützlich|hữu ích|Diese App ist wirklich nützlich.|Ứng dụng này thật sự hữu ích.
+erfinden|phát minh|Wer hat das Telefon erfunden?|Ai đã phát minh ra điện thoại?
+entwickeln|phát triển|Die Firma entwickelt neue Batterien.|Công ty phát triển pin mới.
+ersetzen|thay thế|Maschinen ersetzen manche Arbeiter.|Máy móc thay thế một số công nhân.
+sich vorstellen|hình dung|Das kann ich mir gut vorstellen.|Tôi hình dung được điều đó.
+erreichen|đạt được|Man erreicht mehr mit Geduld.|Kiên nhẫn thì đạt được nhiều hơn.
+steigen|tăng|Die Preise steigen weiter.|Giá cả tiếp tục tăng.
+sinken|giảm|Die Zahl der Unfälle ist gesunken.|Số vụ tai nạn đã giảm.
+die Idee, -n|ý tưởng|Das ist eine gute Idee.|Đó là một ý tưởng hay.
+der Akku, -s|pin sạc|Der Akku hält zwei Tage.|Pin dùng được hai ngày.
+das Labor, -e|phòng thí nghiệm|Im Labor wird Tag und Nacht gearbeitet.|Trong phòng thí nghiệm người ta làm việc ngày đêm.
+der Versuch, -e|thí nghiệm, sự cố gắng|Der erste Versuch ging schief.|Thí nghiệm đầu tiên thất bại.
+die Bedienung|cách vận hành|Die Bedienung ist ganz einfach.|Cách vận hành rất đơn giản.
+unabhängig|độc lập|Mit dem E-Bike bin ich unabhängig.|Với xe đạp điện tôi được chủ động.
+hoffentlich|hy vọng là|Hoffentlich klappt alles.|Hy vọng mọi việc suôn sẻ.
+verschwinden|biến mất|Einige Berufe werden verschwinden.|Một số nghề sẽ biến mất.
+@g Futur I: tương lai và phỏng đoán
+**werden + Infinitiv** ở cuối câu.
+: Cách dùng | Ví dụ
+: dự đoán, lời hứa | Ich werde dir immer helfen.
+: phỏng đoán về hiện tại | Er wird wohl im Stau stehen.
+Với thời gian rõ ràng, khẩu ngữ thường dùng thì hiện tại: Morgen fahre ich nach Köln.
+Đừng nhầm: werden + **Infinitiv** là tương lai, werden + **Partizip II** là bị động.
+> In zwanzig Jahren werden wir anders arbeiten. | Hai mươi năm nữa chúng ta sẽ làm việc khác đi.
+> Sie wird wohl krank sein. | Có lẽ cô ấy bị ốm.
+@q
+c|Roboter ___ viele Aufgaben übernehmen.|werden;wird;würden sein|Roboter số nhiều: werden.|Rô-bốt sẽ đảm nhận nhiều nhiệm vụ.
+c|Er geht nicht ans Telefon. Er ___ wohl schlafen.|wird;würde;wurde|werden + wohl + Infinitiv: phỏng đoán.|Anh ấy không nghe máy. Chắc anh ấy đang ngủ.
+c|Morgen werde ich das Auto ___.|reparieren;repariert;zu reparieren|Tương lai: werden + Infinitiv. werden + repariert là bị động.|Ngày mai tôi sẽ sửa xe.
+g|Ich ___ nie wieder rauchen. (werden)|werde|ich werde: lời hứa.|Tôi sẽ không bao giờ hút thuốc nữa.
+g|In fünfzig Jahren ___ es mehr alte Menschen geben. (werden)|wird|es wird … geben.|Năm mươi năm nữa sẽ có nhiều người già hơn.
+o|Có lẽ cô ấy bị ốm.|Sie wird wohl krank sein.|wird vị trí 2, sein cuối câu.
+o|Tôi sẽ luôn giúp bạn.|Ich werde dir immer helfen.|helfen đứng cuối câu.
+f|Wir werden nächstes Jahr heiraten werden.|Wir werden nächstes Jahr heiraten.|Chỉ cần một werden.|Năm sau chúng tôi sẽ cưới.
+f|Es will morgen bestimmt regnen.|Es wird morgen bestimmt regnen.|Dự đoán dùng werden. wollen chỉ ý muốn của người.|Ngày mai chắc chắn sẽ mưa.
+@g Cân nhắc hai mặt: einerseits … andererseits, zwar … aber, während
+: Cấu trúc | Ý nghĩa
+: einerseits …, andererseits … | một mặt …, mặt khác …
+: zwar …, aber … | tuy … nhưng …
+: nicht nur …, sondern auch … | không chỉ … mà còn …
+: während + câu phụ | trong khi (đối lập)
+: dagegen, jedoch | ngược lại, tuy nhiên
+Sau einerseits và andererseits ở đầu câu, **động từ đứng ngay sau**.
+> Einerseits spart man Zeit, andererseits verliert man Kontakte. | Một mặt tiết kiệm thời gian, mặt khác mất đi các mối quan hệ.
+> Während die einen Angst haben, freuen sich die anderen. | Trong khi người này sợ thì người kia vui mừng.
+@q
+c|Einerseits ist es praktisch, ___ ist es teuer.|andererseits;sondern;weder|einerseits đi với andererseits.|Một mặt tiện lợi, mặt khác đắt.
+c|Das Gerät ist nicht nur klein, ___ auch leicht.|sondern;aber;oder|nicht nur … sondern auch.|Thiết bị không chỉ nhỏ mà còn nhẹ.
+c|Mein Bruder liebt Technik, ich ___ lese lieber.|dagegen;zwar;einerseits|dagegen: ngược lại.|Anh tôi mê công nghệ, ngược lại tôi thích đọc hơn.
+g|Homeoffice ist ___ bequem, aber manchmal einsam.|zwar|zwar … aber.|Làm việc ở nhà tuy thoải mái nhưng đôi khi cô đơn.
+g|___ die Preise steigen, bleiben die Löhne gleich. (trong khi)|Während|während chỉ sự đối lập.|Trong khi giá tăng thì lương giữ nguyên.
+o|Trong khi người này sợ thì người kia vui mừng.|Während die einen Angst haben, freuen sich die anderen.|haben cuối câu phụ, freuen ngay sau dấu phẩy.
+f|Einerseits ich finde es gut, andererseits es ist gefährlich.|Einerseits finde ich es gut, andererseits ist es gefährlich.|Sau einerseits và andererseits là động từ.|Một mặt tôi thấy tốt, mặt khác nó nguy hiểm.
+f|Das Handy ist nicht nur teuer, aber auch schlecht.|Das Handy ist nicht nur teuer, sondern auch schlecht.|nicht nur luôn đi với sondern auch.|Điện thoại không chỉ đắt mà còn kém.
+o|Thiết bị không chỉ nhỏ mà còn nhẹ.|Das Gerät ist nicht nur klein, sondern auch leicht.|nicht nur … sondern auch, có dấu phẩy trước sondern.
+@l Diskussion: Roboter in der Pflege
+N: Willkommen bei „Thema am Abend“. In einem Pflegeheim in Kiel arbeitet seit drei Monaten ein Roboter. Meine Gäste sind die Pflegerin Carla Brandt und der Informatiker Tim Osei. Frau Brandt, was macht dieser Roboter?|Chào mừng đến với „Chủ đề buổi tối“. Ở một nhà dưỡng lão tại Kiel, ba tháng nay có một rô-bốt làm việc. Khách mời là điều dưỡng Carla Brandt và chuyên gia tin học Tim Osei. Chị Brandt, rô-bốt này làm gì?
+F: Er bringt Getränke und erinnert die Bewohner daran, genug zu trinken. Manchmal spielt er auch Musik.|Nó mang đồ uống và nhắc các cụ uống đủ nước. Đôi khi nó còn mở nhạc.
+N: Haben die Bewohner Angst vor ihm?|Các cụ có sợ nó không?
+F: Das hatte ich erwartet, aber es war überraschend: Die meisten haben ihm sofort einen Namen gegeben.|Tôi đã nghĩ vậy, nhưng thật bất ngờ: hầu hết các cụ đặt tên cho nó ngay.
+M: Solche Geräte werden in Zukunft immer wichtiger, weil Personal fehlt. In zehn Jahren wird es sie in jedem Heim geben.|Những thiết bị như vậy sau này sẽ ngày càng quan trọng vì thiếu nhân lực. Mười năm nữa nhà dưỡng lão nào cũng sẽ có.
+F: Da bin ich nicht so sicher. Ein Roboter kann zwar Wasser bringen, aber niemanden trösten.|Tôi không chắc lắm. Rô-bốt tuy mang được nước nhưng không an ủi được ai.
+M: Das soll er auch nicht. Er soll Ihnen einfache Aufgaben abnehmen, damit Sie mehr Zeit für Gespräche haben.|Nó cũng không cần làm vậy. Nó đỡ cho chị việc đơn giản để chị có thêm thời gian trò chuyện.
+F: Wenn das so funktioniert, bin ich dafür. Ich fürchte nur, dass man am Ende Stellen streicht, um Geld zu sparen.|Nếu được như thế thì tôi ủng hộ. Tôi chỉ sợ cuối cùng người ta cắt giảm chỗ làm để tiết kiệm tiền.
+M: Diese Sorge verstehe ich. Deshalb brauchen wir klare Regeln.|Tôi hiểu mối lo này. Vì vậy chúng ta cần quy định rõ ràng.
+@q
+c|Was macht der Roboter im Heim?|Er bringt etwas zu trinken.;Er kocht das Essen.;Er gibt Medikamente.|Er bringt Getränke.|Rô-bốt làm gì ở nhà dưỡng lão?|Mang đồ uống.;Nấu ăn.;Đưa thuốc.
+t|Die meisten Bewohner hatten Angst vor dem Roboter.|F|haben ihm sofort einen Namen gegeben.|Hầu hết các cụ sợ rô-bốt.
+c|Was erwartet Herr Osei?|Bald haben alle Heime solche Geräte.;Die Geräte werden zu teuer.;Roboter werden verboten.|In zehn Jahren wird es sie in jedem Heim geben.|Anh Osei dự đoán gì?|Sớm thôi nhà nào cũng có.;Thiết bị sẽ quá đắt.;Rô-bốt sẽ bị cấm.
+c|Wovor hat Frau Brandt Angst?|dass Arbeitsplätze verloren gehen;dass der Roboter kaputtgeht;dass die Bewohner zu viel trinken|dass man am Ende Stellen streicht.|Chị Brandt sợ điều gì?|mất chỗ làm;rô-bốt hỏng;các cụ uống quá nhiều
+t|Herr Osei findet klare Regeln wichtig.|R|Deshalb brauchen wir klare Regeln.|Anh Osei thấy quy định rõ ràng là quan trọng.
+@r So wohnen wir im Jahr 2050
+Wie wird unser Alltag in 25 Jahren aussehen? Ein Team der Universität Aachen hat dazu 2000 Menschen und zwanzig Experten befragt.|Cuộc sống hằng ngày của chúng ta 25 năm nữa sẽ ra sao? Một nhóm của Đại học Aachen đã hỏi 2000 người và hai mươi chuyên gia.
+Die Experten sind sich einig, dass Wohnungen kleiner werden. Dafür wird es in den Häusern mehr gemeinsame Räume geben, zum Beispiel Küchen, Werkstätten und Gärten auf dem Dach.|Các chuyên gia đồng ý rằng căn hộ sẽ nhỏ hơn. Bù lại trong các tòa nhà sẽ có nhiều phòng chung hơn, ví dụ bếp, xưởng và vườn trên mái.
+Heizung, Licht und Waschmaschine werden sich automatisch einschalten, wenn der Strom billig ist.|Lò sưởi, đèn và máy giặt sẽ tự bật khi giá điện rẻ.
+Viele Befragte finden das praktisch. Fast die Hälfte hat jedoch Angst, dass zu viele Daten gesammelt werden.|Nhiều người được hỏi thấy tiện. Tuy nhiên gần một nửa sợ quá nhiều dữ liệu bị thu thập.
+Überraschend ist ein anderes Ergebnis: Auf die Frage, was sie sich am meisten wünschen, nannten nur wenige moderne Technik.|Một kết quả khác gây bất ngờ: khi được hỏi mong muốn điều gì nhất, chỉ ít người nêu công nghệ hiện đại.
+Auf Platz eins standen nette Nachbarn, auf Platz zwei ein Park in der Nähe.|Đứng đầu là hàng xóm tốt, thứ hai là một công viên gần nhà.
+„Die Technik wird sich ändern, die Menschen nicht so sehr“, sagt Projektleiterin Ines Falk.|„Công nghệ sẽ thay đổi, con người thì không nhiều lắm“, trưởng dự án Ines Falk nói.
+Die Universität baut jetzt ein Testhaus, in dem ab Herbst zwölf Familien wohnen werden.|Trường đại học đang xây một ngôi nhà thử nghiệm, từ mùa thu mười hai gia đình sẽ sống ở đó.
+@q
+c|Wie werden die Wohnungen laut Experten?|kleiner als heute;größer als heute;genauso wie heute|dass Wohnungen kleiner werden.|Theo chuyên gia các căn hộ sẽ thế nào?|nhỏ hơn bây giờ;lớn hơn bây giờ;y như bây giờ
+t|Geräte sollen sich selbst einschalten, wenn der Strom wenig kostet.|R|automatisch einschalten, wenn der Strom billig ist.|Thiết bị sẽ tự bật khi điện rẻ.
+c|Was macht vielen Menschen Sorgen?|die Sammlung von Daten;die hohen Mieten;der Lärm der Nachbarn|dass zu viele Daten gesammelt werden.|Điều gì làm nhiều người lo?|việc thu thập dữ liệu;tiền thuê cao;hàng xóm ồn ào
+c|Was wünschen sich die Leute am meisten?|freundliche Nachbarn;moderne Geräte;einen Park|Auf Platz eins standen nette Nachbarn.|Mọi người mong điều gì nhất?|hàng xóm thân thiện;thiết bị hiện đại;một công viên
+t|In dem Testhaus wohnen schon Familien.|F|ab Herbst werden zwölf Familien wohnen.|Trong ngôi nhà thử nghiệm đã có gia đình ở.
+@s Thuyết trình ngắn: „Handy im Unterricht, ja oder nein?“ Nêu kinh nghiệm, tình hình ở quê bạn, ưu nhược điểm và ý kiến.
+Einerseits ist das praktisch, andererseits auch gefährlich.|Một mặt điều đó tiện, mặt khác cũng nguy hiểm.
+In zehn Jahren werde ich gut Deutsch sprechen.|Mười năm nữa tôi sẽ nói tiếng Đức giỏi.
+Zum Schluss möchte ich meine Meinung sagen.|Cuối cùng tôi muốn nói ý kiến của mình.
+Vielen Dank für Ihre Aufmerksamkeit!|Cảm ơn quý vị đã lắng nghe!
+@sq
+Wie stellen Sie sich Ihr Leben in zehn Jahren vor?|In zehn Jahren werde ich hoffentlich ein eigenes kleines Café haben. Ich werde in Deutschland leben, aber jedes Jahr nach Vietnam fliegen. Vielleicht habe ich dann auch Kinder.|Bạn hình dung cuộc sống mười năm nữa thế nào?|Mười năm nữa hy vọng tôi sẽ có một quán cà phê nhỏ của mình. Tôi sẽ sống ở Đức nhưng mỗi năm bay về Việt Nam. Có lẽ khi đó tôi cũng có con.
+Welche Erfindung ist für Sie am wichtigsten?|Für mich ist das Internet am wichtigsten. Damit kann ich jeden Tag meine Eltern sehen, obwohl sie weit weg wohnen. Ohne Internet hätte ich viel mehr Heimweh.|Phát minh nào quan trọng nhất với bạn?|Với tôi internet quan trọng nhất. Nhờ nó ngày nào tôi cũng có thể thấy bố mẹ dù họ ở rất xa. Không có internet tôi sẽ nhớ nhà hơn nhiều.
+Welche Vor- und Nachteile hat künstliche Intelligenz?|Einerseits hilft sie beim Übersetzen und Lernen, andererseits macht sie auch Fehler. Außerdem könnten manche Berufe verschwinden. Ich finde, man muss den richtigen Umgang damit lernen.|Trí tuệ nhân tạo có ưu và nhược điểm gì?|Một mặt nó giúp dịch và học, mặt khác nó cũng mắc lỗi. Ngoài ra một số nghề có thể biến mất. Tôi nghĩ phải học cách dùng nó đúng đắn.
+@wr Trên diễn đàn có câu hỏi: „Werden Bücher aus Papier bald verschwinden?“ Viết ý kiến của bạn (khoảng 80 từ).|Nêu phỏng đoán của bạn;So sánh sách giấy và sách điện tử;Nói bạn tự đọc thế nào|75|100
+Ich glaube nicht, dass Bücher aus Papier bald verschwinden werden.|Tôi không tin rằng sách giấy sẽ sớm biến mất.
+Einerseits sind digitale Bücher sehr praktisch, besonders auf Reisen. Man kann hundert Romane in einem kleinen Gerät mitnehmen.|Một mặt sách điện tử rất tiện, nhất là khi đi du lịch. Có thể mang trăm cuốn tiểu thuyết trong một thiết bị nhỏ.
+Andererseits mögen viele Menschen das Gefühl von echtem Papier, und Kinderbücher mit Bildern sind gedruckt einfach schöner.|Mặt khác nhiều người thích cảm giác giấy thật, và sách tranh thiếu nhi in ra đơn giản là đẹp hơn.
+Ich selbst lese unterwegs auf dem Handy, aber abends im Bett nehme ich lieber ein richtiges Buch. So werden meine Augen nicht müde.|Bản thân tôi đọc trên điện thoại khi đi đường, nhưng buổi tối trên giường tôi thích sách thật hơn. Như vậy mắt tôi không mỏi.
+Vermutlich werden also beide Formen noch lange nebeneinander bleiben.|Có lẽ cả hai hình thức sẽ cùng tồn tại.

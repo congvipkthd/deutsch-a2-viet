@@ -1,0 +1,129 @@
+#105|Gesundheit und Ernährung|Sức khỏe và dinh dưỡng|Nói với bác sĩ về triệu chứng, đưa ra lời khuyên và bàn về ăn uống lành mạnh.
+@w
+die Ernährung|dinh dưỡng, chế độ ăn|Eine gesunde Ernährung ist wichtig.|Một chế độ ăn lành mạnh rất quan trọng.
+die Entzündung, -en|viêm|Der Arzt hat eine Entzündung festgestellt.|Bác sĩ phát hiện một chỗ viêm.
+die Allergie, -n|dị ứng|Er hat eine Allergie gegen Nüsse.|Anh ấy bị dị ứng với các loại hạt.
+die Untersuchung, -en|việc khám|Die Untersuchung tut nicht weh.|Việc khám không đau.
+die Behandlung, -en|việc điều trị|Die Behandlung dauert zwei Wochen.|Việc điều trị kéo dài hai tuần.
+die Nebenwirkung, -en|tác dụng phụ|Die Tabletten haben kaum Nebenwirkungen.|Thuốc viên này hầu như không có tác dụng phụ.
+der Notfall, "-e|trường hợp khẩn cấp|Im Notfall rufen Sie bitte die 112.|Trong trường hợp khẩn cấp hãy gọi 112.
+die Verletzung, -en|chấn thương|Seine Verletzung ist zum Glück leicht.|May là chấn thương của anh ấy nhẹ.
+die Bewegung|sự vận động|Kinder brauchen viel Bewegung.|Trẻ em cần vận động nhiều.
+der Schlaf|giấc ngủ|Zu wenig Schlaf macht krank.|Ngủ quá ít gây bệnh.
+der Stress|căng thẳng|Bei der Arbeit habe ich viel Stress.|Ở chỗ làm tôi bị căng thẳng nhiều.
+die Entspannung|sự thư giãn|Yoga hilft mir bei der Entspannung.|Yoga giúp tôi thư giãn.
+die Gewohnheit, -en|thói quen|Schlechte Gewohnheiten ändert man schwer.|Thói quen xấu khó thay đổi.
+das Gewicht|cân nặng|Er achtet auf sein Gewicht.|Anh ấy chú ý đến cân nặng.
+der Rat, Ratschläge|lời khuyên|Darf ich dir einen Rat geben?|Tôi cho bạn một lời khuyên nhé?
+fettarm|ít béo|Ich trinke nur fettarme Milch.|Tôi chỉ uống sữa ít béo.
+roh|sống, chưa nấu|Rohes Gemüse hat viele Vitamine.|Rau sống có nhiều vitamin.
+ansteckend|dễ lây|Die Grippe ist sehr ansteckend.|Bệnh cúm rất dễ lây.
+süchtig|nghiện|Zucker kann süchtig machen.|Đường có thể gây nghiện.
+sich ernähren|ăn uống|Sie ernährt sich sehr gesund.|Cô ấy ăn uống rất lành mạnh.
+zunehmen|tăng cân|Im Urlaub habe ich zugenommen.|Trong kỳ nghỉ tôi đã tăng cân.
+verzichten auf|kiêng, từ bỏ|Er verzichtet auf Alkohol.|Anh ấy kiêng rượu bia.
+sich erholen|hồi phục, nghỉ ngơi|Nach der Operation muss sie sich erholen.|Sau ca mổ cô ấy phải nghỉ ngơi hồi phục.
+vermeiden|tránh|Vermeiden Sie schwere Taschen.|Hãy tránh xách túi nặng.
+sich anstecken|bị lây|Ich habe mich im Büro angesteckt.|Tôi bị lây ở văn phòng.
+die Grippe|bệnh cúm|Mit einer Grippe bleibt man im Bett.|Bị cúm thì nằm nghỉ.
+die Impfung, -en|tiêm chủng|Die Impfung schützt vor der Krankheit.|Tiêm chủng bảo vệ khỏi bệnh.
+der Blutdruck|huyết áp|Mein Blutdruck ist zu hoch.|Huyết áp của tôi quá cao.
+die Zutat, -en|nguyên liệu|Alle Zutaten sind frisch.|Mọi nguyên liệu đều tươi.
+die Diät, -en|chế độ ăn kiêng|Eine strenge Diät ist nicht gesund.|Ăn kiêng khắt khe không tốt cho sức khỏe.
+übergewichtig|thừa cân|Immer mehr Kinder sind übergewichtig.|Ngày càng nhiều trẻ em thừa cân.
+bluten|chảy máu|Dein Finger blutet ja!|Ngón tay bạn chảy máu kìa!
+heilen|chữa lành, lành|Die Wunde heilt langsam.|Vết thương lành chậm.
+@g Lời khuyên với Konjunktiv II
+: Cách nói | Ví dụ
+: sollte | Du solltest mehr schlafen.
+: könnte | Sie könnten einen Tee trinken.
+: An deiner Stelle würde ich … | An deiner Stelle würde ich zum Arzt gehen.
+: Wenn ich du wäre, … | Wenn ich du wäre, würde ich weniger arbeiten.
+Sau **An deiner Stelle** là động từ rồi mới đến chủ ngữ ich.
+> Du solltest weniger Kaffee trinken. | Bạn nên uống ít cà phê hơn.
+> An Ihrer Stelle würde ich im Bett bleiben. | Nếu là ông, tôi sẽ nằm nghỉ.
+@q
+c|Du ___ mehr Wasser trinken.|solltest;sollte;solltet|du solltest: lời khuyên.|Bạn nên uống nhiều nước hơn.
+c|An deiner Stelle ___ ich nicht zur Arbeit gehen.|würde;wäre;hätte|Có gehen ở cuối nên dùng würde.|Nếu là bạn, tôi sẽ không đi làm.
+c|Wenn ich du ___, würde ich zum Arzt gehen.|wäre;bin;würde|Điều không có thật với sein: wäre.|Nếu tôi là bạn, tôi sẽ đi bác sĩ.
+g|Ihr ___ euch mehr bewegen. (sollen)|solltet|ihr solltet.|Các bạn nên vận động nhiều hơn.
+g|Sie ___ einen Yogakurs machen. (können, Sie)|könnten|Gợi ý lịch sự: Sie könnten.|Ông có thể học một khóa yoga.
+g|An seiner Stelle würde ich auf Zucker ___. (verzichten)|verzichten|Infinitiv ở cuối câu.|Nếu là anh ấy, tôi sẽ kiêng đường.
+o|Nếu là bạn, tôi sẽ đi bác sĩ.|An deiner Stelle würde ich zum Arzt gehen.|Sau An deiner Stelle là würde rồi đến ich.
+f|An deiner Stelle ich würde mehr schlafen.|An deiner Stelle würde ich mehr schlafen.|Động từ đứng vị trí 2, trước ich.|Nếu là bạn, tôi sẽ ngủ nhiều hơn.
+f|Du solltest zum Arzt zu gehen.|Du solltest zum Arzt gehen.|Sau sollte không có zu.|Bạn nên đi bác sĩ.
+@g Động từ phản thân với Dativ
+Khi câu đã có tân ngữ **Akkusativ**, đại từ phản thân đứng ở **Dativ**.
+: | Akkusativ | Dativ
+: ich | mich | mir
+: du | dich | dir
+: er, sie, es | sich | sich
+: wir | uns | uns
+: ihr | euch | euch
+So sánh: Ich wasche **mich**. và Ich wasche **mir** die Hände.
+Thường gặp: sich etwas merken, sich etwas wünschen, sich etwas vorstellen, sich Sorgen machen.
+> Ich putze mir dreimal am Tag die Zähne. | Tôi đánh răng ba lần một ngày.
+> Mach dir keine Sorgen! | Đừng lo!
+@q
+c|Ich wasche ___ die Hände.|mir;mich;sich|Đã có die Hände (Akkusativ) nên dùng Dativ: mir.|Tôi rửa tay.
+c|Hast du ___ schon geduscht?|dich;dir;sich|Không có tân ngữ khác nên dùng Akkusativ: dich.|Bạn đã tắm chưa?
+c|Was wünschst du ___ zum Geburtstag?|dir;dich;sich|sich etwas wünschen + Dativ: dir.|Bạn ước gì cho sinh nhật?
+g|Ich habe ___ das Bein gebrochen.|mir|das Bein là Akkusativ, vậy phản thân là Dativ: mir.|Tôi bị gãy chân.
+g|Kannst du ___ das vorstellen?|dir|sich etwas vorstellen + Dativ: dir.|Bạn có tưởng tượng được điều đó không?
+o|Đừng lo!|Mach dir keine Sorgen!|sich Sorgen machen, phản thân Dativ: dir.
+o|Tôi không nhớ được tên đó.|Ich kann mir den Namen nicht merken.|sich etwas merken + Dativ: mir.
+f|Ich putze mich die Zähne.|Ich putze mir die Zähne.|Đã có die Zähne nên phải dùng mir.|Tôi đánh răng.
+f|Er hat ihm den Arm gebrochen und liegt im Krankenhaus.|Er hat sich den Arm gebrochen und liegt im Krankenhaus.|Phản thân ngôi thứ ba là sich. ihm nghĩa là gãy tay người khác.|Anh ấy bị gãy tay và nằm viện.
+@l Beim Hausarzt
+F: Guten Morgen, Herr Vu. Was führt Sie zu mir?|Chào anh Vũ. Anh đến khám vì lý do gì?
+M: Ich habe seit zwei Wochen starke Kopfschmerzen, vor allem am Nachmittag.|Hai tuần nay tôi đau đầu nặng, nhất là buổi chiều.
+F: Nehmen Sie etwas dagegen?|Anh có uống thuốc gì không?
+M: Fast jeden Tag eine Tablette. Aber sie hilft immer weniger.|Gần như ngày nào cũng một viên. Nhưng nó càng ngày càng ít tác dụng.
+F: Das sollten Sie nicht so lange machen. Zu viele Tabletten können selbst Kopfschmerzen verursachen. Wo arbeiten Sie?|Anh không nên uống lâu như vậy. Uống quá nhiều thuốc có thể chính nó gây đau đầu. Anh làm việc ở đâu?
+M: Am Computer, oft zehn Stunden am Tag. Zurzeit haben wir ein großes Projekt.|Làm với máy tính, thường mười tiếng mỗi ngày. Hiện chúng tôi có một dự án lớn.
+F: Schlafen Sie genug?|Anh ngủ có đủ không?
+M: Ehrlich gesagt nur fünf Stunden. Und ich vergesse oft zu trinken.|Nói thật là chỉ năm tiếng. Và tôi hay quên uống nước.
+F: Da haben wir die Antwort. Ihr Blutdruck ist in Ordnung. An Ihrer Stelle würde ich jede Stunde eine kurze Pause machen und mindestens zwei Liter Wasser trinken.|Vậy là có câu trả lời rồi. Huyết áp của anh ổn. Nếu là anh, mỗi giờ tôi sẽ nghỉ một chút và uống ít nhất hai lít nước.
+M: Schreiben Sie mich krank?|Bác sĩ có cho tôi giấy nghỉ ốm không?
+F: Ja, bis Freitag. Und lassen Sie bitte auch Ihre Augen testen. Wenn es nicht besser wird, kommen Sie nächste Woche wieder.|Có, đến thứ Sáu. Và anh hãy đi đo mắt nữa. Nếu không đỡ thì tuần sau quay lại.
+@q
+c|Wie lange hat Herr Vu schon Kopfschmerzen?|seit zwei Wochen;seit zwei Tagen;seit einem Monat|seit zwei Wochen starke Kopfschmerzen.|Anh Vũ đau đầu bao lâu rồi?|hai tuần;hai ngày;một tháng
+t|Die Ärztin empfiehlt ihm stärkere Tabletten.|F|Bác sĩ nói không nên uống lâu như vậy.|Bác sĩ khuyên anh uống thuốc mạnh hơn.
+c|Was ist wahrscheinlich der Grund?|zu viel Arbeit und zu wenig Schlaf;ein hoher Blutdruck;eine Erkältung|zehn Stunden am Tag, nur fünf Stunden Schlaf.|Nguyên nhân có lẽ là gì?|làm nhiều và ngủ ít;huyết áp cao;cảm lạnh
+c|Was soll er jede Stunde machen?|eine Pause;einen Spaziergang;eine Übung für die Augen|jede Stunde eine kurze Pause.|Mỗi giờ anh nên làm gì?|nghỉ một chút;đi dạo;tập cho mắt
+t|Herr Vu muss diese Woche nicht mehr arbeiten.|R|Ja, bis Freitag.|Tuần này anh Vũ không phải đi làm nữa.
+@r Einen Monat ohne Zucker
+Die Journalistin Clara Winter hat vier Wochen lang auf Zucker verzichtet und darüber geschrieben.|Nhà báo Clara Winter đã kiêng đường bốn tuần và viết về việc đó.
+Erste Woche: Ich hatte nicht gewusst, wo überall Zucker drin ist: in Brot, in Wurst, sogar in Salatsoße.|Tuần đầu: Tôi đã không biết đường có ở khắp nơi: trong bánh mì, xúc xích, thậm chí nước xốt salad.
+Der Einkauf dauerte doppelt so lange, weil ich jede Packung lesen musste.|Đi mua đồ lâu gấp đôi vì tôi phải đọc từng bao bì.
+Am dritten Tag hatte ich schreckliche Laune und Kopfschmerzen.|Ngày thứ ba tôi rất khó ở và đau đầu.
+Zweite Woche: Im Büro gab es Geburtstagskuchen. Alle aßen, ich trank Tee. Das war hart!|Tuần thứ hai: Ở văn phòng có bánh sinh nhật. Mọi người ăn, tôi uống trà. Thật khó!
+Trotzdem merkte ich, dass ich nachmittags nicht mehr so müde war.|Tuy vậy tôi nhận ra buổi chiều mình không còn mệt như trước.
+Dritte Woche: Plötzlich schmeckten Karotten süß.|Tuần thứ ba: Bỗng nhiên cà rốt có vị ngọt.
+Ich kochte jeden Abend selbst und gab dadurch sogar weniger Geld aus als sonst.|Tối nào tôi cũng tự nấu và nhờ vậy còn tiêu ít tiền hơn bình thường.
+Vierte Woche: Ich habe zwei Kilo abgenommen, aber das war gar nicht mein Ziel.|Tuần thứ tư: Tôi giảm được hai cân, nhưng đó không phải mục tiêu của tôi.
+Wichtiger ist, dass ich besser schlafe.|Quan trọng hơn là tôi ngủ ngon hơn.
+Werde ich so weiterleben? Nein, ganz ohne Schokolade möchte ich nicht sein.|Tôi có tiếp tục sống như vậy không? Không, tôi không muốn hoàn toàn thiếu sô-cô-la.
+Aber Limonade und fertige Soßen kaufe ich nicht mehr. Mein Rat: Probieren Sie es selbst aus, aber nicht im Dezember!|Nhưng nước ngọt và nước xốt làm sẵn thì tôi không mua nữa. Lời khuyên của tôi: hãy tự thử, nhưng đừng thử vào tháng Mười hai!
+@q
+c|Warum dauerte das Einkaufen länger?|Sie musste die Packungen lesen.;Sie ging in viele Geschäfte.;Sie kaufte mehr ein.|weil ich jede Packung lesen musste.|Vì sao đi mua đồ lâu hơn?|Cô phải đọc bao bì.;Cô đi nhiều cửa hàng.;Cô mua nhiều hơn.
+t|In der ersten Woche fühlte sie sich sofort besser.|F|schreckliche Laune und Kopfschmerzen.|Tuần đầu cô thấy khỏe hơn ngay.
+c|Was hat sich in der dritten Woche verändert?|ihr Geschmack;ihr Gewicht;ihre Arbeit|Plötzlich schmeckten Karotten süß.|Tuần thứ ba điều gì thay đổi?|vị giác;cân nặng;công việc
+t|Sie wollte vor allem abnehmen.|F|das war gar nicht mein Ziel.|Cô chủ yếu muốn giảm cân.
+c|Was macht sie in Zukunft?|Sie kauft keine Limonade mehr.;Sie isst nie mehr Schokolade.;Sie macht jedes Jahr eine Diät.|Limonade und fertige Soßen kaufe ich nicht mehr.|Sau này cô sẽ làm gì?|Không mua nước ngọt nữa.;Không bao giờ ăn sô-cô-la nữa.;Mỗi năm ăn kiêng một lần.
+@s Bạn của bạn luôn mệt mỏi và ngủ ít. Hãy hỏi lý do và đưa ra ba lời khuyên.
+Ich habe seit drei Tagen starke Halsschmerzen.|Tôi đau họng nặng ba ngày nay.
+An deiner Stelle würde ich weniger arbeiten.|Nếu là bạn, tôi sẽ làm việc ít hơn.
+Du solltest dich mehr bewegen.|Bạn nên vận động nhiều hơn.
+Muss ich die Tabletten vor dem Essen nehmen?|Tôi phải uống thuốc trước bữa ăn à?
+@sq
+Was tun Sie für Ihre Gesundheit?|Ich fahre jeden Tag mit dem Fahrrad zur Arbeit und koche abends selbst. Außerdem versuche ich, sieben Stunden zu schlafen. Auf Zigaretten verzichte ich ganz.|Bạn làm gì cho sức khỏe?|Hằng ngày tôi đạp xe đi làm và buổi tối tự nấu ăn. Ngoài ra tôi cố ngủ bảy tiếng. Tôi hoàn toàn không hút thuốc.
+Wie unterscheidet sich das Essen in Ihrer Heimat vom Essen in Deutschland?|In Vietnam essen wir mehr Reis und frisches Gemüse, und wir essen dreimal am Tag warm. In Deutschland gibt es abends oft nur Brot. Daran musste ich mich gewöhnen.|Đồ ăn ở quê bạn khác đồ ăn ở Đức thế nào?|Ở Việt Nam chúng tôi ăn nhiều cơm và rau tươi hơn, và ăn nóng ba bữa một ngày. Ở Đức buổi tối thường chỉ có bánh mì. Tôi đã phải làm quen với điều đó.
+Welchen Rat geben Sie jemandem, der viel Stress hat?|An seiner Stelle würde ich öfter Pausen machen und das Handy abends ausschalten. Er könnte auch mit Freunden über seine Probleme sprechen.|Bạn khuyên gì người đang bị căng thẳng nhiều?|Nếu là người đó, tôi sẽ nghỉ giải lao thường xuyên hơn và tắt điện thoại buổi tối. Người đó cũng có thể nói chuyện với bạn bè về vấn đề của mình.
+@wr Trên diễn đàn có câu hỏi: „Soll es in Schulen nur noch vegetarisches Essen geben?“ Viết ý kiến của bạn (khoảng 80 từ).|Nêu ý kiến của bạn;Đưa ra lý do và một ví dụ;Đề nghị một giải pháp|75|100
+Ich finde die Idee interessant, aber ich bin nicht ganz dafür.|Tôi thấy ý tưởng thú vị nhưng không hoàn toàn ủng hộ.
+Natürlich essen viele Menschen zu viel Fleisch, und das ist weder für die Gesundheit noch für die Umwelt gut.|Tất nhiên nhiều người ăn quá nhiều thịt, và điều đó không tốt cho sức khỏe cũng không tốt cho môi trường.
+Trotzdem sollten die Schüler selbst wählen dürfen.|Tuy vậy học sinh nên được tự lựa chọn.
+Mein Sohn isst zum Beispiel kaum Gemüse. Wenn es kein Fleisch gäbe, würde er sich nach der Schule einfach Pommes kaufen.|Ví dụ con trai tôi hầu như không ăn rau. Nếu không có thịt, sau giờ học cháu sẽ chỉ mua khoai chiên.
+Mein Vorschlag ist: An drei Tagen gibt es vegetarisches Essen, an zwei Tagen auch Fleisch oder Fisch.|Đề nghị của tôi là: ba ngày có món chay, hai ngày có thêm thịt hoặc cá.
+Außerdem könnten die Kinder einmal in der Woche zusammen kochen.|Ngoài ra bọn trẻ có thể cùng nhau nấu ăn mỗi tuần một lần.

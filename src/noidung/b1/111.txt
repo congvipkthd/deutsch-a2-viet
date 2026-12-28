@@ -1,0 +1,119 @@
+#111|Gesellschaft und Engagement|Xã hội và hoạt động tình nguyện|Nói về tình nguyện, hội nhập, quyền lợi và những điều mình mong muốn.
+@w
+die Gesellschaft, -en|xã hội|In unserer Gesellschaft leben viele ältere Menschen.|Trong xã hội chúng ta có nhiều người cao tuổi.
+das Mitglied, -er|thành viên|Der Verein hat 200 Mitglieder.|Hội có 200 thành viên.
+das Ehrenamt, "-er|công việc tình nguyện|Ein Ehrenamt macht Freude.|Làm tình nguyện mang lại niềm vui.
+der Freiwillige, -n|người tình nguyện|Die Freiwilligen helfen im Altenheim.|Những người tình nguyện giúp ở nhà dưỡng lão.
+die Spende, -n|khoản quyên góp|Wir sammeln Spenden für Schulen.|Chúng tôi quyên góp cho trường học.
+die Hilfsorganisation, -en|tổ chức cứu trợ|Sie arbeitet für eine Hilfsorganisation.|Cô ấy làm cho một tổ chức cứu trợ.
+die Integration|sự hội nhập|Sprache ist wichtig für die Integration.|Ngôn ngữ quan trọng cho hội nhập.
+die Behörde, -n|cơ quan nhà nước|Die Behörde hat nur vormittags geöffnet.|Cơ quan chỉ mở cửa buổi sáng.
+das Gesetz, -e|luật|Das neue Gesetz gilt ab Januar.|Luật mới có hiệu lực từ tháng Một.
+das Recht, -e|quyền|Jedes Kind hat das Recht auf Bildung.|Mọi trẻ em đều có quyền được học.
+die Pflicht, -en|nghĩa vụ|Schule ist in Deutschland Pflicht.|Ở Đức đi học là bắt buộc.
+die Wahl, -en|cuộc bầu cử, lựa chọn|Die nächste Wahl ist im Herbst.|Cuộc bầu cử tới diễn ra vào mùa thu.
+die Partei, -en|đảng phái|Welche Partei hat gewonnen?|Đảng nào đã thắng?
+die Regierung, -en|chính phủ|Die Regierung plant neue Regeln.|Chính phủ dự định quy định mới.
+der Bürger, -|công dân|Die Bürger dürfen mitreden.|Công dân được tham gia ý kiến.
+das Vorurteil, -e|định kiến|Vorurteile sind schwer zu ändern.|Định kiến khó thay đổi.
+die Toleranz|sự khoan dung|Toleranz lernt man schon als Kind.|Sự khoan dung được học từ bé.
+gerecht|công bằng|Das ist nicht gerecht!|Như vậy không công bằng!
+ehrenamtlich|tình nguyện|Sie arbeitet ehrenamtlich in der Bibliothek.|Cô ấy làm tình nguyện ở thư viện.
+freiwillig|tự nguyện|Die Teilnahme ist freiwillig.|Việc tham gia là tự nguyện.
+sozial|xã hội|Er hat einen sozialen Beruf.|Anh ấy làm một nghề xã hội.
+sich engagieren für|dấn thân vì|Viele Jugendliche engagieren sich für das Klima.|Nhiều thanh thiếu niên hoạt động vì khí hậu.
+spenden|quyên góp|Ich habe Kleidung gespendet.|Tôi đã quyên góp quần áo.
+wählen|bầu, chọn|Mit achtzehn darf man wählen.|Mười tám tuổi được đi bầu.
+beantragen|xin cấp|Sie hat einen neuen Pass beantragt.|Cô ấy đã xin cấp hộ chiếu mới.
+sich gewöhnen an|làm quen với|Ich habe mich an das Wetter gewöhnt.|Tôi đã quen với thời tiết.
+diskutieren über|thảo luận về|Wir diskutieren oft über Politik.|Chúng tôi hay thảo luận về chính trị.
+die Verwaltung, -en|cơ quan hành chính|Die Verwaltung sitzt im Rathaus.|Cơ quan hành chính đặt ở tòa thị chính.
+der Flüchtling, -e|người tị nạn|Der Kurs hilft Flüchtlingen.|Khóa học giúp người tị nạn.
+die Staatsangehörigkeit, -en|quốc tịch|Er hat die deutsche Staatsangehörigkeit.|Anh ấy có quốc tịch Đức.
+der Bürgermeister, -|thị trưởng|Der Bürgermeister eröffnet das Fest.|Thị trưởng khai mạc lễ hội.
+die Demonstration, -en|cuộc biểu tình|Die Demonstration war friedlich.|Cuộc biểu tình diễn ra ôn hòa.
+zustimmen|đồng ý|Ich stimme Ihnen zu.|Tôi đồng ý với ông.
+fordern|yêu cầu|Die Eltern fordern mehr Kitaplätze.|Phụ huynh yêu cầu thêm chỗ nhà trẻ.
+@g Động từ đi với giới từ: worauf, darauf
+Hỏi về **vật, việc**: wo(r) + giới từ. Trả lời: da(r) + giới từ. Với **người** dùng giới từ + wen, wem.
+: | Vật, việc | Người
+: hỏi | Worauf wartest du? | Auf wen wartest du?
+: trả lời | Ich warte darauf. | Ich warte auf ihn.
+Thêm **r** khi giới từ bắt đầu bằng nguyên âm: wor**auf**, dar**über**, dar**an**.
+Hay gặp: warten auf, denken an, sich freuen auf hoặc über, sich interessieren für, sprechen über, sich kümmern um, Angst haben vor.
+> Worüber sprecht ihr? | Các bạn nói về chuyện gì?
+> Ich freue mich darauf, dich zu sehen. | Tôi mong được gặp bạn.
+@q
+c|___ interessierst du dich?|Wofür;Worüber;Für was für|sich interessieren für: wofür.|Bạn quan tâm đến điều gì?
+c|___ denkst du? An meinen Bruder.|An wen;Woran;Worauf|Hỏi về người: an wen.|Bạn nghĩ đến ai? Đến anh trai tôi.
+c|Das Fest ist morgen. Ich freue mich schon ___.|darauf;darüber;auf es|Mong đợi việc sắp tới: sich freuen auf, vật nên darauf.|Ngày mai có lễ. Tôi rất mong đợi.
+g|___ wartet ihr? Auf den Bus.|Worauf|warten auf, vật: worauf.|Các bạn đợi gì? Đợi xe buýt.
+g|Mein Kollege ist krank. Ich kümmere mich um ___.|ihn|Người: giới từ + đại từ, um + Akkusativ: ihn.|Đồng nghiệp tôi ốm. Tôi chăm sóc anh ấy.
+g|Wir haben lange ___ diskutiert. (về điều đó, über)|darüber|über + vật: darüber.|Chúng tôi đã thảo luận lâu về điều đó.
+o|Các bạn nói về chuyện gì?|Worüber sprecht ihr?|sprechen über: worüber.
+f|Wovor Angst hast du?|Wovor hast du Angst?|Động từ hast đứng ngay sau wovor.|Bạn sợ gì?
+f|Ich freue mich über das nächste Wochenende.|Ich freue mich auf das nächste Wochenende.|Việc trong tương lai: sich freuen auf.|Tôi mong đến cuối tuần tới.
+@g Điều không có thật: wenn … hätte, wäre, würde
+Dùng **Konjunktiv II** ở **cả hai** vế khi điều kiện không có thật ở hiện tại.
+: Câu | Ví dụ
+: có wenn | Wenn ich Zeit hätte, würde ich helfen.
+: bỏ wenn | Hätte ich Zeit, würde ich helfen.
+: ước muốn | Wenn ich doch mehr Zeit hätte!
+Động từ hay dùng dạng ngắn: hätte, wäre, könnte, müsste, dürfte, wüsste, käme, gäbe.
+> Wenn ich reich wäre, würde ich viel spenden. | Nếu giàu tôi sẽ quyên góp nhiều.
+> An deiner Stelle würde ich mitmachen. | Nếu là bạn tôi sẽ tham gia.
+@q
+c|Wenn ich mehr Zeit ___, würde ich in einem Verein mitmachen.|hätte;habe;würde|haben ở Konjunktiv II: hätte.|Nếu có nhiều thời gian hơn tôi sẽ tham gia một hội.
+c|Wenn es mehr Freiwillige ___, wäre vieles leichter.|gäbe;gibt;würde|es gibt ở Konjunktiv II: es gäbe.|Nếu có nhiều người tình nguyện hơn, nhiều việc sẽ dễ hơn.
+c|___ ich Bürgermeister, würde ich mehr Spielplätze bauen.|Wäre;Bin;Hätte|Bỏ wenn thì động từ đứng đầu: wäre.|Nếu là thị trưởng tôi sẽ xây thêm sân chơi.
+g|Wenn ich seine Nummer ___, würde ich ihn anrufen. (wissen)|wüsste|wissen ở Konjunktiv II: wüsste.|Nếu biết số của anh ấy tôi sẽ gọi.
+g|Wenn du mir helfen ___, wären wir schneller. (können)|könntest|du könntest.|Nếu bạn giúp được tôi, chúng ta sẽ nhanh hơn.
+o|Nếu giàu tôi sẽ quyên góp nhiều.|Wenn ich reich wäre, würde ich viel spenden.|wäre cuối vế wenn, vế chính bắt đầu bằng würde.
+o|Giá mà tôi có nhiều thời gian hơn!|Wenn ich doch mehr Zeit hätte!|Câu ước: wenn … doch … + Konjunktiv II cuối câu.
+f|Wenn ich Zeit habe, würde ich dir helfen, aber ich habe keine.|Wenn ich Zeit hätte, würde ich dir helfen, aber ich habe keine.|Điều không có thật nên cả hai vế dùng Konjunktiv II.|Nếu có thời gian tôi sẽ giúp bạn, nhưng tôi không có.
+f|Wenn ich würde reich sein, würde ich reisen.|Wenn ich reich wäre, würde ich reisen.|sein dùng wäre, đứng cuối vế wenn.|Nếu giàu tôi sẽ đi du lịch.
+@l Warum engagieren Sie sich?
+N: In unserer Sendung geht es heute um das Ehrenamt. Bei mir sind Frau Dogan und Herr Petersen. Frau Dogan, was machen Sie genau?|Chương trình hôm nay nói về công việc tình nguyện. Bên tôi là chị Dogan và ông Petersen. Chị Dogan, cụ thể chị làm gì?
+F: Ich begleite Menschen, die neu in Deutschland sind, zu Behörden. Als ich selbst hierherkam, hat mir niemand geholfen. Daran erinnere ich mich noch gut.|Tôi đi cùng những người mới đến Đức tới các cơ quan. Khi chính tôi đến đây, không ai giúp tôi. Tôi vẫn nhớ rõ điều đó.
+N: Und Sie, Herr Petersen?|Còn ông Petersen?
+M: Ich bin seit einem Jahr Rentner. Am Anfang war mir furchtbar langweilig. Jetzt repariere ich jeden Dienstag Fahrräder mit Jugendlichen.|Tôi nghỉ hưu một năm nay. Lúc đầu tôi chán kinh khủng. Giờ mỗi thứ Ba tôi sửa xe đạp cùng thanh thiếu niên.
+N: Bekommen Sie dafür Geld?|Ông có được trả tiền không?
+M: Nein, aber ich bekomme etwas Besseres: Ich lerne jede Woche etwas Neues über junge Menschen.|Không, nhưng tôi nhận được điều tốt hơn: tuần nào tôi cũng học được điều mới về người trẻ.
+N: Frau Dogan, Sie sind berufstätig und haben Kinder. Wie schaffen Sie das?|Chị Dogan, chị đi làm và có con. Chị xoay xở thế nào?
+F: Es sind nur zwei Stunden in der Woche. Wenn alle zwei Stunden schenken würden, hätten wir viele Probleme weniger.|Chỉ hai tiếng mỗi tuần thôi. Nếu ai cũng tặng hai tiếng, chúng ta sẽ bớt được nhiều vấn đề.
+M: Das stimmt. Trotzdem finde ich, dass der Staat nicht alles den Freiwilligen überlassen darf.|Đúng vậy. Tuy thế tôi cho rằng nhà nước không được phó mặc mọi thứ cho người tình nguyện.
+F: Da haben Sie recht.|Ông nói đúng.
+@q
+c|Wobei hilft Frau Dogan?|bei Terminen in Behörden;beim Deutschlernen;bei der Wohnungssuche|begleite Menschen zu Behörden.|Chị Dogan giúp việc gì?|các buổi hẹn ở cơ quan;học tiếng Đức;tìm nhà
+t|Herr Petersen arbeitet noch in seinem Beruf.|F|Ich bin seit einem Jahr Rentner.|Ông Petersen vẫn đi làm nghề của mình.
+c|Warum hat Herr Petersen angefangen?|Ihm war langweilig.;Er brauchte Geld.;Seine Enkel wollten es.|war mir furchtbar langweilig.|Vì sao ông Petersen bắt đầu?|Ông thấy chán.;Ông cần tiền.;Các cháu muốn vậy.
+c|Wie viel Zeit braucht Frau Dogan pro Woche?|zwei Stunden;zwei Tage;einen Abend|nur zwei Stunden in der Woche.|Mỗi tuần chị Dogan cần bao nhiêu thời gian?|hai tiếng;hai ngày;một buổi tối
+t|Herr Petersen meint, dass auch der Staat etwas tun muss.|R|der Staat darf nicht alles überlassen.|Ông Petersen cho rằng nhà nước cũng phải làm gì đó.
+@r Kommentare: Soll man schon mit 16 wählen dürfen?
+Tarek, 17: Natürlich! Es geht doch um unsere Zukunft. Mit 16 darf ich eine Ausbildung machen und Steuern zahlen, aber über Politik entscheiden andere.|Tarek, 17 tuổi: Tất nhiên! Đây là tương lai của chúng em. 16 tuổi em được học nghề và đóng thuế, nhưng chính trị lại do người khác quyết định.
+Sabine, 52: Ich habe zwei Söhne in dem Alter. Sie interessieren sich für Fußball und Computerspiele, aber sicher nicht für Parteien.|Sabine, 52 tuổi: Tôi có hai con trai ở tuổi đó. Chúng quan tâm bóng đá và trò chơi điện tử, chắc chắn không quan tâm đảng phái.
+Man sollte bei 18 Jahren bleiben.|Nên giữ nguyên 18 tuổi.
+Jan, 29: Ich bin Lehrer. Wenn meine Schüler wählen dürften, würden sie sich auch mehr informieren. Das sehe ich bei Projekten im Unterricht.|Jan, 29 tuổi: Tôi là giáo viên. Nếu học sinh của tôi được bầu, các em cũng sẽ tìm hiểu nhiều hơn. Tôi thấy điều đó qua các dự án trên lớp.
+Gerda, 74: Es gibt auch viele Erwachsene, die keine Ahnung haben. Das Alter sagt nichts über den Verstand. Lasst die jungen Leute mitmachen!|Gerda, 74 tuổi: Cũng có nhiều người lớn chẳng biết gì. Tuổi tác không nói lên trí óc. Hãy để người trẻ tham gia!
+Oleg, 35: In diesem Alter lässt man sich leicht beeinflussen, zum Beispiel durch Videos im Netz. Mir wäre das zu riskant.|Oleg, 35 tuổi: Ở tuổi này dễ bị ảnh hưởng, ví dụ bởi video trên mạng. Với tôi như thế quá rủi ro.
+@q
+t|Tarek findet, dass Jugendliche mitentscheiden sollten.|R|Es geht doch um unsere Zukunft.|Tarek cho rằng thanh thiếu niên nên được cùng quyết định.
+c|Was sagt Sabine über ihre Söhne?|Politik ist ihnen nicht wichtig.;Sie wollen gern wählen.;Sie sind in einer Partei.|sicher nicht für Parteien.|Sabine nói gì về các con trai?|Chính trị không quan trọng với chúng.;Chúng rất muốn bầu cử.;Chúng ở trong một đảng.
+c|Wie begründet Jan seine Meinung?|mit Erfahrungen aus dem Unterricht;mit einem Gesetz;mit seinen eigenen Kindern|Das sehe ich bei Projekten im Unterricht.|Jan lý giải ý kiến bằng gì?|kinh nghiệm trên lớp;một điều luật;con của mình
+t|Gerda ist gegen das Wählen mit 16.|F|Lasst die jungen Leute mitmachen!|Gerda phản đối việc bầu cử ở tuổi 16.
+c|Wovor hat Oleg Angst?|dass andere die Jugendlichen beeinflussen;dass niemand wählen geht;dass Wahlen teurer werden|lässt man sich leicht beeinflussen.|Oleg sợ điều gì?|người khác gây ảnh hưởng đến thanh thiếu niên;không ai đi bầu;bầu cử tốn kém hơn
+@s Cùng một người bạn chuẩn bị lễ hội khu phố để quyên góp tiền. Bàn về địa điểm, đồ ăn, chương trình và người giúp.
+Wofür interessieren Sie sich besonders?|Anh chị đặc biệt quan tâm đến điều gì?
+Wenn ich mehr Zeit hätte, würde ich mitmachen.|Nếu có nhiều thời gian hơn tôi sẽ tham gia.
+Darüber müssen wir noch sprechen.|Chuyện đó chúng ta còn phải bàn.
+Ich möchte einen neuen Ausweis beantragen.|Tôi muốn xin cấp giấy tờ tùy thân mới.
+@sq
+Würden Sie gern ehrenamtlich arbeiten? Warum?|Ja, ich würde gern älteren Menschen helfen. Ich könnte für sie einkaufen oder ihnen vorlesen. Dabei würde ich auch besser Deutsch sprechen lernen.|Bạn có muốn làm tình nguyện không? Vì sao?|Có, tôi muốn giúp người cao tuổi. Tôi có thể đi chợ giúp hoặc đọc sách cho họ. Qua đó tôi cũng học nói tiếng Đức tốt hơn.
+Woran mussten Sie sich in Deutschland gewöhnen?|Ich musste mich daran gewöhnen, dass sonntags alle Geschäfte geschlossen sind. Am Anfang fand ich das unpraktisch, aber jetzt genieße ich die Ruhe.|Bạn đã phải làm quen với điều gì ở Đức?|Tôi phải quen với việc Chủ nhật mọi cửa hàng đóng cửa. Lúc đầu tôi thấy bất tiện, nhưng giờ tôi thích sự yên tĩnh.
+Was würden Sie in Ihrer Stadt ändern, wenn Sie Bürgermeister wären?|Wenn ich Bürgermeister wäre, würde ich mehr Radwege bauen. Außerdem wären Busse für Kinder kostenlos. Das wäre gut für Familien und für die Luft.|Bạn sẽ thay đổi gì ở thành phố nếu là thị trưởng?|Nếu là thị trưởng, tôi sẽ xây thêm đường xe đạp. Ngoài ra xe buýt miễn phí cho trẻ em. Điều đó tốt cho gia đình và cho không khí.
+@wr Trên diễn đàn có câu hỏi: „Sollte jeder junge Mensch ein Jahr lang sozial arbeiten?“ Viết ý kiến của bạn (khoảng 80 từ).|Nêu ý kiến của bạn;Đưa ra ưu và nhược điểm;Kể một ví dụ|75|100
+Ich finde ein soziales Jahr sinnvoll, aber es sollte freiwillig bleiben.|Tôi thấy một năm làm việc xã hội là có ích, nhưng nên giữ tự nguyện.
+Ein großer Vorteil ist, dass junge Leute viel über das Leben lernen. Sie übernehmen Verantwortung und lernen verschiedene Menschen kennen.|Một ưu điểm lớn là người trẻ học được nhiều về cuộc sống. Họ nhận trách nhiệm và làm quen nhiều người khác nhau.
+Eine Freundin von mir hat in einem Altenheim gearbeitet. Danach wusste sie, dass sie Ärztin werden wollte.|Một người bạn gái của tôi đã làm ở nhà dưỡng lão. Sau đó cô ấy biết mình muốn trở thành bác sĩ.
+Andererseits möchten manche sofort Geld verdienen oder studieren.|Mặt khác, một số người muốn kiếm tiền hoặc học đại học ngay.
+Wenn man alle zwingen würde, wären einige unzufrieden, und das wäre auch für die Patienten in den Krankenhäusern und Altenheimen schlecht.|Nếu bắt buộc tất cả, một số người sẽ không hài lòng, và điều đó cũng không tốt cho bệnh nhân.

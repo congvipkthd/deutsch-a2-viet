@@ -1,0 +1,125 @@
+#103|Arbeit und Bewerbung|Công việc và xin việc|Đọc tin tuyển dụng, đi phỏng vấn và miêu tả công việc.
+@w
+der Arbeitgeber, -|chủ lao động|Mein Arbeitgeber ist sehr fair.|Chủ lao động của tôi rất công bằng.
+der Arbeitnehmer, -|người lao động|Arbeitnehmer haben Recht auf Urlaub.|Người lao động có quyền nghỉ phép.
+der Arbeitsvertrag, "-e|hợp đồng lao động|Lesen Sie den Arbeitsvertrag genau.|Hãy đọc kỹ hợp đồng lao động.
+die Teilzeit|bán thời gian|Seit der Geburt arbeitet sie in Teilzeit.|Từ khi sinh con cô ấy làm bán thời gian.
+die Kündigung, -en|việc thôi việc, đơn nghỉ việc|Die Kündigung muss schriftlich sein.|Đơn nghỉ việc phải bằng văn bản.
+der Betrieb, -e|doanh nghiệp|Der Betrieb hat fünfzig Mitarbeiter.|Doanh nghiệp có năm mươi nhân viên.
+die Karriere, -n|sự nghiệp|Karriere ist ihm nicht so wichtig.|Sự nghiệp không quan trọng lắm với anh ấy.
+die Stärke, -n|điểm mạnh|Was sind Ihre Stärken?|Điểm mạnh của bạn là gì?
+die Schwäche, -n|điểm yếu|Ungeduld ist meine größte Schwäche.|Thiếu kiên nhẫn là điểm yếu lớn nhất của tôi.
+das Team, -s|nhóm làm việc|Ich arbeite gern im Team.|Tôi thích làm việc nhóm.
+der Vorgesetzte, -n|cấp trên|Mein Vorgesetzter ist im Urlaub.|Cấp trên của tôi đang nghỉ phép.
+flexibel|linh hoạt|Unsere Arbeitszeiten sind flexibel.|Giờ làm của chúng tôi linh hoạt.
+befristet|có thời hạn|Der Vertrag ist auf ein Jahr befristet.|Hợp đồng có thời hạn một năm.
+einstellen|tuyển dụng|Die Firma stellt zwanzig Leute ein.|Công ty tuyển hai mươi người.
+organisieren|tổ chức|Ich organisiere die Reisen der Firma.|Tôi tổ chức các chuyến đi của công ty.
+zusammenarbeiten|cộng tác|Wir arbeiten seit Jahren zusammen.|Chúng tôi cộng tác nhiều năm nay.
+sich beschweren über|phàn nàn về|Ein Kunde hat sich über den Service beschwert.|Một khách hàng đã phàn nàn về dịch vụ.
+sich verspäten|đến muộn|Bitte rufen Sie an, wenn Sie sich verspäten.|Hãy gọi điện nếu bạn đến muộn.
+der Personalchef, -s|trưởng phòng nhân sự|Der Personalchef stellt viele Fragen.|Trưởng phòng nhân sự hỏi nhiều câu.
+die Probezeit|thời gian thử việc|Die Probezeit dauert sechs Monate.|Thời gian thử việc kéo dài sáu tháng.
+der Lohn, "-e|tiền công|Der Lohn wird pro Stunde bezahlt.|Tiền công được trả theo giờ.
+die Gewerkschaft, -en|công đoàn|Die Gewerkschaft fordert mehr Geld.|Công đoàn đòi tăng lương.
+der Streik, -s|đình công|Wegen des Streiks fahren keine Busse.|Vì đình công nên không có xe buýt.
+die Rente, -n|lương hưu|Mit 67 geht er in Rente.|67 tuổi ông ấy nghỉ hưu.
+teamfähig|biết làm việc nhóm|Wir suchen eine teamfähige Person.|Chúng tôi tìm người biết làm việc nhóm.
+belastbar|chịu được áp lực|In diesem Beruf muss man belastbar sein.|Nghề này phải chịu được áp lực.
+qualifiziert|có trình độ chuyên môn|Qualifiziertes Personal ist selten.|Nhân lực có chuyên môn rất hiếm.
+entlassen|cho nghỉ việc|Die Firma musste zehn Leute entlassen.|Công ty phải cho mười người nghỉ việc.
+beschäftigen|thuê làm, bận tâm|Der Betrieb beschäftigt viele Frauen.|Doanh nghiệp thuê nhiều phụ nữ.
+vereinbaren|thỏa thuận, hẹn|Können wir einen Termin vereinbaren?|Chúng ta hẹn lịch được không?
+@g Relativsätze với Dativ và giới từ
+Đại từ quan hệ lấy **giống** từ danh từ đứng trước, lấy **cách** từ vai trò của nó trong câu phụ.
+: | der | die | das | số nhiều
+: Nominativ | der | die | das | die
+: Akkusativ | den | die | das | die
+: Dativ | dem | der | dem | denen
+Giới từ đứng **trước** đại từ quan hệ: mit dem, für den, bei der.
+> Der Kollege, mit dem ich arbeite, ist nett. | Người đồng nghiệp mà tôi làm cùng rất tốt.
+> Die Firma, bei der sie arbeitet, ist groß. | Công ty mà cô ấy làm việc rất lớn.
+> Die Leute, denen ich helfe, sind dankbar. | Những người mà tôi giúp rất biết ơn.
+@q
+c|Der Chef, mit ___ ich gesprochen habe, war freundlich.|dem;der;den|mit + Dativ, der Chef: dem.|Người sếp mà tôi đã nói chuyện cùng rất thân thiện.
+c|Die Firma, für ___ er arbeitet, sitzt in Bonn.|die;der;den|für + Akkusativ, die Firma: die.|Công ty mà anh ấy làm việc cho đặt ở Bonn.
+c|Die Kollegen, ___ ich geholfen habe, haben sich bedankt.|denen;die;den|helfen + Dativ số nhiều: denen.|Những đồng nghiệp mà tôi đã giúp đã cảm ơn tôi.
+g|Das ist die Stelle, um ___ ich mich beworben habe.|die|um + Akkusativ, die Stelle: die.|Đó là chỗ làm mà tôi đã nộp đơn.
+g|Der Kunde, ___ ich geantwortet habe, ist zufrieden.|dem|antworten + Dativ, der Kunde: dem.|Người khách mà tôi đã trả lời hài lòng.
+g|Das Team, in ___ sie arbeitet, ist jung.|dem|in + Dativ (Wo?), das Team: dem.|Nhóm mà cô ấy làm việc rất trẻ.
+o|Người đồng nghiệp mà tôi làm cùng rất tốt.|Der Kollege, mit dem ich arbeite, ist nett.|Giới từ mit đứng trước dem, động từ arbeite cuối câu phụ.
+f|Die Frau, mit die ich arbeite, ist neu.|Die Frau, mit der ich arbeite, ist neu.|mit + Dativ, die Frau: der.|Người phụ nữ mà tôi làm cùng là người mới.
+f|Der Betrieb, bei dem arbeite ich, ist klein.|Der Betrieb, bei dem ich arbeite, ist klein.|Trong câu quan hệ động từ đứng cuối.|Doanh nghiệp mà tôi làm việc nhỏ.
+@g Từ nối hai phần: sowohl … als auch, entweder … oder, weder … noch
+: Từ nối | Ý nghĩa
+: sowohl … als auch | cả … lẫn
+: nicht nur …, sondern auch | không chỉ … mà còn
+: entweder … oder | hoặc … hoặc
+: weder … noch | không … cũng không
+: zwar …, aber | tuy … nhưng
+**weder … noch** đã mang nghĩa phủ định, không dùng thêm nicht hoặc kein.
+> Sie spricht sowohl Deutsch als auch Englisch. | Cô ấy nói được cả tiếng Đức lẫn tiếng Anh.
+> Er hat weder Zeit noch Geld. | Anh ấy không có thời gian cũng không có tiền.
+> Die Arbeit ist zwar anstrengend, aber interessant. | Công việc tuy vất vả nhưng thú vị.
+@q
+c|Ich arbeite ___ am Samstag oder am Sonntag.|entweder;weder;sowohl|Đi với oder là entweder.|Tôi làm việc hoặc thứ Bảy hoặc Chủ nhật.
+c|Er kann weder kochen ___ backen.|noch;oder;und|weder … noch.|Anh ấy không biết nấu ăn cũng không biết nướng bánh.
+c|Das Gehalt ist ___ niedrig, aber das Team ist super.|zwar;weder;sowohl|zwar … aber: tuy … nhưng.|Lương tuy thấp nhưng nhóm làm việc rất tuyệt.
+g|Sie ist nicht nur fleißig, ___ auch zuverlässig.|sondern|nicht nur … sondern auch.|Cô ấy không chỉ chăm chỉ mà còn đáng tin cậy.
+g|Wir suchen sowohl Köche ___ auch Kellner.|als|sowohl … als auch.|Chúng tôi tìm cả đầu bếp lẫn bồi bàn.
+o|Anh ấy không có thời gian cũng không có tiền.|Er hat weder Zeit noch Geld.|weder đứng trước phần thứ nhất, noch trước phần thứ hai.
+o|Cô ấy nói được cả tiếng Đức lẫn tiếng Anh.|Sie spricht sowohl Deutsch als auch Englisch.|sowohl … als auch nối hai phần ngang nhau.
+f|Ich habe weder keine Zeit noch Lust.|Ich habe weder Zeit noch Lust.|weder đã là phủ định nên bỏ keine.|Tôi không có thời gian cũng không có hứng.
+f|Entweder kommst du heute und morgen.|Entweder kommst du heute oder morgen.|entweder luôn đi với oder.|Hoặc hôm nay hoặc ngày mai bạn đến.
+@l Im Vorstellungsgespräch
+F: Herr Tran, Sie haben sich um die Stelle als Lagerleiter beworben. Erzählen Sie bitte kurz von sich.|Anh Trần, anh đã nộp đơn vào vị trí trưởng kho. Xin anh kể ngắn gọn về mình.
+M: Gern. Ich habe eine Ausbildung zum Fachlageristen gemacht und arbeite seit fünf Jahren bei einer Möbelfirma.|Vâng. Tôi đã học nghề quản lý kho và làm ở một công ty nội thất năm năm nay.
+F: Warum möchten Sie wechseln?|Vì sao anh muốn chuyển việc?
+M: Die Firma, bei der ich arbeite, zieht nach Polen um. Außerdem würde ich gern mehr Verantwortung übernehmen.|Công ty tôi đang làm sẽ chuyển sang Ba Lan. Ngoài ra tôi muốn nhận thêm trách nhiệm.
+F: Was sind Ihre Stärken?|Điểm mạnh của anh là gì?
+M: Ich bin zuverlässig, und ich bleibe ruhig, wenn es Stress gibt.|Tôi đáng tin cậy và giữ bình tĩnh khi căng thẳng.
+F: Und eine Schwäche?|Còn điểm yếu?
+M: Ich kann schlecht Nein sagen. Daran arbeite ich gerade.|Tôi khó nói lời từ chối. Tôi đang rèn luyện điều đó.
+F: Bei uns gibt es Schichtarbeit, entweder früh oder spät. Ist das ein Problem?|Chỗ chúng tôi làm theo ca, hoặc ca sớm hoặc ca muộn. Có vấn đề gì không?
+M: Nein, aber freitags muss ich um 17 Uhr meine Tochter abholen.|Không ạ, nhưng thứ Sáu tôi phải đón con gái lúc 17 giờ.
+F: Dafür finden wir eine Lösung. Der Vertrag ist zuerst auf ein Jahr befristet. Wir melden uns bis Mittwoch.|Chúng tôi sẽ tìm giải pháp. Hợp đồng lúc đầu có thời hạn một năm. Chúng tôi sẽ báo trước thứ Tư.
+@q
+c|Warum sucht Herr Tran eine neue Arbeit?|Seine Firma zieht ins Ausland.;Er verdient zu wenig.;Er hat Streit mit dem Chef.|Die Firma zieht nach Polen um.|Vì sao anh Trần tìm việc mới?|Công ty anh chuyển ra nước ngoài.;Anh kiếm quá ít.;Anh cãi nhau với sếp.
+t|Herr Tran hat noch keine Erfahrung im Lager.|F|Anh đã học nghề kho và làm năm năm.|Anh Trần chưa có kinh nghiệm làm kho.
+c|Was fällt Herrn Tran schwer?|Nein zu sagen;ruhig zu bleiben;pünktlich zu sein|Ich kann schlecht Nein sagen.|Điều gì khó với anh Trần?|nói lời từ chối;giữ bình tĩnh;đúng giờ
+c|Wann kann Herr Tran nicht lange arbeiten?|freitags;mittwochs;am Morgen|freitags muss ich um 17 Uhr meine Tochter abholen.|Khi nào anh Trần không thể làm muộn?|thứ Sáu;thứ Tư;buổi sáng
+t|Der erste Vertrag gilt nur für ein Jahr.|R|auf ein Jahr befristet.|Hợp đồng đầu tiên chỉ có hiệu lực một năm.
+@r Vier Tage arbeiten, fünf Tage Geld?
+Die Tischlerei Holzmann in Freiburg hat etwas Ungewöhnliches ausprobiert.|Xưởng mộc Holzmann ở Freiburg đã thử một điều khác thường.
+Seit einem Jahr arbeiten die 23 Mitarbeiter nur noch von Montag bis Donnerstag, bekommen aber das gleiche Gehalt wie vorher.|Từ một năm nay 23 nhân viên chỉ làm từ thứ Hai đến thứ Năm nhưng nhận lương như trước.
+„Wir haben keine Leute mehr gefunden“, erklärt die Chefin Eva Holzmann.|„Chúng tôi không tìm được người nữa“, bà chủ Eva Holzmann giải thích.
+„Auf unsere Anzeigen kam monatelang weder eine Bewerbung noch ein Anruf.“|„Nhiều tháng trời, tin đăng của chúng tôi không có đơn xin việc cũng không có cuộc gọi nào.“
+Heute bewerben sich jede Woche mehrere Personen.|Bây giờ mỗi tuần có vài người nộp đơn.
+Allerdings sind die Arbeitstage länger geworden: Sie beginnen um sieben und enden erst um 16.30 Uhr.|Tuy nhiên ngày làm việc dài hơn: bắt đầu lúc bảy giờ và đến 16 giờ 30 mới kết thúc.
+Außerdem gibt es weniger Besprechungen und nur noch eine lange Pause.|Ngoài ra có ít cuộc họp hơn và chỉ còn một giờ nghỉ dài.
+Der Geselle Murat ist begeistert: „Freitags erledige ich alles, was sonst liegen bleibt.“|Anh thợ Murat rất hào hứng: „Thứ Sáu tôi làm xong mọi việc thường bị bỏ lại.“
+Sein älterer Kollege Dieter ist vorsichtiger: „Abends bin ich jetzt richtig kaputt.“|Đồng nghiệp lớn tuổi hơn của anh, Dieter, dè dặt hơn: „Buổi tối bây giờ tôi mệt rã rời.“
+Trotzdem möchte er nicht zurück zur alten Regelung.|Tuy vậy ông không muốn quay lại quy định cũ.
+Die Kunden haben sich an den freien Freitag gewöhnt, und die Firma verdient genauso viel wie früher.|Khách hàng đã quen với ngày thứ Sáu nghỉ, và công ty kiếm được nhiều như trước.
+@q
+c|Warum hat die Firma die Vier-Tage-Woche eingeführt?|Sie fand kein Personal.;Sie hatte zu wenig Aufträge.;Die Kunden wollten es.|Wir haben keine Leute mehr gefunden.|Vì sao công ty áp dụng tuần làm bốn ngày?|Họ không tìm được người.;Họ có quá ít đơn hàng.;Khách hàng muốn vậy.
+t|Die Mitarbeiter verdienen jetzt weniger.|F|bekommen das gleiche Gehalt wie vorher.|Nhân viên giờ kiếm ít hơn.
+c|Was hat sich noch geändert?|Die Tage sind länger.;Es gibt mehr Pausen.;Es gibt mehr Besprechungen.|sind die Arbeitstage länger geworden.|Còn điều gì thay đổi?|Ngày làm dài hơn.;Có nhiều giờ nghỉ hơn.;Có nhiều cuộc họp hơn.
+t|Dieter möchte wieder fünf Tage arbeiten.|F|Trotzdem möchte er nicht zurück.|Dieter muốn làm lại năm ngày.
+c|Wie geht es der Firma heute?|Sie verdient so viel wie vorher.;Sie verliert Kunden.;Sie muss Leute entlassen.|die Firma verdient genauso viel wie früher.|Công ty hiện giờ thế nào?|Kiếm được nhiều như trước.;Mất khách hàng.;Phải cho người nghỉ việc.
+@s Bạn đi phỏng vấn xin việc. Giới thiệu bản thân, nói điểm mạnh, hỏi về giờ làm và lương.
+Ich möchte mich um die Stelle bewerben.|Tôi muốn nộp đơn vào vị trí này.
+Ich arbeite sowohl selbstständig als auch gern im Team.|Tôi vừa làm việc tự lập vừa thích làm theo nhóm.
+Die Firma, bei der ich gearbeitet habe, war sehr klein.|Công ty mà tôi từng làm rất nhỏ.
+Wann könnte ich anfangen?|Khi nào tôi có thể bắt đầu?
+@sq
+Beschreiben Sie Ihren Beruf oder Ihren Traumberuf.|Ich möchte Krankenpflegerin werden. In diesem Beruf arbeitet man mit Menschen und hat viel Verantwortung. Die Schichtarbeit ist zwar anstrengend, aber ich finde die Arbeit sinnvoll.|Hãy miêu tả nghề của bạn hoặc nghề mơ ước.|Tôi muốn trở thành điều dưỡng. Nghề này làm việc với con người và có nhiều trách nhiệm. Làm theo ca tuy vất vả nhưng tôi thấy công việc có ý nghĩa.
+Was ist Ihnen bei der Arbeit am wichtigsten?|Nette Kollegen sind mir wichtiger als ein hohes Gehalt. Außerdem möchte ich pünktlich nach Hause gehen, weil ich Kinder habe.|Điều gì quan trọng nhất với bạn trong công việc?|Đồng nghiệp tốt quan trọng với tôi hơn lương cao. Ngoài ra tôi muốn về nhà đúng giờ vì tôi có con.
+Möchten Sie lieber im Büro oder zu Hause arbeiten?|Ich würde gern beides machen. Zu Hause kann ich mich gut konzentrieren, aber im Büro lerne ich mehr von den anderen. Drei Tage Büro wären ideal.|Bạn thích làm ở văn phòng hay ở nhà hơn?|Tôi muốn làm cả hai. Ở nhà tôi tập trung tốt, nhưng ở văn phòng tôi học được nhiều hơn từ người khác. Ba ngày ở văn phòng là lý tưởng.
+@wr Bạn có hẹn phỏng vấn với bà Keller nhưng không đến được. Viết email lịch sự (khoảng 40 từ).|Xin lỗi và nêu lý do;Đề nghị một lịch hẹn mới;Chào hỏi trang trọng|35|60
+Sehr geehrte Frau Keller,|Kính thưa bà Keller,
+vielen Dank für die Einladung zum Vorstellungsgespräch am Montag.|cảm ơn bà đã mời tôi phỏng vấn vào thứ Hai.
+Leider kann ich nicht kommen, weil ich krank bin. Das tut mir sehr leid.|Tiếc là tôi không thể đến vì bị ốm. Tôi rất xin lỗi.
+Wäre ein Termin am Donnerstag oder Freitag möglich?|Có thể hẹn vào thứ Năm hoặc thứ Sáu được không?
+Mit freundlichen Grüßen|Trân trọng
+Minh Tran|Minh Trần

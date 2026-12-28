@@ -1,4 +1,4 @@
-// Chạy thử toàn app trong Chrome với khung iPhone 17 (402x874). Dùng: node test/chayThu.js [thư mục ảnh]
+// Chạy thử toàn app trong Chrome với khung iPhone 17 (402x874). Dùng: node test/chayThu.js [thư mục ảnh]. Phần chung và A2 ở đây, từng cấp độ B1/B2 ở test/capDo.js
 const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');
 const D=path.join(__dirname,'../docs'),OUT=process.argv[2],T={html:'text/html',js:'text/javascript',css:'text/css',json:'application/json',mp3:'audio/mpeg',woff2:'font/woff2',png:'image/png',webmanifest:'application/manifest+json'};
 const srv=http.createServer((q,r)=>{let p=decodeURI(q.url.split('?')[0]).replace('/deutsch-a2-viet','');if(p.endsWith('/'))p+='index.html';const f=path.join(D,p);if(!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':T[f.split('.').pop()]||'application/octet-stream'});fs.createReadStream(f).pipe(r)});
@@ -33,7 +33,7 @@ let fail=0;const ok=(c,m)=>{console.log(c?'ĐẠT ':'HỎNG',m);if(!c)fail++};
  await p.evaluate(()=>{for(const k in S.w)S.w[k].d='2020-01-01'});await go('on');await p.click('#rw');await solve();ok(await p.evaluate(()=>due().length)===0,'ôn xong thì hết từ đến hạn');
  /* 4. kiểm tra cuối bài */
  await go('bai-2-t');await p.click('#go');await solve(n=>n%2===0);const half=await p.evaluate(()=>score('2.t'));ok(half<80&&!(await p.evaluate(()=>passed(C.units[2]))),'làm sai một nửa thì không đạt: '+half+'%');
- for(let u=0;u<13;u++){await go('bai-'+u+'-t');await p.click('#go');await solve()}ok(await p.evaluate(()=>C.units.every(passed)),'13 bài kiểm tra làm đúng đều đạt');await go('hoc');await shot('done');await p.evaluate(()=>{for(const k in S.w)S.w[k].d='2099-01-01'});
+ for(let u=0;u<13;u++){await go('bai-'+u+'-t');await p.click('#go');await solve()}ok(await p.evaluate(()=>unitsOf('A2').every(passed)),'13 bài kiểm tra làm đúng đều đạt');await go('hoc');await shot('done');await p.evaluate(()=>{for(const k in S.w)S.w[k].d='2099-01-01'});
  /* 4b. màn hình mới */
  await go('hoc');ok(await p.$$eval('.prog i',e=>e.length)===6&&!!await p.$('.wod .vi'),'trang chủ có 6 chặng và từ trong ngày');
  await p.click('[data-sug]');ok(await p.$$eval('.tk',e=>e.length)===4,'xếp lịch tạo 4 việc');await p.click('.ck');ok(await p.$$eval('.tk.ok',e=>e.length)===1,'đánh dấu xong một việc');
@@ -63,7 +63,7 @@ let fail=0;const ok=(c,m)=>{console.log(c?'ĐẠT ':'HỎNG',m);if(!c)fail++};
   if(k==='H'&&id===1){const b=await p.$('[data-pl="1.0"]');await p.evaluate(()=>{snd.play=async()=>true});await b.click();await p.waitForTimeout(50);ok(await b.isDisabled(),'Hören phần 2 chỉ nghe được một lần')}
   await p.click('#sub');if(await p.$('#sub')){await p.waitForTimeout(30);if(await p.$('#cf .note'))await p.click('#sub')}await p.waitForTimeout(80);
   if(k==='S'||k==='P'){for(let c=0;c<5;c++)await p.click(`[data-c="${c}"] button:nth-child(3)`);await p.click('#ss')}if(id===1)await shot('rev'+k)}
- const rs=await p.evaluate(()=>[1,2].map(i=>[pts(att(i)),passX(att(i))]));console.log('  ',JSON.stringify(rs));ok(rs.every(r=>r[1]),'hai đề thi thử chấm đủ 4 phần và đỗ');
+ const rs=await p.evaluate(()=>[1,2].map(i=>[pts(att(i),C.exams[i-1]),passX(att(i),C.exams[i-1])]));console.log('  ',JSON.stringify(rs));ok(rs.every(r=>r[1]),'hai đề thi thử chấm đủ 4 phần và đỗ');
  await go('thi-1');await shot('examhome');await go('td');await shot('progress');
  await p.evaluate(()=>{S.cur={id:2,sec:'L',ans:{},pl:{},end:Date.now()+1500,t:Date.now()};runSec(C.exams[1])});await p.waitForTimeout(3200);ok(/#thi-2-L/.test(p.url()),'hết giờ thì tự nộp bài');
  /* 8. lưu tiến độ và sao lưu */

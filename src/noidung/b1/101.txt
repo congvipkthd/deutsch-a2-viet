@@ -1,0 +1,132 @@
+#101|Beziehungen und Familie heute|Các mối quan hệ và gia đình ngày nay|Kể về các mối quan hệ, xung đột và những việc xảy ra trước đó.
+@w
+die Beziehung, -en|mối quan hệ|Die Beziehung zu meinen Eltern ist sehr gut.|Quan hệ của tôi với bố mẹ rất tốt.
+die Freundschaft, -en|tình bạn|Eine echte Freundschaft braucht Zeit.|Một tình bạn thật sự cần thời gian.
+das Vertrauen|sự tin tưởng|Ohne Vertrauen funktioniert keine Beziehung.|Không có sự tin tưởng thì không mối quan hệ nào tồn tại được.
+der Streit, -e|cuộc cãi nhau|Nach dem Streit haben sie nicht mehr gesprochen.|Sau cuộc cãi nhau họ không nói chuyện nữa.
+die Ehe, -n|hôn nhân|Ihre Ehe hat zwanzig Jahre gehalten.|Cuộc hôn nhân của họ kéo dài hai mươi năm.
+die Scheidung, -en|vụ ly hôn|Nach der Scheidung ist er umgezogen.|Sau khi ly hôn anh ấy đã chuyển nhà.
+der Partner, -|bạn đời, đối tác|Mein Partner arbeitet viel.|Bạn đời của tôi làm việc nhiều.
+die Erziehung|việc nuôi dạy con|Die Erziehung ist Aufgabe beider Eltern.|Nuôi dạy con là nhiệm vụ của cả bố và mẹ.
+die Verantwortung|trách nhiệm|Eltern tragen viel Verantwortung.|Bố mẹ gánh nhiều trách nhiệm.
+das Verständnis|sự thông cảm|Danke für dein Verständnis.|Cảm ơn sự thông cảm của bạn.
+der Kompromiss, -e|sự thỏa hiệp|Am Ende haben wir einen Kompromiss gefunden.|Cuối cùng chúng tôi đã tìm được một thỏa hiệp.
+das Gefühl, -e|cảm xúc, cảm giác|Er spricht selten über seine Gefühle.|Anh ấy hiếm khi nói về cảm xúc của mình.
+die Generation, -en|thế hệ|In diesem Haus leben drei Generationen.|Trong ngôi nhà này có ba thế hệ sinh sống.
+der Kontakt, -e|liên lạc|Wir haben noch Kontakt zueinander.|Chúng tôi vẫn giữ liên lạc với nhau.
+der Single, -s|người độc thân|Viele Singles leben in der Großstadt.|Nhiều người độc thân sống ở thành phố lớn.
+alleinerziehend|một mình nuôi con|Sie ist alleinerziehend und arbeitet halbtags.|Cô ấy một mình nuôi con và làm nửa ngày.
+ehrlich|thật thà|Sei bitte ehrlich zu mir.|Hãy thật lòng với tôi.
+zuverlässig|đáng tin cậy|Auf ihn kannst du zählen, er ist zuverlässig.|Bạn có thể trông cậy vào anh ấy, anh ấy đáng tin.
+eifersüchtig|ghen tuông|Er ist auf ihren Kollegen eifersüchtig.|Anh ấy ghen với đồng nghiệp của cô ấy.
+gegenseitig|lẫn nhau|Sie helfen sich gegenseitig.|Họ giúp đỡ lẫn nhau.
+verliebt|đang yêu|Seit dem Sommer ist sie verliebt.|Từ mùa hè cô ấy đang yêu.
+sich verlieben|phải lòng|Sie hat sich in ihren Nachbarn verliebt.|Cô ấy đã phải lòng anh hàng xóm.
+sich trennen|chia tay|Nach drei Jahren haben sie sich getrennt.|Sau ba năm họ đã chia tay.
+sich streiten|cãi nhau|Die Geschwister streiten sich oft.|Anh chị em hay cãi nhau.
+sich entschuldigen|xin lỗi|Du solltest dich bei ihr entschuldigen.|Bạn nên xin lỗi cô ấy.
+vertrauen|tin tưởng|Ich vertraue meinem Freund.|Tôi tin tưởng bạn trai mình.
+erziehen|nuôi dạy|Sie erziehen ihre Kinder zweisprachig.|Họ nuôi dạy con song ngữ.
+aufwachsen|lớn lên|Ich bin auf dem Land aufgewachsen.|Tôi lớn lên ở nông thôn.
+unterstützen|hỗ trợ|Meine Eltern haben mich immer unterstützt.|Bố mẹ luôn hỗ trợ tôi.
+verzeihen|tha thứ|Sie hat ihm den Fehler verziehen.|Cô ấy đã tha thứ lỗi lầm cho anh ấy.
+begleiten|đi cùng|Mein Bruder begleitet mich zum Bahnhof.|Anh trai đi cùng tôi ra ga.
+die Verlobung, -en|lễ đính hôn|Sie haben ihre Verlobung gefeiert.|Họ đã tổ chức lễ đính hôn.
+die Eifersucht|sự ghen tuông|Eifersucht kann eine Beziehung zerstören.|Ghen tuông có thể phá hỏng một mối quan hệ.
+humorvoll|hài hước|Meine Schwiegermutter ist sehr humorvoll.|Mẹ chồng tôi rất hài hước.
+sich gewöhnt haben an|đã quen với|Das Baby hat sich an die Oma gewöhnt.|Em bé đã quen với bà.
+umarmen|ôm|Zum Abschied umarmten sie sich.|Khi chia tay họ ôm nhau.
+@g Plusquamperfekt với nachdem
+**Plusquamperfekt** kể một việc xảy ra **trước** một việc khác trong quá khứ. Cấu trúc: **hatte / war + Partizip II**.
+: | haben | sein
+: ich | hatte gegessen | war gegangen
+: du | hattest gegessen | warst gegangen
+: er, sie, es | hatte gegessen | war gegangen
+: wir, sie | hatten gegessen | waren gegangen
+: ihr | hattet gegessen | wart gegangen
+**nachdem** (sau khi) mở câu phụ. Câu phụ dùng Plusquamperfekt, câu chính dùng Präteritum hoặc Perfekt.
+> Nachdem wir gegessen hatten, gingen wir spazieren. | Sau khi ăn xong chúng tôi đi dạo.
+> Der Zug war schon abgefahren, als ich am Bahnhof ankam. | Tàu đã chạy rồi khi tôi đến ga.
+@q
+c|Nachdem sie sich gestritten ___, sprachen sie nicht mehr.|hatten;haben;waren|streiten đi với haben, việc xảy ra trước: hatten.|Sau khi cãi nhau, họ không nói chuyện nữa.
+c|Als ich ankam, ___ meine Schwester schon gegangen.|war;hatte;ist|gehen đi với sein, việc xảy ra trước: war gegangen.|Khi tôi đến, chị tôi đã đi rồi.
+c|Nachdem er geheiratet hatte, ___ er nach Köln.|zog;ist gezogen worden;zieht|Câu chính sau Plusquamperfekt dùng quá khứ: zog.|Sau khi kết hôn, anh ấy chuyển đến Köln.
+g|Wir ___ uns schon vorher kennengelernt. (haben)|hatten|wir + Plusquamperfekt: hatten.|Trước đó chúng tôi đã quen nhau rồi.
+g|Nachdem ich aufgestanden ___, rief ich dich an. (sein)|war|aufstehen đi với sein: war.|Sau khi thức dậy, tôi gọi cho bạn.
+g|Nachdem sie das Studium ___ hatte, bekam sie ein Kind. (beenden)|beendet|Partizip II của beenden là beendet, không có ge-.|Sau khi học xong đại học, cô ấy sinh con.
+o|Sau khi ăn xong chúng tôi đi dạo.|Nachdem wir gegessen hatten, gingen wir spazieren.|Động từ hatten đứng cuối câu phụ, gingen đứng ngay sau dấu phẩy.
+f|Nachdem ich habe gegessen, ging ich ins Bett.|Nachdem ich gegessen hatte, ging ich ins Bett.|Câu phụ dùng Plusquamperfekt và động từ chia đứng cuối.|Sau khi ăn xong tôi đi ngủ.
+f|Der Film hatte schon angefangen, als wir kamen an.|Der Film hatte schon angefangen, als wir ankamen.|Trong câu phụ, động từ tách nhập lại: ankamen.|Phim đã bắt đầu rồi khi chúng tôi đến.
+@g Genitiv: sở hữu
+**Genitiv** trả lời câu hỏi **Wessen?** (của ai?). Danh từ giống đực và giống trung thêm **-s** hoặc **-es**.
+: | der | die | das | số nhiều
+: mạo từ | des Mannes | der Frau | des Kindes | der Kinder
+: ein / mein | meines Mannes | meiner Frau | meines Kindes | meiner Kinder
+: tính từ | des alten Mannes | der alten Frau | des kleinen Kindes | der kleinen Kinder
+Danh từ một âm tiết thường thêm **-es**: des Mannes, des Jahres. Tên riêng thêm -s, không có dấu phẩy trên: Annas Bruder.
+> Das ist das Haus meiner Großeltern. | Đó là nhà của ông bà tôi.
+> Am Ende des Jahres heiraten sie. | Cuối năm họ cưới.
+@q
+c|Das ist die Wohnung ___ Eltern.|meiner;meine;meinen|Genitiv số nhiều: meiner Eltern.|Đó là căn hộ của bố mẹ tôi.
+c|Der Name ___ Kindes ist Mia.|des;der;dem|das Kind, Genitiv: des Kindes.|Tên của đứa bé là Mia.
+c|Die Hochzeit ___ Schwester war schön.|seiner;seine;seines|die Schwester, Genitiv: seiner Schwester.|Đám cưới của em gái anh ấy rất đẹp.
+g|Am Anfang ___ Beziehung ist alles neu. (eine)|einer|die Beziehung, Genitiv: einer Beziehung.|Lúc bắt đầu một mối quan hệ, mọi thứ đều mới.
+g|Das Auto meines ___ steht vor der Tür. (Bruder)|Bruders|Giống đực thêm -s: des Bruders.|Xe của anh trai tôi đậu trước cửa.
+g|Die Meinung der ___ Generation ist wichtig. (jung)|jungen|Tính từ sau der ở Genitiv có đuôi -en.|Ý kiến của thế hệ trẻ rất quan trọng.
+o|Đó là nhà của ông bà tôi.|Das ist das Haus meiner Großeltern.|Genitiv đứng sau danh từ chính.
+f|Das ist das Auto von mein Vater.|Das ist das Auto meines Vaters.|Trong văn viết dùng Genitiv: meines Vaters. Nếu dùng von thì phải là von meinem Vater.|Đó là xe của bố tôi.
+f|Am Ende des Monat bin ich müde.|Am Ende des Monats bin ich müde.|der Monat, Genitiv thêm -s: des Monats.|Cuối tháng tôi mệt.
+@l Wie habt ihr euch kennengelernt?
+F: Sag mal, Jan, wie hast du eigentlich deine Frau kennengelernt?|Này Jan, thật ra anh quen vợ thế nào vậy?
+M: Das ist eine lustige Geschichte. Ich hatte damals gerade meine Arbeit verloren und war ziemlich traurig.|Chuyện vui lắm. Hồi đó tôi vừa mất việc nên khá buồn.
+F: Das klingt aber nicht lustig.|Nghe đâu có vui.
+M: Warte! Ein Freund hatte mich zu einem Kochkurs angemeldet, ohne mich zu fragen.|Đợi đã! Một người bạn đã đăng ký cho tôi một khóa nấu ăn mà không hỏi tôi.
+F: Und deine Frau war auch in dem Kurs?|Và vợ anh cũng học khóa đó à?
+M: Sie war die Lehrerin! Am ersten Abend habe ich die Suppe verbrannt.|Cô ấy là giáo viên! Buổi tối đầu tiên tôi đã làm cháy món súp.
+F: Oh nein! War sie böse?|Ôi không! Cô ấy có giận không?
+M: Nein, sie hat gelacht. Nachdem der Kurs zu Ende war, habe ich sie zum Essen eingeladen.|Không, cô ấy cười. Sau khi khóa học kết thúc, tôi mời cô ấy đi ăn.
+F: Hast du selbst gekocht?|Anh tự nấu à?
+M: Zum Glück nicht. Wir sind in ein italienisches Restaurant gegangen. Zwei Jahre später haben wir geheiratet.|May là không. Chúng tôi đến một nhà hàng Ý. Hai năm sau chúng tôi cưới.
+F: Und wer kocht heute bei euch?|Thế giờ ai nấu ăn ở nhà anh?
+M: Meistens ich. Sie sagt, im Beruf kocht sie schon genug.|Thường là tôi. Cô ấy bảo ở chỗ làm cô ấy nấu đủ rồi.
+@q
+c|Wer hat Jan zum Kochkurs angemeldet?|ein Freund;seine Frau;er selbst|Ein Freund hatte mich zu einem Kochkurs angemeldet.|Ai đã đăng ký khóa nấu ăn cho Jan?|một người bạn;vợ anh ấy;chính anh ấy
+t|Jan hatte vor dem Kurs seine Arbeit verloren.|R|Ich hatte damals gerade meine Arbeit verloren.|Trước khóa học Jan đã mất việc.
+c|Was war Jans Frau in dem Kurs?|die Lehrerin;eine Teilnehmerin;die Köchin im Restaurant|Sie war die Lehrerin!|Vợ Jan làm gì trong khóa học?|giáo viên;một học viên;đầu bếp của nhà hàng
+t|Beim ersten Treffen hat Jan für sie gekocht.|F|Họ đi nhà hàng Ý, Jan không nấu.|Ở buổi hẹn đầu tiên Jan đã nấu ăn cho cô ấy.
+c|Warum kocht Jan heute meistens?|Seine Frau kocht schon bei der Arbeit.;Er kocht besser als sie.;Sie kocht nicht gern.|im Beruf kocht sie schon genug.|Vì sao bây giờ Jan thường nấu ăn?|Vợ anh đã nấu ở chỗ làm rồi.;Anh nấu ngon hơn cô ấy.;Cô ấy không thích nấu ăn.
+@r Drei Generationen unter einem Dach
+Familie Brandt lebt anders als die meisten Familien in Deutschland.|Gia đình Brandt sống khác với đa số gia đình ở Đức.
+In ihrem Haus bei Kassel wohnen drei Generationen: die Großeltern, die Eltern und zwei Kinder.|Trong ngôi nhà gần Kassel của họ có ba thế hệ: ông bà, bố mẹ và hai đứa con.
+„Nachdem mein Vater einen Unfall gehabt hatte, konnte er nicht mehr allein leben“, erzählt Sabine Brandt.|„Sau khi bị tai nạn, bố tôi không thể sống một mình nữa“, Sabine Brandt kể.
+Deshalb haben sie und ihr Mann vor sechs Jahren das alte Haus der Großeltern umgebaut.|Vì vậy sáu năm trước chị và chồng đã sửa lại ngôi nhà cũ của ông bà.
+Heute hat jede Generation eine eigene Wohnung, aber der Garten und die große Küche gehören allen.|Ngày nay mỗi thế hệ có căn hộ riêng, nhưng khu vườn và căn bếp lớn là của chung.
+Die Vorteile sind klar: Die Großeltern holen die Kinder von der Schule ab, und Sabine kann wieder ganztags arbeiten.|Lợi ích rất rõ: ông bà đón cháu ở trường, và Sabine lại có thể làm việc cả ngày.
+Dafür kauft ihr Mann für alle ein und kümmert sich um den Garten.|Đổi lại chồng chị đi mua đồ cho cả nhà và chăm sóc khu vườn.
+Natürlich gibt es auch Konflikte.|Tất nhiên cũng có xung đột.
+„Meine Mutter fand unsere Erziehung am Anfang zu locker“, sagt Sabine.|„Ban đầu mẹ tôi thấy cách nuôi dạy con của chúng tôi quá thoáng“, Sabine nói.
+Einmal im Monat setzen sich deshalb alle zusammen und sprechen offen über Probleme.|Vì vậy mỗi tháng một lần cả nhà ngồi lại và nói thẳng về các vấn đề.
+Der zwölfjährige Leo ist zufrieden: „Wenn Mama schimpft, gehe ich einfach zu Oma.“|Leo mười hai tuổi thì hài lòng: „Khi mẹ mắng, cháu chỉ việc sang chỗ bà.“
+@q
+c|Warum hat die Familie das Haus umgebaut?|Der Großvater brauchte Hilfe.;Die Kinder wollten einen Garten.;Das Haus war zu teuer.|Sau tai nạn ông không thể sống một mình.|Vì sao gia đình sửa lại nhà?|Ông cần được giúp đỡ.;Bọn trẻ muốn có vườn.;Ngôi nhà quá đắt.
+t|Alle Generationen benutzen die große Küche.|R|die große Küche gehören allen.|Mọi thế hệ đều dùng căn bếp lớn.
+c|Was machen die Großeltern?|Sie holen die Kinder ab.;Sie kaufen für alle ein.;Sie arbeiten im Garten.|Die Großeltern holen die Kinder von der Schule ab.|Ông bà làm gì?|Họ đón bọn trẻ.;Họ đi mua đồ cho cả nhà.;Họ làm vườn.
+t|In der Familie gibt es nie Streit.|F|Natürlich gibt es auch Konflikte.|Trong gia đình không bao giờ có cãi vã.
+c|Was macht die Familie einmal im Monat?|Sie redet über Probleme.;Sie kocht zusammen.;Sie macht einen Ausflug.|sprechen offen über Probleme.|Mỗi tháng một lần gia đình làm gì?|Nói về các vấn đề.;Cùng nhau nấu ăn.;Đi dã ngoại.
+@s Bạn và người bạn cùng phòng cãi nhau vì việc nhà. Hãy nói chuyện, xin lỗi và cùng tìm một thỏa hiệp.
+Ich verstehe mich gut mit meinen Geschwistern.|Tôi hợp với anh chị em của mình.
+Nachdem wir umgezogen waren, haben wir den Kontakt verloren.|Sau khi chuyển nhà, chúng tôi mất liên lạc.
+Für mich ist Vertrauen das Wichtigste in einer Beziehung.|Với tôi, sự tin tưởng là điều quan trọng nhất trong một mối quan hệ.
+Können wir bitte einen Kompromiss finden?|Chúng ta có thể tìm một thỏa hiệp không?
+@sq
+Was ist Ihnen in einer Freundschaft wichtig?|Für mich ist Ehrlichkeit am wichtigsten. Ein guter Freund hört mir zu und hilft mir, wenn ich Probleme habe. Wir müssen uns nicht jeden Tag sehen.|Trong tình bạn, điều gì quan trọng với bạn?|Với tôi, sự thật thà là quan trọng nhất. Một người bạn tốt lắng nghe tôi và giúp tôi khi tôi gặp vấn đề. Chúng tôi không cần gặp nhau mỗi ngày.
+Finden Sie es gut, wenn mehrere Generationen zusammenleben?|Ja, meistens schon. Die Großeltern können auf die Kinder aufpassen, und niemand ist allein. Aber jeder braucht auch ein eigenes Zimmer.|Bạn có thấy nhiều thế hệ sống chung là tốt không?|Có, thường là vậy. Ông bà có thể trông cháu và không ai cô đơn. Nhưng mỗi người cũng cần một phòng riêng.
+Wie haben Sie Ihren besten Freund oder Ihre beste Freundin kennengelernt?|Wir haben uns in der Schule kennengelernt. Nachdem ich neu in die Klasse gekommen war, saß sie neben mir. Seitdem sind wir Freundinnen.|Bạn quen người bạn thân nhất của mình thế nào?|Chúng tôi quen nhau ở trường. Sau khi tôi mới vào lớp, bạn ấy ngồi cạnh tôi. Từ đó chúng tôi là bạn.
+@wr Bạn đã dự đám cưới của một người họ hàng. Viết email cho bạn Lena (khoảng 80 từ).|Miêu tả: đám cưới như thế nào?;Giải thích: điều gì bạn thích nhất và vì sao?;Đề nghị một buổi gặp để cho xem ảnh|75|100
+Liebe Lena,|Lena thân mến,
+wie geht es dir? Am Samstag war ich auf der Hochzeit meiner Cousine.|bạn khỏe không? Thứ Bảy mình đã dự đám cưới của chị họ mình.
+Es waren über hundert Gäste da, und das Essen war wunderbar. Nachdem wir gegessen hatten, spielte eine Band, und alle tanzten bis zum Morgen.|Có hơn một trăm khách và đồ ăn tuyệt vời. Sau khi chúng mình ăn xong, một ban nhạc chơi và mọi người nhảy đến sáng.
+Am besten hat mir die Rede meines Onkels gefallen, weil sie so lustig und ehrlich war. Sogar meine Oma hat geweint.|Mình thích nhất bài phát biểu của chú mình, vì nó rất vui và chân thành. Đến bà mình cũng khóc.
+Ich habe viele Fotos gemacht. Hast du am Sonntag Zeit? Dann könnten wir zusammen Kaffee trinken, und ich zeige dir die Bilder.|Mình đã chụp nhiều ảnh. Chủ nhật bạn có rảnh không? Chúng mình có thể cùng uống cà phê và mình cho bạn xem ảnh.
+Liebe Grüße|Thân mến
+Linh|Linh

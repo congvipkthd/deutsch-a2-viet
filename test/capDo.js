@@ -1,0 +1,48 @@
+// Chạy thử toàn bộ bài học và đề thi của một cấp độ. Dùng: node test/capDo.js B1|B2 [1|2] [thư mục ảnh]
+// Phần 1: mọi màn hình, bài tập, kiểm tra cuối bài. Phần 2: âm thanh, viết, nói, đề thi thử, tắt mạng.
+const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');
+const LV=process.argv[2]||'B1',PART=process.argv[3]||'12',OUT=process.argv[4],PORT=8200+(LV==='B2'?10:0)+PART.length*3+(+PART[0]);
+const D=path.join(__dirname,'../docs'),T={html:'text/html',js:'text/javascript',css:'text/css',json:'application/json',mp3:'audio/mpeg',woff2:'font/woff2',png:'image/png',webmanifest:'application/manifest+json'};
+const srv=http.createServer((q,r)=>{let p=decodeURI(q.url.split('?')[0]);if(p.endsWith('/'))p+='index.html';const f=path.join(D,p);if(!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':T[f.split('.').pop()]||'application/octet-stream'});fs.createReadStream(f).pipe(r)});
+let fail=0;const ok=(c,m)=>{console.log(c?'ĐẠT ':'HỎNG',LV,m);if(!c)fail++};
+(async()=>{await new Promise(r=>srv.listen(PORT,r));const br=await chromium.launch({channel:'chrome',args:['--autoplay-policy=no-user-gesture-required']});
+ const ctx=await br.newContext({viewport:{width:402,height:874},deviceScaleFactor:2,hasTouch:true,isMobile:true});const p=await ctx.newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message+' '+(e.stack||'').split('\n')[1]));
+ const shot=n=>OUT&&p.screenshot({path:OUT+'/'+LV+'-'+n+'.png'});
+ const go=async h=>{await p.evaluate(h=>{if(location.hash==='#'+h)render();else location.hash=h},h);await p.waitForTimeout(30)};
+ await p.goto('http://localhost:'+PORT+'/');await p.waitForSelector('.prog');await go('lt');await p.click(`[data-lv="${LV}"]`);ok(await p.evaluate(()=>lvNow())===LV,'chọn được cấp độ');await shot('lotrinh');
+ const ids=await p.evaluate(l=>unitsOf(l).map(u=>u.id),LV),xs=await p.evaluate(l=>examsOf(l).map(x=>x.id),LV);ok(ids.length>=10&&xs.length===2,ids.length+' bài, '+xs.length+' đề');
+ const solve=async(right=()=>true)=>{for(let n=0;n<60;n++){const s=await p.evaluate(r=>{const it=quiz.cur;const go=document.querySelector('#go');if(!go||document.querySelector('.score'))return'end';
+   if(document.querySelector('#main').dataset.lock){go.click();return'next'}
+   if(it.t==='o'){const src=document.querySelector('#src');const W=words(it.a[0]);if(!r)W.reverse();for(const w of W)[...src.children].find(b=>b.textContent===w).click()}
+   else if(it.t==='t'||it.o){const v=it.t==='t'?(r?it.a:it.a==='R'?'F':'R'):r?it.o[0]:it.o[1];[...document.querySelectorAll('.opt')].find(b=>b.dataset.v===v).click()}
+   else{const a=document.querySelector('#ans');a.value=r?it.a[0]:'Ich falsch';a.dispatchEvent(new Event('input'))}
+   if(go.disabled)return'DISABLED '+JSON.stringify(it);go.click();return'ok'},right(n));if(s==='end')return true;if(s.startsWith('DIS')){console.log(s);return false}}return false};
+ if(PART.includes('1')){
+ const routes=['hoc','lt','tv','gt','nghe','doc','np','so','lich','on','sua','thi','td',...xs.map(x=>'thi-'+x)];for(const u of ids)for(const k of['','-x0','-x1','-w','-g0','-g1','-l','-r','-s','-wr','-t'])routes.push('bai-'+u+k);
+ const wide=[],nov=[];for(const r of routes){await go(r);const x=await p.evaluate(()=>{const M=document.getElementById('main');const lone=[...M.querySelectorAll('.de')].filter(e=>!e.closest('details:not([open])')&&!e.querySelector('del')).filter(e=>{let n=e.nextElementSibling;while(n&&n.matches('button,br,.two'))n=n.nextElementSibling;return!(n&&n.matches('.vi'))});return{w:M.scrollWidth>M.clientWidth+1,n:lone.map(e=>e.textContent.slice(0,50))}});if(x.w)wide.push(r);if(x.n.length)nov.push(r+': '+x.n[0])}
+ ok(!wide.length,routes.length+' màn hình không tràn ngang '+wide.slice(0,8));ok(!nov.length,'mọi câu Đức có bản dịch ngay dưới '+nov.slice(0,6).join(' / '));
+ const tb=await p.evaluate(ids=>ids.flatMap(i=>U(i).g).flatMap(g=>g.x).filter(l=>l[0]===':').flatMap(l=>l.slice(2).split(' | ')).filter(c=>/^[A-ZÄÖÜ].*[a-zäöü]+ .+[.?!]$/.test(c)&&!C.gl[c]&&!/[ạảãàáăâđêôơưếềệểễấầậẩẫắằặẳẵọỏõòóốồộổỗớờợởỡịỉĩìíụủũùúứừựửữ]/.test(c)),ids);ok(!tb.length,'câu ví dụ trong bảng có bản dịch, thiếu '+tb.length+': '+tb.slice(0,60).join(' ;; '));
+ let all=true;for(const u of ids)for(const k of['g0','g1','l','r']){await go('bai-'+u+'-'+k);await p.click('#go');if(!await solve()||await p.evaluate(i=>score(i),u+'.'+k)!==100){all=false;console.log('  lỗi ở',u,k)}}ok(all,ids.length*4+' bộ bài tập làm đúng hết đều được 100%');
+ await go('bai-'+ids[0]+'-g1');await p.click('#go');await solve(()=>false);ok(await p.evaluate(()=>openErr().length)>=9,'làm sai thì lỗi vào sổ');await shot('sai');
+ for(const u of ids){await go('bai-'+u+'-t');await p.click('#go');await solve()}ok(await p.evaluate(ids=>ids.every(i=>passed(U(i))),ids),'kiểm tra cuối bài làm đúng đều đạt');
+ const lk=await p.evaluate(ids=>{const s=new Set;let n=0,k=0;for(const i of ids)for(const[a]of U(i).r.d)for(const w of a.match(/[A-Za-zÄÖÜäöüß]+/g)||[]){n++;meaning(w)?k++:s.add(w)}return[k,n,[...s].join(' ')]},ids);ok(lk[0]/lk[1]>.93,'tra từ bài đọc '+lk[0]+'/'+lk[1]+' '+lk[2].slice(0,700));
+ for(const[h,n]of[['hoc','home'],['bai-'+ids[2]+'-x0','np'],['bai-'+ids[3]+'-r','doc'],['bai-'+ids[5]+'-wr','viet'],['bai-'+ids[0],'bai']]){await go(h);await shot(n)}}
+ if(PART.includes('2')){
+ const aud=await p.evaluate(async([ids,xs])=>{await snd.index();const bad=[];let n=0;const ck=k=>{n++;if(!snd.find(k))bad.push(k)};for(const i of ids){const u=U(i);u.w.forEach(w=>{ck(bare(w.de));ck(w.ex)});u.l.d.forEach(l=>ck(l[0]+':'+l[1]));u.r.d.forEach(l=>ck(l[0]));u.g.forEach(g=>g.q.forEach(q=>ck(full(q))));u.s.rep.forEach(r=>ck(r[0]));u.s.q.forEach(q=>{ck(q.q);ck(q.a)})}for(const i of xs)C.exams.find(x=>x.id===i).H.forEach(h=>h.a.forEach(a=>a.forEach(l=>ck(l[0]+':'+l[1]))));return{n,bad:bad.slice(0,8),b:bad.length}},[ids,xs]);ok(!aud.b,aud.n+' mục âm thanh đều có tệp, thiếu '+aud.b+' '+aud.bad);
+ const pl=await p.evaluate(async i=>{let used=0;const o=snd.tts;snd.tts=async()=>{used++};const t=Date.now(),l=U(i).l.d.slice(0,2);const r=await snd.play(l.map(x=>({key:x[0]+':'+x[1]})),'u'+i);snd.tts=o;return{r,used,ms:Date.now()-t}},ids[0]);ok(pl.r&&!pl.used&&pl.ms>2500,'phát hội thoại từ tệp thật, '+pl.ms+' ms');
+ const bad=[];for(const i of ids){await go('bai-'+i+'-wr');const w=await p.evaluate(i=>U(i).wr,i);await p.fill('#tx',w.s);await p.click('#go');await p.waitForSelector('.fb');for(const c of await p.$$('#out input'))await c.check();await p.click('#out .btn.y');const sc=await p.evaluate(i=>score(i+'.wr'),i);if(sc<98)bad.push(i+': '+sc+' '+(await p.$$eval('#bs .chk:not(.ok)',e=>e.map(x=>x.textContent)))+' '+(await p.$$eval('#out del',e=>e.map(x=>x.textContent))).join(' | '))}ok(!bad.length,'bài viết mẫu được chấm từ 98 điểm '+bad.join('\n   '));
+ const sp=await p.evaluate(ids=>ids.flatMap(i=>U(i).s.q.map(q=>{const n=words(q.a).length,l=localCheck(q.a);return l.errors.length||n<NEED[U(i).lv]*.6?i+': '+n+' từ '+l.errors.map(e=>e.wrong+' > '+e.right).join(';'):''})).filter(Boolean),ids);ok(!sp.length,'câu trả lời mẫu không bị báo lỗi '+sp.join('\n   '));
+ await p.evaluate(()=>{snd.play=async()=>true});
+ for(const id of xs)for(const k of['L','H','S','P']){await go('thi-'+id);await p.click(`[data-go="${k}"]`);await p.waitForSelector('#ck');if(id===xs[0])await shot('de'+k);
+  const w=await p.evaluate(()=>{const M=document.getElementById('main');return M.scrollWidth>M.clientWidth+1});if(w)ok(false,'đề tràn ngang '+id+k);
+  if(k==='L'||k==='H')await p.evaluate(([id,k])=>{const x=C.exams.find(x=>x.id===id),n0=secQ(x,k).length;secQ(x,k).forEach(({q,id},n)=>{const v=n===n0-1?null:q.t==='c'?q.o[0]:q.a;if(!v)return;const s=document.querySelector(`select[data-q="${id}"]`);if(s){s.value=v;if(s.value!==v)throw Error('không có đáp án '+id);s.dispatchEvent(new Event('change'))}else[...document.querySelectorAll(`.opt[data-q="${id}"]`)].find(b=>b.dataset.v===v).click()})},[id,k]);
+  else await p.evaluate(([id,k])=>{C.exams.find(x=>x.id===id)[k].forEach((w,i)=>{const t=document.querySelector('#w'+i);t.value=w.s;t.dispatchEvent(new Event('input'))})},[id,k]);
+  if(k==='H'&&id===xs[0]){const mx=await p.evaluate(id=>C.exams.find(x=>x.id===id).H.map(h=>[h.n,h.a.length]),id);let g=true;for(let i=0;i<mx.length;i++)for(let j=0;j<mx[i][1];j++){const b=await p.$(`[data-pl="${i}.${j}"]`);for(let c=0;c<mx[i][0];c++){if(await b.isDisabled())g=false;await b.click();await p.waitForTimeout(20)}if(!await b.isDisabled())g=false}ok(g,'số lượt nghe đúng quy định '+JSON.stringify(mx))}
+  await p.click('#sub');if(await p.$('#cf .note'))await p.click('#sub');await p.waitForTimeout(80);
+  if(k==='S'||k==='P'){for(let c=0;c<5;c++)await p.click(`[data-c="${c}"] button:nth-child(3)`);await p.click('#ss')}
+  else{const r=await p.evaluate(([i,k])=>att(i).s[k],[id,k]);ok(r.n===29&&r.p===97,'đề '+id+' '+k+': 29/30 câu đúng được '+r.p+' điểm');if(id===xs[0])await shot('xem'+k)}}
+ const rs=await p.evaluate(xs=>xs.map(i=>{const x=C.exams.find(x=>x.id===i);return[pts(att(i),x),passX(att(i),x)]}),xs);ok(rs.every(r=>r[1]&&r[0].sum>=97),'hai đề chấm đủ 4 phần và đỗ '+JSON.stringify(rs));
+ ok(await p.evaluate(i=>{const x=C.exams.find(x=>x.id===i),a=JSON.parse(JSON.stringify(att(i)));a.s.H.p=57;return!passX(a,x)&&pts(a,x).low.join()==='H'},xs[0]),'một phần dưới 60 điểm thì chưa đỗ');
+ await go('thi');await shot('thi');await go('thi-'+xs[0]);await shot('dethi');await go('td');await shot('tiendo')}
+ ok(!errs.length,'không có lỗi JavaScript '+errs.slice(0,3).join(' | '));
+ await br.close();srv.close();console.log(LV,'phần',PART,fail?fail+' mục hỏng':'đều đạt');process.exit(fail?1:0)})().catch(e=>{console.error(e);process.exit(1)});

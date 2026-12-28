@@ -1,0 +1,123 @@
+#106|Medien und Werbung|Truyền thông và quảng cáo|Hiểu tin tức, miêu tả quy trình bằng câu bị động và bàn về mạng xã hội.
+@w
+die Schlagzeile, -n|tiêu đề báo|Diese Schlagzeile ist übertrieben.|Tiêu đề này bị phóng đại.
+der Zuschauer, -|khán giả|Die Zuschauer dürfen abstimmen.|Khán giả được bình chọn.
+der Zuhörer, -|thính giả|Viele Zuhörer haben angerufen.|Nhiều thính giả đã gọi điện.
+das soziale Netzwerk, die sozialen Netzwerke|mạng xã hội|Das soziale Netzwerk hat Millionen Nutzer.|Mạng xã hội này có hàng triệu người dùng.
+der Nutzer, -|người dùng|Die Nutzer können Kommentare schreiben.|Người dùng có thể viết bình luận.
+der Kommentar, -e|bình luận|Unter dem Video stehen viele Kommentare.|Dưới video có nhiều bình luận.
+die Daten (Pl.)|dữ liệu|Die App sammelt persönliche Daten.|Ứng dụng thu thập dữ liệu cá nhân.
+der Datenschutz|bảo vệ dữ liệu|Der Datenschutz ist gesetzlich geregelt.|Bảo vệ dữ liệu được luật quy định.
+die Quelle, -n|nguồn|Was ist die Quelle dieser Information?|Nguồn của thông tin này là gì?
+das Plakat, -e|áp phích|An der Haltestelle hängt ein Plakat.|Ở bến xe treo một tấm áp phích.
+das Produkt, -e|sản phẩm|Das Produkt wird im Fernsehen gezeigt.|Sản phẩm được chiếu trên ti vi.
+der Einfluss, "-e|ảnh hưởng|Werbung hat großen Einfluss auf uns.|Quảng cáo có ảnh hưởng lớn đến chúng ta.
+aktuell|hiện tại, thời sự|Hier finden Sie aktuelle Informationen.|Ở đây có thông tin cập nhật.
+überflüssig|thừa, không cần thiết|Ich finde diese Werbung überflüssig.|Tôi thấy quảng cáo này thừa.
+abhängig von|phụ thuộc vào|Viele sind vom Handy abhängig.|Nhiều người phụ thuộc vào điện thoại.
+veröffentlichen|công bố, đăng|Die Zeitung hat den Brief veröffentlicht.|Tờ báo đã đăng bức thư.
+berichten über|đưa tin về|Alle Sender berichten über das Hochwasser.|Tất cả các đài đưa tin về trận lụt.
+werben für|quảng cáo cho|Der Sportler wirbt für Joghurt.|Vận động viên quảng cáo cho sữa chua.
+hochladen|tải lên|Sie lädt jeden Tag ein Video hoch.|Mỗi ngày cô ấy tải lên một video.
+löschen|xóa|Bitte löschen Sie meine Daten.|Xin xóa dữ liệu của tôi.
+teilen|chia sẻ|Teile nie dein Passwort mit anderen.|Đừng bao giờ chia sẻ mật khẩu với người khác.
+beeinflussen|gây ảnh hưởng|Influencer beeinflussen junge Menschen.|Người có sức ảnh hưởng tác động đến giới trẻ.
+überzeugen|thuyết phục|Das Angebot hat mich nicht überzeugt.|Lời chào hàng không thuyết phục được tôi.
+die Presse|báo chí|Die Presse berichtet jeden Tag darüber.|Báo chí đưa tin về việc đó mỗi ngày.
+das Interview, -s|cuộc phỏng vấn|Die Sängerin gibt selten Interviews.|Nữ ca sĩ hiếm khi trả lời phỏng vấn.
+der Journalist, -en|nhà báo|Ein Journalist hat den Minister gefragt.|Một nhà báo đã hỏi bộ trưởng.
+die Umfrage, -n|cuộc khảo sát|Laut einer Umfrage lesen viele nur online.|Theo một khảo sát, nhiều người chỉ đọc trên mạng.
+die Anzeige, -n|quảng cáo, rao vặt|Ich habe die Anzeige in der Zeitung gelesen.|Tôi đã đọc mẩu quảng cáo trên báo.
+der Empfang|sóng, sự tiếp nhận|Hier habe ich keinen Empfang.|Ở đây tôi không có sóng.
+das Abonnement, -s|gói đăng ký dài hạn|Das Abonnement kostet zehn Euro im Monat.|Gói đăng ký giá mười euro mỗi tháng.
+glaubwürdig|đáng tin|Diese Seite ist nicht glaubwürdig.|Trang này không đáng tin.
+übertreiben|phóng đại|Die Werbung übertreibt gern.|Quảng cáo hay phóng đại.
+abonnieren|đăng ký theo dõi|Ich habe den Kanal abonniert.|Tôi đã đăng ký kênh này.
+senden|phát sóng, gửi|Der Sender sendet rund um die Uhr.|Đài phát sóng suốt ngày đêm.
+@g Passiv Präsens
+Câu bị động nhấn mạnh **việc gì được làm**, không cần nói ai làm. Cấu trúc: **werden + Partizip II**.
+: Ngôi | werden | Partizip II
+: ich | werde | gefragt
+: du | wirst | gefragt
+: er, sie, es | wird | gefragt
+: wir, sie | werden | gefragt
+: ihr | werdet | gefragt
+Tân ngữ Akkusativ của câu chủ động thành **chủ ngữ** của câu bị động. Người làm: **von + Dativ**.
+> Die Zeitung wird nachts gedruckt. | Báo được in vào ban đêm.
+> Der Artikel wird von einer Studentin geschrieben. | Bài báo do một nữ sinh viên viết.
+@q
+c|Die Nachrichten ___ jede Stunde gesendet.|werden;wird;sind geworden|die Nachrichten là số nhiều: werden.|Tin tức được phát mỗi giờ.
+c|Hier wird ein neuer Film ___.|gedreht;drehen;zu drehen|werden + Partizip II.|Ở đây một bộ phim mới đang được quay.
+c|Das Video wird ___ vielen Leuten geteilt.|von;mit;bei|Người làm trong câu bị động: von + Dativ.|Video được nhiều người chia sẻ.
+g|Das Produkt ___ im Internet verkauft. (werden)|wird|das Produkt là số ít: wird.|Sản phẩm được bán trên mạng.
+g|Die Daten werden automatisch ___. (löschen)|gelöscht|Partizip II của löschen: gelöscht.|Dữ liệu được xóa tự động.
+g|Der Artikel wird von ___ Journalistin geschrieben. (eine)|einer|von + Dativ, die Journalistin: einer.|Bài báo do một nữ nhà báo viết.
+o|Báo được in vào ban đêm.|Die Zeitung wird nachts gedruckt.|wird ở vị trí 2, gedruckt ở cuối câu.
+f|Die Fotos wird bearbeitet.|Die Fotos werden bearbeitet.|die Fotos là số nhiều: werden.|Các bức ảnh được chỉnh sửa.
+f|Der Film wird heute zeigen.|Der Film wird heute gezeigt.|Bị động cần Partizip II: gezeigt.|Hôm nay phim được chiếu.
+@g Passiv Präteritum và Passiv với động từ khuyết thiếu
+: Thì | Cấu trúc | Ví dụ
+: Präteritum | wurde + Partizip II | Das Haus wurde 1990 gebaut.
+: Modalverb | muss + Partizip II + werden | Das Handy muss repariert werden.
+Với năm tháng, sự kiện trong quá khứ thường dùng **wurde / wurden**.
+> Das Internet wurde in den USA entwickelt. | Internet được phát triển ở Mỹ.
+> Die erste Zeitung wurde in Straßburg gedruckt. | Tờ báo đầu tiên được in ở Strasbourg.
+> Die Daten müssen geschützt werden. | Dữ liệu phải được bảo vệ.
+@q
+c|Das Radio ___ im 19. Jahrhundert erfunden.|wurde;wird;würde|Quá khứ của bị động: wurde. würde là Konjunktiv II.|Radio được phát minh vào thế kỷ 19.
+c|Das Passwort muss geändert ___.|werden;worden;wird|Sau động từ khuyết thiếu: Partizip II + werden.|Mật khẩu phải được đổi.
+c|Gestern ___ zwei Artikel veröffentlicht.|wurden;wurde;werden|zwei Artikel là số nhiều, quá khứ: wurden.|Hôm qua hai bài báo đã được đăng.
+g|Die Sendung ___ letztes Jahr beendet. (werden, Präteritum)|wurde|die Sendung số ít: wurde.|Chương trình đã bị dừng năm ngoái.
+g|Diese Bilder dürfen nicht geteilt ___.|werden|dürfen + Partizip II + werden.|Những hình này không được chia sẻ.
+o|Dữ liệu phải được bảo vệ.|Die Daten müssen geschützt werden.|geschützt werden đứng cuối câu.
+o|Bộ phim được quay ở Berlin năm 2020.|Der Film wurde 2020 in Berlin gedreht.|wurde vị trí 2, gedreht cuối câu.
+f|Das Problem kann gelöst sein werden.|Das Problem kann gelöst werden.|Chỉ cần Partizip II + werden.|Vấn đề có thể được giải quyết.
+f|Das Haus würde 1950 gebaut.|Das Haus wurde 1950 gebaut.|Quá khứ là wurde, không có dấu.|Ngôi nhà được xây năm 1950.
+@l Ein Interview im Radio
+F: Bei uns im Studio ist heute der Medienlehrer Oliver Stark. Herr Stark, Sie besuchen Schulen und sprechen über Handys. Warum?|Hôm nay ở phòng thu của chúng tôi có thầy giáo truyền thông Oliver Stark. Thưa ông Stark, ông đến các trường nói về điện thoại. Vì sao vậy?
+M: Weil viele Jugendliche nicht wissen, was mit ihren Daten passiert. Sie laden Fotos hoch, und danach können die Bilder von jedem kopiert werden.|Vì nhiều thanh thiếu niên không biết điều gì xảy ra với dữ liệu của mình. Các em tải ảnh lên, rồi ảnh có thể bị bất kỳ ai sao chép.
+F: Was machen Sie in Ihrem Unterricht?|Ông làm gì trong giờ học?
+M: Zuerst zeigen mir die Schüler, wie lange sie das Handy benutzen. Der Durchschnitt liegt bei fast vier Stunden am Tag.|Đầu tiên học sinh cho tôi xem các em dùng điện thoại bao lâu. Trung bình gần bốn tiếng mỗi ngày.
+F: Sollte man Handys in der Schule verbieten?|Có nên cấm điện thoại ở trường không?
+M: Ein Verbot allein hilft nicht. Besser ist es, klare Regeln gemeinsam mit den Schülern zu finden.|Chỉ cấm thì không giúp gì. Tốt hơn là cùng học sinh tìm ra quy tắc rõ ràng.
+F: Und wie erkennt man falsche Nachrichten?|Và làm sao nhận ra tin giả?
+M: Fragen Sie immer: Wer hat das geschrieben? Gibt es noch eine zweite Quelle? Wenn nicht, sollte man die Nachricht nicht teilen.|Hãy luôn hỏi: Ai đã viết điều này? Có nguồn thứ hai không? Nếu không thì không nên chia sẻ.
+F: Was raten Sie den Eltern?|Ông khuyên gì các bậc phụ huynh?
+M: Legen Sie selbst das Handy weg, wenn Sie mit Ihren Kindern essen. Kinder machen nach, was sie sehen.|Hãy tự cất điện thoại khi ăn cùng con. Trẻ con bắt chước những gì chúng thấy.
+@q
+c|Worüber spricht Herr Stark in Schulen?|über den Umgang mit Handys;über seinen Beruf beim Radio;über gute Noten|sprechen über Handys.|Ông Stark nói về điều gì ở các trường?|cách dùng điện thoại;nghề của ông ở đài;điểm tốt
+t|Die Schüler benutzen das Handy im Durchschnitt fast vier Stunden täglich.|R|Der Durchschnitt liegt bei fast vier Stunden.|Học sinh trung bình dùng điện thoại gần bốn tiếng mỗi ngày.
+c|Was hält er von einem Handyverbot?|Es reicht allein nicht.;Es ist die beste Lösung.;Es ist ungerecht.|Ein Verbot allein hilft nicht.|Ông nghĩ gì về việc cấm điện thoại?|Chỉ cấm thì không đủ.;Là giải pháp tốt nhất.;Là bất công.
+c|Was soll man tun, bevor man eine Nachricht teilt?|eine zweite Quelle suchen;die Eltern fragen;einen Kommentar schreiben|Gibt es noch eine zweite Quelle?|Nên làm gì trước khi chia sẻ tin?|tìm nguồn thứ hai;hỏi bố mẹ;viết bình luận
+t|Er meint, dass Eltern ein Vorbild sein sollen.|R|Kinder machen nach, was sie sehen.|Ông cho rằng bố mẹ nên làm gương.
+@r Leserbriefe: Brauchen wir noch gedruckte Zeitungen?
+Helga M., 67: Ohne meine Zeitung am Frühstückstisch beginnt der Tag nicht richtig.|Helga M., 67 tuổi: Không có tờ báo trên bàn ăn sáng thì ngày mới chưa thật sự bắt đầu.
+Auf Papier kann ich mich besser konzentrieren, und ich lese auch Artikel, die ich im Internet nie angeklickt hätte.|Đọc trên giấy tôi tập trung hơn, và tôi đọc cả những bài mà trên mạng tôi sẽ không bao giờ bấm vào.
+Deniz K., 24: Ich habe noch nie eine Zeitung gekauft. Die Nachrichten von gestern werden heute gedruckt, das ist doch verrückt!|Deniz K., 24 tuổi: Tôi chưa bao giờ mua báo. Tin hôm qua hôm nay mới in, thật vô lý!
+Auf dem Handy bin ich immer aktuell informiert, und kein Baum muss dafür sterben.|Trên điện thoại tôi luôn được cập nhật, và không cái cây nào phải chết vì điều đó.
+Birgit S., 45: Bei uns auf dem Land ist das Internet oft so langsam, dass keine Seite geladen wird.|Birgit S., 45 tuổi: Ở quê chúng tôi internet thường chậm đến mức không tải được trang nào.
+Deshalb bin ich froh über die Lokalzeitung. Nur dort erfahre ich, was in unserem Dorf passiert.|Vì vậy tôi mừng vì có báo địa phương. Chỉ ở đó tôi mới biết trong làng xảy ra chuyện gì.
+Paul R., 38: Es ist mir egal, ob ich auf Papier oder am Bildschirm lese.|Paul R., 38 tuổi: Với tôi đọc trên giấy hay màn hình đều như nhau.
+Wichtig ist, dass guter Journalismus bezahlt wird. Wer alles kostenlos haben will, bekommt am Ende nur noch Werbung.|Quan trọng là báo chí chất lượng được trả tiền. Ai muốn mọi thứ miễn phí thì cuối cùng chỉ nhận được quảng cáo.
+@q
+c|Warum liest Helga lieber auf Papier?|Sie kann sich besser konzentrieren.;Sie hat kein Internet.;Es ist billiger.|Auf Papier kann ich mich besser konzentrieren.|Vì sao Helga thích đọc trên giấy hơn?|Bà tập trung tốt hơn.;Bà không có internet.;Nó rẻ hơn.
+t|Deniz findet gedruckte Zeitungen zu langsam.|R|Die Nachrichten von gestern werden heute gedruckt.|Deniz thấy báo in quá chậm.
+c|Warum braucht Birgit die Lokalzeitung?|Sie erfährt dort Neues aus dem Dorf.;Sie arbeitet dort.;Sie sucht eine Wohnung.|Nur dort erfahre ich, was in unserem Dorf passiert.|Vì sao Birgit cần báo địa phương?|Ở đó cô biết tin trong làng.;Cô làm việc ở đó.;Cô tìm nhà.
+t|Paul liest nur am Bildschirm.|F|Es ist mir egal, ob ich auf Papier oder am Bildschirm lese.|Paul chỉ đọc trên màn hình.
+c|Was ist Paul wichtig?|Man soll für guten Journalismus bezahlen.;Nachrichten sollen kostenlos sein.;Es soll mehr Werbung geben.|dass guter Journalismus bezahlt wird.|Điều gì quan trọng với Paul?|Nên trả tiền cho báo chí chất lượng.;Tin tức nên miễn phí.;Nên có nhiều quảng cáo hơn.
+@s Thảo luận với một người bạn: trẻ em mấy tuổi thì nên có điện thoại riêng? Nêu ý kiến và lý do.
+Meiner Meinung nach gibt es zu viel Werbung.|Theo tôi có quá nhiều quảng cáo.
+Das Bild wurde tausendmal geteilt.|Bức ảnh đã được chia sẻ một nghìn lần.
+Die Daten müssen besser geschützt werden.|Dữ liệu phải được bảo vệ tốt hơn.
+Da bin ich anderer Meinung als du.|Ở điểm này tôi có ý kiến khác bạn.
+@sq
+Welche Medien benutzen Sie jeden Tag und wofür?|Ich benutze vor allem mein Handy. Damit lese ich Nachrichten, schreibe meiner Familie und lerne Deutsch. Fernsehen schaue ich nur am Wochenende.|Hằng ngày bạn dùng phương tiện truyền thông nào và để làm gì?|Tôi chủ yếu dùng điện thoại. Tôi đọc tin, nhắn cho gia đình và học tiếng Đức. Ti vi tôi chỉ xem cuối tuần.
+Ab welchem Alter sollten Kinder ein eigenes Handy haben?|Ich finde zwölf Jahre richtig. Jüngere Kinder sollten draußen spielen. Wenn sie allein zur Schule fahren, reicht ein einfaches Telefon ohne Internet.|Trẻ em từ mấy tuổi nên có điện thoại riêng?|Tôi thấy mười hai tuổi là đúng. Trẻ nhỏ hơn nên chơi ngoài trời. Khi tự đi học, một chiếc điện thoại đơn giản không có internet là đủ.
+Glauben Sie, dass Werbung Sie beeinflusst?|Ja, ein bisschen schon. Wenn ich ein Produkt oft sehe, kenne ich den Namen und kaufe es eher. Bei teuren Sachen lese ich aber zuerst Kommentare.|Bạn có nghĩ quảng cáo ảnh hưởng đến mình không?|Có, một chút. Khi thấy một sản phẩm nhiều lần, tôi nhớ tên và dễ mua hơn. Nhưng với đồ đắt tiền tôi đọc bình luận trước.
+@wr Trên diễn đàn có câu hỏi: „Soll Werbung für Süßigkeiten im Fernsehen verboten werden?“ Viết ý kiến của bạn (khoảng 80 từ).|Nêu ý kiến của bạn;Đưa ra lý do;Nói bố mẹ nên làm gì|75|100
+Ich bin der Meinung, dass Werbung für Süßigkeiten nicht zwischen Kindersendungen gezeigt werden sollte.|Tôi cho rằng quảng cáo đồ ngọt không nên được chiếu giữa các chương trình thiếu nhi.
+Kleine Kinder verstehen noch nicht, dass man ihnen etwas verkaufen will. Sie glauben alles, was sie sehen.|Trẻ nhỏ chưa hiểu rằng người ta muốn bán hàng cho mình. Các em tin mọi thứ mình thấy.
+Danach gibt es im Supermarkt Streit mit den Eltern.|Sau đó ở siêu thị sẽ có cãi vã với bố mẹ.
+Ein komplettes Verbot finde ich aber übertrieben, weil Erwachsene selbst entscheiden können.|Nhưng tôi thấy cấm hoàn toàn là quá mức, vì người lớn có thể tự quyết định.
+Die Eltern haben auch Verantwortung. Sie könnten die Zeit vor dem Fernseher begrenzen und mit ihren Kindern über Werbung sprechen.|Bố mẹ cũng có trách nhiệm. Họ có thể giới hạn thời gian xem ti vi và nói chuyện với con về quảng cáo.
+Am wichtigsten ist ein gutes Vorbild zu Hause.|Quan trọng nhất là một tấm gương tốt ở nhà.

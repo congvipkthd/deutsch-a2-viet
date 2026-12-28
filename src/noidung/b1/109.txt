@@ -1,0 +1,123 @@
+#109|Umwelt und Natur|Môi trường và thiên nhiên|Nói về bảo vệ môi trường, nêu nguyên nhân và giải pháp.
+@w
+der Umweltschutz|bảo vệ môi trường|Umweltschutz beginnt zu Hause.|Bảo vệ môi trường bắt đầu từ nhà.
+das Klima|khí hậu|Das Klima verändert sich.|Khí hậu đang thay đổi.
+der Klimawandel|biến đổi khí hậu|Der Klimawandel betrifft alle Länder.|Biến đổi khí hậu ảnh hưởng đến mọi nước.
+der Verbrauch|mức tiêu thụ|Unser Verbrauch ist gesunken.|Mức tiêu thụ của chúng tôi đã giảm.
+die Verpackung, -en|bao bì|Die Verpackung ist aus Papier.|Bao bì làm bằng giấy.
+das Plastik|nhựa|Im Meer schwimmt zu viel Plastik.|Trên biển có quá nhiều nhựa.
+der Kunststoff, -e|chất dẻo|Kunststoff kann man recyceln.|Chất dẻo có thể tái chế.
+die Pfandflasche, -n|chai có tiền cọc|Bring bitte die Pfandflaschen zurück.|Hãy mang trả chai có cọc.
+die Luft|không khí|Auf dem Land ist die Luft sauber.|Ở nông thôn không khí sạch.
+das Hochwasser|lũ lụt|Das Hochwasser hat viele Häuser beschädigt.|Lũ lụt đã làm hư hại nhiều ngôi nhà.
+der Sturm, "-e|bão|Wegen des Sturms fahren keine Züge.|Vì bão nên không có tàu chạy.
+die Tierart, -en|loài động vật|Viele Tierarten sind bedroht.|Nhiều loài động vật bị đe dọa.
+die Landwirtschaft|nông nghiệp|Die Landwirtschaft braucht viel Wasser.|Nông nghiệp cần nhiều nước.
+der Verkehr|giao thông|Der Verkehr in der Stadt nimmt zu.|Giao thông trong thành phố tăng lên.
+die Folge, -n|hậu quả|Die Folgen sind noch nicht bekannt.|Hậu quả chưa được biết.
+die Ursache, -n|nguyên nhân|Was ist die Ursache des Problems?|Nguyên nhân của vấn đề là gì?
+umweltfreundlich|thân thiện môi trường|Radfahren ist umweltfreundlich.|Đi xe đạp thân thiện với môi trường.
+schädlich|có hại|Abgase sind schädlich für die Gesundheit.|Khí thải có hại cho sức khỏe.
+bedroht|bị đe dọa|Diese Vögel sind bedroht.|Loài chim này bị đe dọa.
+erneuerbar|tái tạo được|Wind ist eine erneuerbare Energie.|Gió là năng lượng tái tạo.
+nachhaltig|bền vững|Wir möchten nachhaltiger leben.|Chúng tôi muốn sống bền vững hơn.
+schützen vor|bảo vệ khỏi|Bäume schützen uns vor der Hitze.|Cây bảo vệ chúng ta khỏi cái nóng.
+trennen|phân loại, tách|In Deutschland trennt man den Müll.|Ở Đức người ta phân loại rác.
+verschmutzen|làm ô nhiễm|Die Fabrik verschmutzt den Fluss.|Nhà máy làm ô nhiễm con sông.
+verschwenden|lãng phí|Verschwende bitte kein Wasser!|Đừng lãng phí nước!
+wiederverwenden|dùng lại|Gläser kann man wiederverwenden.|Lọ thủy tinh có thể dùng lại.
+verursachen|gây ra|Autos verursachen viel Lärm.|Ô tô gây nhiều tiếng ồn.
+verbieten|cấm|Einige Städte verbieten alte Dieselautos.|Một số thành phố cấm xe diesel cũ.
+pflanzen|trồng|Die Klasse pflanzt zehn Bäume.|Lớp học trồng mười cái cây.
+die Hitze|cái nóng gay gắt|Die Hitze macht vielen zu schaffen.|Cái nóng làm nhiều người vất vả.
+die Trockenheit|sự khô hạn|Die Trockenheit schadet den Pflanzen.|Khô hạn gây hại cho cây cối.
+die Mehrwegflasche, -n|chai dùng nhiều lần|Kaufen Sie lieber Mehrwegflaschen.|Hãy mua chai dùng nhiều lần.
+das Kraftwerk, -e|nhà máy điện|Das alte Kraftwerk wird geschlossen.|Nhà máy điện cũ sẽ đóng cửa.
+@g Giới từ với Genitiv: wegen, trotz, während, statt
+: Giới từ | Ý nghĩa
+: wegen | vì
+: trotz | mặc dù
+: während | trong thời gian
+: statt, anstatt | thay vì
+: innerhalb, außerhalb | trong vòng, ngoài
+: Genitiv | der, das | die, số nhiều
+: | des, eines + s hoặc es | der, einer
+Khẩu ngữ hay dùng Dativ sau wegen, nhưng trong bài thi nên viết Genitiv.
+> Wegen des Regens bleiben wir hier. | Vì mưa nên chúng tôi ở lại đây.
+> Trotz der Kälte fährt sie Rad. | Mặc dù lạnh cô ấy vẫn đi xe đạp.
+@q
+c|Wegen ___ Sturms fällt das Konzert aus.|des;der;dem|der Sturm, Genitiv: des Sturms.|Vì bão nên buổi hòa nhạc bị hủy.
+c|___ des schlechten Wetters gingen wir spazieren.|Trotz;Wegen;Statt|Trái với mong đợi: trotz.|Mặc dù thời tiết xấu chúng tôi vẫn đi dạo.
+c|Während ___ Ferien arbeite ich im Zoo.|der;des;die|die Ferien số nhiều, Genitiv: der.|Trong kỳ nghỉ tôi làm ở vườn thú.
+g|Statt ___ Autos nehmen wir den Bus. (das)|des|das Auto, Genitiv: des Autos.|Thay vì ô tô chúng tôi đi xe buýt.
+g|Wegen ___ Hitze ist die Schule geschlossen. (die)|der|die Hitze, Genitiv: der.|Vì nóng nên trường đóng cửa.
+g|Trotz des ___ kamen alle. (der Regen)|Regens|Danh từ giống đực ở Genitiv thêm s: Regens.|Mặc dù mưa mọi người vẫn đến.
+o|Mặc dù lạnh cô ấy vẫn đi xe đạp.|Trotz der Kälte fährt sie Rad.|trotz + Genitiv, động từ vị trí 2.
+f|Wegen der Regen bleiben wir zu Hause.|Wegen des Regens bleiben wir zu Hause.|der Regen ở Genitiv: des Regens.|Vì mưa chúng tôi ở nhà.
+f|Trotz es regnet, fahren wir Rad.|Obwohl es regnet, fahren wir Rad.|trotz là giới từ, đi với danh từ. Trước cả câu phải dùng obwohl.|Mặc dù trời mưa chúng tôi vẫn đi xe đạp.
+@g ohne … zu, statt … zu, um … zu
+: Cấu trúc | Ý nghĩa
+: um … zu | để
+: ohne … zu | mà không
+: statt … zu, anstatt … zu | thay vì
+Chỉ dùng khi hai vế **cùng chủ ngữ**. Khác chủ ngữ: damit, ohne dass, statt dass.
+> Er ging, ohne das Licht auszumachen. | Anh ấy đi mà không tắt đèn.
+> Statt mit dem Auto zu fahren, nimmt sie das Rad. | Thay vì đi ô tô cô ấy đi xe đạp.
+@q
+c|Sie kauft ein, ___ Plastiktüten zu benutzen.|ohne;um;statt dass|ohne … zu: mà không.|Cô ấy đi mua đồ mà không dùng túi nhựa.
+c|Wir trennen den Müll, ___ die Umwelt zu schützen.|um;ohne;statt|um … zu: mục đích.|Chúng tôi phân loại rác để bảo vệ môi trường.
+c|___ alles wegzuwerfen, repariert er es.|Statt;Um;Ohne dass|statt … zu: thay vì.|Thay vì vứt hết anh ấy sửa lại.
+g|Er duscht kurz, um Wasser ___ sparen.|zu|um … zu + Infinitiv.|Anh ấy tắm nhanh để tiết kiệm nước.
+g|Sie ging weg, ohne die Heizung ___. (ausmachen)|auszumachen|Động từ tách: zu ở giữa.|Cô ấy đi mà không tắt lò sưởi.
+o|Anh ấy đi mà không tắt đèn.|Er ging, ohne das Licht auszumachen.|auszumachen đứng cuối.
+o|Tôi đi xe đạp để bảo vệ môi trường.|Ich fahre Rad, um die Umwelt zu schützen.|um … zu với cùng chủ ngữ ich.
+f|Ich fahre Bus, für die Umwelt zu schützen.|Ich fahre Bus, um die Umwelt zu schützen.|Mục đích với động từ dùng um … zu, không dùng für.|Tôi đi xe buýt để bảo vệ môi trường.
+f|Er geht, ohne zu sagen etwas.|Er geht, ohne etwas zu sagen.|zu + Infinitiv đứng cuối.|Anh ấy đi mà không nói gì.
+@l Eine autofreie Innenstadt?
+N: Unsere Stadt möchte ab Mai alle Autos in der Innenstadt verbieten. Wir haben auf dem Marktplatz nach Ihrer Meinung gefragt.|Từ tháng Năm thành phố chúng ta muốn cấm mọi ô tô trong trung tâm. Chúng tôi đã hỏi ý kiến quý vị ở quảng trường chợ.
+F: Ich finde das großartig. Ich wohne hier und kann wegen des Lärms kaum schlafen. Außerdem könnten die Kinder endlich draußen spielen.|Tôi thấy tuyệt vời. Tôi sống ở đây và hầu như không ngủ được vì tiếng ồn. Hơn nữa bọn trẻ cuối cùng cũng có thể chơi ngoài trời.
+N: Und Sie? Sie haben hier ein Geschäft.|Còn anh? Anh có cửa hàng ở đây.
+M: Ja, einen Blumenladen, und ich mache mir Sorgen. Viele Kunden kommen vom Land. Statt in die Stadt zu fahren, gehen sie dann in das Einkaufszentrum an der Autobahn.|Vâng, một tiệm hoa, và tôi lo lắng. Nhiều khách đến từ nông thôn. Thay vì vào thành phố, họ sẽ đến trung tâm mua sắm cạnh đường cao tốc.
+N: Was müsste die Stadt für Sie tun?|Thành phố cần làm gì cho anh?
+M: Sie müsste zuerst mehr Busse einsetzen, und zwar auch am Abend. Dann wäre ich vielleicht dafür.|Trước hết phải tăng thêm xe buýt, kể cả buổi tối. Khi đó có lẽ tôi sẽ ủng hộ.
+N: Die Stadt plant auch drei große Parkplätze am Stadtrand. Von dort soll alle zehn Minuten ein kostenloser Bus fahren.|Thành phố cũng dự định ba bãi đỗ xe lớn ở ngoại vi. Từ đó cứ mười phút sẽ có một chuyến xe buýt miễn phí.
+F: Sehen Sie, das ist doch eine gute Lösung!|Anh thấy đấy, đó là giải pháp hay mà!
+M: Wenn das wirklich klappt, gern. Aber versprochen wird immer viel.|Nếu thật sự làm được thì tốt. Nhưng hứa thì lúc nào cũng nhiều.
+@q
+c|Was plant die Stadt?|ein Autoverbot im Zentrum;ein neues Einkaufszentrum;eine neue Autobahn|alle Autos in der Innenstadt verbieten.|Thành phố dự định gì?|cấm ô tô ở trung tâm;một trung tâm mua sắm mới;một đường cao tốc mới
+c|Warum ist die Frau dafür?|Es ist ihr zu laut.;Sie hat kein Auto.;Sie arbeitet beim Bus.|wegen des Lärms kaum schlafen.|Vì sao người phụ nữ ủng hộ?|Quá ồn với cô.;Cô không có ô tô.;Cô làm ở hãng xe buýt.
+t|Der Mann hat Angst, Kunden zu verlieren.|R|ich mache mir Sorgen.|Người đàn ông sợ mất khách.
+c|Was fordert der Mann?|mehr Busse;mehr Parkplätze im Zentrum;niedrigere Mieten|zuerst mehr Busse einsetzen.|Người đàn ông yêu cầu gì?|thêm xe buýt;thêm chỗ đỗ xe ở trung tâm;tiền thuê thấp hơn
+t|Der Bus vom Parkplatz ins Zentrum kostet zehn Euro.|F|ein kostenloser Bus.|Xe buýt từ bãi đỗ vào trung tâm giá mười euro.
+@r Mein Jahr ohne Müll: Ein Blog
+Hallo, ich bin Lea, 31, und habe im Januar ein Experiment begonnen: Ich wollte ein Jahr lang fast keinen Müll produzieren.|Chào, mình là Lea, 31 tuổi, tháng Một mình bắt đầu một thử nghiệm: mình muốn một năm gần như không tạo ra rác.
+Am Anfang dachte ich, dass es vor allem teuer wird. Das Gegenteil war richtig!|Lúc đầu mình nghĩ sẽ tốn tiền. Sự thật lại ngược lại!
+Weil ich nur noch kaufe, was ich wirklich brauche, gebe ich etwa 80 Euro weniger im Monat aus.|Vì chỉ mua những gì thật sự cần, mỗi tháng mình tiêu ít hơn khoảng 80 euro.
+Meine wichtigsten Tipps: Nehmt immer eine Stofftasche und eine Dose mit. An der Käsetheke ist das inzwischen ganz normal.|Mẹo quan trọng nhất: luôn mang theo túi vải và một cái hộp. Ở quầy phô mai giờ đó là chuyện bình thường.
+Kauft auf dem Markt ein, denn dort gibt es Gemüse ohne Plastik.|Hãy mua ở chợ vì ở đó có rau không bọc nhựa.
+Waschmittel mache ich selbst, das dauert fünf Minuten.|Bột giặt mình tự làm, mất năm phút.
+Natürlich klappt nicht alles. Medikamente gibt es nur verpackt, und auf Reisen ist es wirklich schwierig.|Tất nhiên không phải việc gì cũng được. Thuốc chỉ có loại đóng gói, và khi đi du lịch thì thật khó.
+Einmal habe ich mich mit meinem Bruder gestritten, weil er mir ein Geschenk in Plastikfolie mitgebracht hat. Das tut mir heute leid.|Có lần mình cãi nhau với em trai vì em mang cho mình món quà bọc ni lông. Giờ mình thấy có lỗi.
+Man sollte andere nicht ständig belehren.|Không nên lúc nào cũng dạy đời người khác.
+Mein ganzer Müll aus zehn Monaten passt jetzt in ein großes Glas. Perfekt bin ich nicht, aber jeder kleine Schritt zählt.|Toàn bộ rác mười tháng của mình giờ vừa trong một lọ thủy tinh lớn. Mình không hoàn hảo, nhưng mỗi bước nhỏ đều có ý nghĩa.
+@q
+t|Lea braucht jetzt mehr Geld als früher.|F|gebe ich etwa 80 Euro weniger aus.|Bây giờ Lea cần nhiều tiền hơn trước.
+c|Was nimmt sie zum Einkaufen mit?|eine Tasche und eine Dose;Plastiktüten;ein großes Glas|eine Stofftasche und eine Dose.|Cô mang gì khi đi mua đồ?|túi và hộp;túi nhựa;một lọ lớn
+c|Wo ist es schwer, Müll zu vermeiden?|auf Reisen;auf dem Markt;beim Waschen|auf Reisen ist es wirklich schwierig.|Ở đâu khó tránh rác?|khi đi du lịch;ở chợ;khi giặt giũ
+c|Warum gab es Streit mit dem Bruder?|wegen der Verpackung eines Geschenks;weil er kein Geschenk hatte;weil er sie belehrt hat|ein Geschenk in Plastikfolie.|Vì sao cãi nhau với em trai?|vì bao bì món quà;vì em không có quà;vì em dạy đời cô
+t|Lea findet, dass man perfekt sein muss.|F|jeder kleine Schritt zählt.|Lea cho rằng phải hoàn hảo.
+@s Cùng một người bạn lên kế hoạch ngày dọn rác ở công viên: khi nào, cần gì, mời ai, sau đó làm gì.
+Wegen des Regens müssen wir den Termin verschieben.|Vì mưa chúng ta phải dời lịch.
+Statt zu fliegen, könnten wir den Zug nehmen.|Thay vì bay, chúng ta có thể đi tàu.
+Wir sollten weniger Plastik benutzen.|Chúng ta nên dùng ít nhựa hơn.
+Das ist umweltfreundlicher und sogar billiger.|Như vậy thân thiện môi trường hơn và còn rẻ hơn.
+@sq
+Was tun Sie im Alltag für die Umwelt?|Ich trenne meinen Müll und benutze eine Trinkflasche aus Metall. Kurze Strecken fahre ich mit dem Rad, statt den Bus zu nehmen. Außerdem mache ich das Licht aus.|Hằng ngày bạn làm gì cho môi trường?|Tôi phân loại rác và dùng bình nước bằng kim loại. Quãng ngắn tôi đi xe đạp thay vì đi xe buýt. Ngoài ra tôi tắt đèn.
+Welche Umweltprobleme gibt es in Ihrer Heimat?|In den großen Städten ist die Luft oft schlecht, weil es so viele Motorräder gibt. Während der Regenzeit gibt es auch Hochwasser. Viele junge Leute engagieren sich jetzt dagegen.|Ở quê bạn có vấn đề môi trường nào?|Ở các thành phố lớn không khí thường xấu vì có rất nhiều xe máy. Trong mùa mưa còn có lũ lụt. Nhiều bạn trẻ giờ tham gia chống lại điều đó.
+Sollte Fliegen teurer werden?|Einerseits wäre das gut für das Klima. Andererseits könnten Familien mit wenig Geld ihre Verwandten nicht mehr besuchen. Ich würde nur kurze Flüge teurer machen.|Có nên tăng giá vé máy bay không?|Một mặt điều đó tốt cho khí hậu. Mặt khác, các gia đình ít tiền sẽ không thể thăm người thân nữa. Tôi sẽ chỉ tăng giá các chuyến bay ngắn.
+@wr Trên diễn đàn có câu hỏi: „Sollen Plastiktüten überall verboten werden?“ Viết ý kiến của bạn (khoảng 80 từ).|Nêu ý kiến của bạn;Đưa ra lý do và ví dụ;Nói bạn tự làm gì|75|100
+Meiner Meinung nach ist ein Verbot von Plastiktüten richtig.|Theo tôi, cấm túi nhựa là đúng.
+Viele Menschen benutzen eine Tüte nur zehn Minuten und werfen sie dann weg. Danach liegt sie jahrelang in der Natur und schadet den Tieren.|Nhiều người chỉ dùng một chiếc túi mười phút rồi vứt đi. Sau đó nó nằm nhiều năm trong thiên nhiên và làm hại động vật.
+In meiner Heimat habe ich Strände gesehen, die wegen des Plastiks ganz schmutzig waren.|Ở quê tôi, tôi đã thấy những bãi biển rất bẩn vì nhựa.
+Natürlich sind Tüten praktisch, wenn man spontan einkauft. Trotzdem gibt es bessere Lösungen, zum Beispiel Taschen aus Stoff.|Tất nhiên túi nhựa tiện khi mua đồ bất chợt. Tuy vậy có giải pháp tốt hơn, ví dụ túi vải.
+Ich selbst habe immer eine kleine Tasche im Rucksack. So kann ich einkaufen, ohne Müll zu produzieren.|Bản thân tôi luôn có một túi nhỏ trong ba lô. Nhờ vậy tôi có thể mua đồ mà không tạo ra rác.

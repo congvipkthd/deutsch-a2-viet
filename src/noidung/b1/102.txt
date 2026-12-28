@@ -1,0 +1,130 @@
+#102|Lernen und Weiterbildung|Học tập và đào tạo thêm|Nói về việc học, ước muốn và những điều trái với mong đợi.
+@w
+die Weiterbildung, -en|đào tạo nâng cao|Die Firma bezahlt die Weiterbildung.|Công ty trả tiền khóa đào tạo nâng cao.
+das Studium|việc học đại học|Das Studium dauert mindestens drei Jahre.|Học đại học kéo dài ít nhất ba năm.
+der Abschluss, "-e|bằng tốt nghiệp|Ohne Abschluss findet man schwer eine Stelle.|Không có bằng thì khó tìm việc.
+die Voraussetzung, -en|điều kiện|Gute Deutschkenntnisse sind eine Voraussetzung.|Tiếng Đức tốt là một điều kiện.
+die Kenntnis, -se|kiến thức|Ich möchte meine Kenntnisse verbessern.|Tôi muốn nâng cao kiến thức của mình.
+die Fähigkeit, -en|khả năng|Jeder Mensch hat besondere Fähigkeiten.|Mỗi người đều có khả năng đặc biệt.
+der Teilnehmer, -|người tham gia|Der Kurs hat zwölf Teilnehmer.|Khóa học có mười hai người tham gia.
+die Gebühr, -en|lệ phí|Die Gebühr beträgt 150 Euro.|Lệ phí là 150 euro.
+der Erfolg, -e|thành công|Ich wünsche dir viel Erfolg!|Chúc bạn thành công!
+das Gedächtnis|trí nhớ|Mein Gedächtnis ist nicht besonders gut.|Trí nhớ của tôi không tốt lắm.
+der Fortschritt, -e|sự tiến bộ|Du hast große Fortschritte gemacht.|Bạn đã tiến bộ nhiều.
+die Methode, -n|phương pháp|Welche Methode hilft dir beim Lernen?|Phương pháp nào giúp bạn học?
+neugierig|tò mò|Kinder sind von Natur aus neugierig.|Trẻ con vốn tò mò.
+regelmäßig|đều đặn|Man muss regelmäßig üben.|Phải luyện tập đều đặn.
+durchfallen|trượt|Er ist zweimal durchgefallen.|Anh ấy đã trượt hai lần.
+sich vorbereiten auf|chuẩn bị cho|Wir bereiten uns auf die Prüfung vor.|Chúng tôi chuẩn bị cho kỳ thi.
+sich konzentrieren|tập trung|Bei Lärm kann ich mich nicht konzentrieren.|Ồn thì tôi không tập trung được.
+sich merken|ghi nhớ|Ich kann mir Namen schlecht merken.|Tôi khó nhớ tên người.
+verbessern|cải thiện|Ich will meine Aussprache verbessern.|Tôi muốn cải thiện phát âm.
+abbrechen|bỏ dở|Er hat das Studium abgebrochen.|Anh ấy đã bỏ dở đại học.
+beschließen|quyết định|Ich habe beschlossen, noch einmal zu studieren.|Tôi đã quyết định học đại học lần nữa.
+nachholen|học bù, làm bù|Sie holt am Abend ihren Schulabschluss nach.|Buổi tối cô ấy học bù lấy bằng phổ thông.
+die Prüfungsangst|nỗi sợ thi cử|Gegen Prüfungsangst hilft gute Vorbereitung.|Chuẩn bị tốt giúp chống lại nỗi sợ thi.
+der Lehrgang, "-e|khóa đào tạo|Der Lehrgang endet mit einer Prüfung.|Khóa đào tạo kết thúc bằng một kỳ thi.
+der Lehrling, -e|người học nghề|Der Betrieb sucht zwei Lehrlinge.|Doanh nghiệp tìm hai người học nghề.
+die Berufsschule, -n|trường nghề|Dienstags gehe ich in die Berufsschule.|Thứ Ba tôi đến trường nghề.
+der Wortschatz|vốn từ|Lesen erweitert den Wortschatz.|Đọc sách mở rộng vốn từ.
+das Missverständnis, -se|sự hiểu lầm|Das war nur ein Missverständnis.|Đó chỉ là một sự hiểu lầm.
+die Leistung, -en|thành tích|Seine Leistungen sind besser geworden.|Thành tích của cậu ấy đã tốt hơn.
+begabt|có năng khiếu|Sie ist musikalisch begabt.|Cô ấy có năng khiếu âm nhạc.
+mündlich|bằng miệng, nói|Die mündliche Prüfung dauert 15 Minuten.|Phần thi nói kéo dài 15 phút.
+schriftlich|bằng văn bản, viết|Antworten Sie bitte schriftlich.|Xin trả lời bằng văn bản.
+begreifen|hiểu ra|Endlich habe ich die Regel begriffen.|Cuối cùng tôi đã hiểu ra quy tắc.
+beibringen|dạy cho|Mein Opa hat mir Schach beigebracht.|Ông đã dạy tôi chơi cờ.
+nachschlagen|tra cứu|Unbekannte Wörter schlage ich nach.|Từ không biết tôi tra cứu.
+@g obwohl và trotzdem
+Cả hai nói về điều **trái với mong đợi**.
+**obwohl** (mặc dù) mở câu phụ, động từ đứng **cuối**. **trotzdem** (tuy vậy) mở câu chính, động từ đứng **ngay sau** nó.
+: Từ nối | Loại câu | Vị trí động từ
+: obwohl | câu phụ | cuối câu
+: trotzdem | câu chính | vị trí 2
+> Obwohl er müde ist, lernt er weiter. | Mặc dù mệt, anh ấy vẫn học tiếp.
+> Er ist müde. Trotzdem lernt er weiter. | Anh ấy mệt. Tuy vậy anh ấy vẫn học tiếp.
+@q
+c|___ sie viel gelernt hat, ist sie durchgefallen.|Obwohl;Trotzdem;Weil|Trái với mong đợi, động từ cuối câu: obwohl.|Mặc dù học nhiều, cô ấy vẫn trượt.
+c|Der Kurs ist teuer. ___ nehme ich teil.|Trotzdem;Obwohl;Deshalb|Động từ nehme đứng vị trí 2: trotzdem.|Khóa học đắt. Tuy vậy tôi vẫn tham gia.
+c|Obwohl ich keine Zeit ___, lerne ich jeden Abend.|habe;hatte ich;haben|Động từ chia theo ich và đứng cuối: habe.|Mặc dù không có thời gian, tối nào tôi cũng học.
+g|Er hat gute Noten, ___ er wenig lernt.|obwohl|Câu phụ, động từ lernt đứng cuối: obwohl.|Anh ấy có điểm tốt mặc dù học ít.
+g|Es regnet. ___ gehen wir zum Kurs.|Trotzdem|Động từ gehen đứng ngay sau: Trotzdem.|Trời mưa. Tuy vậy chúng tôi vẫn đi học.
+o|Mặc dù mệt, anh ấy vẫn học tiếp.|Obwohl er müde ist, lernt er weiter.|Câu phụ đứng trước nên động từ lernt đứng ngay sau dấu phẩy.
+o|Tuy vậy cô ấy không bỏ cuộc.|Trotzdem gibt sie nicht auf.|trotzdem chiếm vị trí 1, động từ vị trí 2.
+f|Obwohl ich bin krank, gehe ich zur Schule.|Obwohl ich krank bin, gehe ich zur Schule.|Trong câu có obwohl, động từ đứng cuối.|Mặc dù ốm, tôi vẫn đi học.
+f|Trotzdem ich habe Angst vor der Prüfung.|Trotzdem habe ich Angst vor der Prüfung.|Sau trotzdem là động từ rồi mới đến chủ ngữ.|Tuy vậy tôi vẫn sợ kỳ thi.
+@g Konjunktiv II: ước muốn và lời đề nghị lịch sự
+Dùng để nói điều **không có thật**, ước muốn hoặc câu lịch sự.
+: | sein | haben | các động từ khác
+: ich, er, sie | wäre | hätte | würde + Infinitiv
+: du | wärst | hättest | würdest + Infinitiv
+: wir, sie | wären | hätten | würden + Infinitiv
+: ihr | wärt | hättet | würdet + Infinitiv
+Động từ khuyết thiếu: könnte, müsste, dürfte, sollte, wollte.
+Ước muốn: **Ich würde gern …** hoặc **Wenn ich doch nur …!**
+> Ich würde gern Medizin studieren. | Tôi muốn học ngành y.
+> Könnten Sie mir das bitte erklären? | Ông có thể giải thích cho tôi điều đó không?
+> Wenn ich doch mehr Zeit hätte! | Giá mà tôi có nhiều thời gian hơn!
+@q
+c|Ich ___ gern besser Deutsch sprechen.|würde;wäre;hätte|Có động từ nguyên mẫu sprechen nên dùng würde.|Tôi muốn nói tiếng Đức tốt hơn.
+c|Wenn ich doch schon fertig ___!|wäre;hätte;würde|fertig sein: wäre.|Giá mà tôi đã xong rồi!
+c|___ Sie mir bitte helfen?|Könnten;Würde;Hätten|Yêu cầu lịch sự với Sie: Könnten Sie.|Ông có thể giúp tôi không?
+g|Ich ___ gern ein besseres Gedächtnis. (haben)|hätte|Ước muốn với haben: hätte.|Tôi muốn có trí nhớ tốt hơn.
+g|Wir ___ gern im Ausland studieren. (werden)|würden|wir: würden.|Chúng tôi muốn học đại học ở nước ngoài.
+g|Du ___ öfter wiederholen. (sollen, Konjunktiv II)|solltest|Lời khuyên cho du: solltest.|Bạn nên ôn lại thường xuyên hơn.
+o|Tôi muốn học ngành y.|Ich würde gern Medizin studieren.|würde ở vị trí 2, studieren ở cuối câu.
+f|Ich würde gern mehr Zeit haben würde.|Ich hätte gern mehr Zeit.|Với haben dùng thẳng hätte gern, không lặp würde.|Tôi muốn có nhiều thời gian hơn.
+f|Wenn ich doch reich bin!|Wenn ich doch reich wäre!|Điều không có thật phải dùng Konjunktiv II: wäre.|Giá mà tôi giàu!
+@l Beratung in der Volkshochschule
+M: Guten Tag, Frau Pham. Wie kann ich Ihnen helfen?|Chào chị Phạm. Tôi có thể giúp gì cho chị?
+F: Ich würde gern meinen Schulabschluss nachholen. Ich habe die Schule in Vietnam nach der neunten Klasse abgebrochen.|Tôi muốn học bù lấy bằng phổ thông. Ở Việt Nam tôi đã bỏ học sau lớp chín.
+M: Das ist eine gute Entscheidung. Arbeiten Sie im Moment?|Quyết định hay đấy. Hiện giờ chị có đi làm không?
+F: Ja, in einer Bäckerei, von vier Uhr morgens bis mittags.|Có, ở tiệm bánh, từ bốn giờ sáng đến trưa.
+M: Dann wäre der Nachmittagskurs ideal für Sie. Er findet dreimal pro Woche statt, immer von drei bis sechs.|Vậy khóa buổi chiều sẽ lý tưởng cho chị. Khóa học ba buổi một tuần, luôn từ ba đến sáu giờ.
+F: Was kostet der Kurs?|Khóa học giá bao nhiêu?
+M: Der Unterricht ist kostenlos. Sie bezahlen nur dreißig Euro für die Bücher.|Học thì miễn phí. Chị chỉ trả ba mươi euro tiền sách.
+F: Und welche Voraussetzungen gibt es?|Thế có điều kiện gì ạ?
+M: Sie brauchen Deutsch auf dem Niveau B1. Haben Sie ein Zertifikat?|Chị cần tiếng Đức trình độ B1. Chị có chứng chỉ không?
+F: Noch nicht. Die Prüfung mache ich in drei Wochen. Obwohl ich viel gelernt habe, bin ich nervös.|Chưa ạ. Ba tuần nữa tôi thi. Mặc dù đã học nhiều nhưng tôi hồi hộp.
+M: Das schaffen Sie bestimmt. Kommen Sie mit dem Ergebnis noch einmal zu mir. Der Kurs beginnt erst im September.|Chắc chắn chị làm được. Có kết quả chị quay lại gặp tôi nhé. Tháng Chín khóa học mới bắt đầu.
+@q
+c|Was möchte Frau Pham machen?|den Schulabschluss nachholen;eine Ausbildung beginnen;in einer Bäckerei arbeiten|Ich würde gern meinen Schulabschluss nachholen.|Chị Phạm muốn làm gì?|học bù lấy bằng phổ thông;bắt đầu học nghề;làm ở tiệm bánh
+t|Frau Pham arbeitet nachmittags.|F|von vier Uhr morgens bis mittags.|Chị Phạm làm việc buổi chiều.
+c|Was muss Frau Pham bezahlen?|die Bücher;den Unterricht;die Prüfung in der Schule|Sie bezahlen nur dreißig Euro für die Bücher.|Chị Phạm phải trả tiền gì?|tiền sách;tiền học;tiền thi ở trường
+t|Sie hat schon ein B1-Zertifikat.|F|Noch nicht. Ba tuần nữa chị mới thi.|Chị đã có chứng chỉ B1.
+c|Wann beginnt der Kurs?|im September;in drei Wochen;nächste Woche|Der Kurs beginnt erst im September.|Khi nào khóa học bắt đầu?|tháng Chín;ba tuần nữa;tuần sau
+@r Mit 52 noch einmal in die Schule
+Als Harald Moser 52 Jahre alt war, schloss die Firma, in der er dreißig Jahre gearbeitet hatte.|Khi Harald Moser 52 tuổi, công ty nơi ông đã làm việc ba mươi năm đóng cửa.
+„Zuerst war ich verzweifelt“, sagt der gelernte Drucker.|„Lúc đầu tôi tuyệt vọng“, người thợ in lành nghề nói.
+„Wer nimmt denn noch einen Mann in meinem Alter?“|„Ai còn nhận một người đàn ông ở tuổi tôi chứ?“
+Die Agentur für Arbeit machte ihm einen Vorschlag: eine Umschulung zum Erzieher.|Sở lao động đưa ra cho ông một đề nghị: học chuyển nghề thành giáo viên mầm non.
+Seine Freunde lachten, als er davon erzählte. Trotzdem meldete er sich an.|Bạn bè cười khi ông kể chuyện đó. Tuy vậy ông vẫn đăng ký.
+In der Klasse war er mit Abstand der Älteste, die meisten waren Anfang zwanzig.|Trong lớp ông lớn tuổi nhất, cách xa những người khác, đa số mới ngoài hai mươi.
+Das Lernen fiel ihm schwer: „Mein Gedächtnis war nicht mehr trainiert.“|Việc học với ông khó khăn: „Trí nhớ của tôi không còn được rèn luyện.“
+Jeden Morgen wiederholte er vor dem Frühstück eine Stunde lang den Stoff.|Mỗi sáng ông ôn bài một tiếng trước bữa sáng.
+Die jungen Mitschüler halfen ihm am Computer, dafür erklärte er ihnen, wie man mit Eltern spricht.|Các bạn học trẻ giúp ông dùng máy tính, đổi lại ông giảng cho họ cách nói chuyện với phụ huynh.
+Nach drei Jahren bestand Harald Moser die Prüfung mit der Note „gut“.|Sau ba năm Harald Moser đỗ kỳ thi với điểm „tốt“.
+Heute arbeitet er in einem Kindergarten in Graz.|Hiện nay ông làm ở một trường mẫu giáo tại Graz.
+„Ich verdiene weniger als früher, aber ich würde es sofort wieder machen“, sagt er.|„Tôi kiếm ít hơn trước, nhưng tôi sẽ làm lại điều đó ngay“, ông nói.
+@q
+c|Warum brauchte Harald Moser einen neuen Beruf?|Seine Firma hatte geschlossen.;Er wollte mehr verdienen.;Er war krank geworden.|schloss die Firma.|Vì sao Harald Moser cần một nghề mới?|Công ty của ông đã đóng cửa.;Ông muốn kiếm nhiều hơn.;Ông bị ốm.
+t|Seine Freunde fanden die Idee sofort gut.|F|Seine Freunde lachten.|Bạn bè ông thấy ý tưởng hay ngay lập tức.
+c|Was war für ihn schwierig?|sich Dinge zu merken;früh aufzustehen;mit Kindern zu sprechen|Mein Gedächtnis war nicht mehr trainiert.|Điều gì khó với ông?|ghi nhớ;dậy sớm;nói chuyện với trẻ con
+t|Er und die jüngeren Schüler haben sich gegenseitig geholfen.|R|Họ giúp ông dùng máy tính, ông giảng cách nói chuyện với phụ huynh.|Ông và các học viên trẻ đã giúp nhau.
+c|Wie denkt er heute über seine Entscheidung?|Sie war richtig.;Sie war ein Fehler.;Sie kam zu früh.|ich würde es sofort wieder machen.|Giờ ông nghĩ gì về quyết định của mình?|Nó đúng đắn.;Nó là sai lầm.;Nó quá sớm.
+@s Bạn đến trung tâm Volkshochschule hỏi về một khóa học buổi tối: thời gian, học phí, điều kiện, đăng ký.
+Ich würde gern an einem Abendkurs teilnehmen.|Tôi muốn tham gia một khóa học buổi tối.
+Welche Voraussetzungen gibt es für den Kurs?|Khóa học có điều kiện gì?
+Obwohl die Prüfung schwer war, habe ich bestanden.|Mặc dù kỳ thi khó, tôi đã đỗ.
+Könnten Sie das bitte noch einmal erklären?|Ông có thể giải thích lại lần nữa không?
+@sq
+Wie lernen Sie am besten Deutsch?|Ich lerne am besten mit Filmen und Musik. Außerdem schreibe ich neue Wörter auf Karten und wiederhole sie jeden Abend. Das hilft mir sehr.|Bạn học tiếng Đức hiệu quả nhất bằng cách nào?|Tôi học tốt nhất qua phim và nhạc. Ngoài ra tôi viết từ mới lên thẻ và ôn mỗi tối. Cách đó giúp tôi nhiều.
+Was würden Sie gern noch lernen? Warum?|Ich würde gern Gitarre spielen lernen, weil ich Musik liebe. Leider habe ich wenig Zeit. Vielleicht fange ich nächstes Jahr an.|Bạn còn muốn học gì nữa? Vì sao?|Tôi muốn học chơi ghi-ta vì tôi yêu âm nhạc. Tiếc là tôi có ít thời gian. Có lẽ năm sau tôi bắt đầu.
+Ist es besser, allein oder in einer Gruppe zu lernen?|Das kommt darauf an. Allein kann ich mich besser konzentrieren. In der Gruppe kann ich aber mehr sprechen, und es macht mehr Spaß.|Học một mình hay học nhóm tốt hơn?|Còn tùy. Học một mình tôi tập trung tốt hơn. Nhưng trong nhóm tôi được nói nhiều hơn và vui hơn.
+@wr Trên diễn đàn có câu hỏi: „Sollten Kinder schon in der ersten Klasse Noten bekommen?“ Viết ý kiến của bạn (khoảng 80 từ).|Nêu ý kiến của bạn;Đưa ra ít nhất một lý do;Kể kinh nghiệm riêng hoặc ở nước bạn|75|100
+Meiner Meinung nach sollten Kinder in der ersten Klasse noch keine Noten bekommen.|Theo ý kiến tôi, trẻ em lớp một chưa nên bị chấm điểm.
+In diesem Alter sollen sie neugierig bleiben und Freude am Lernen haben.|Ở tuổi này các em nên giữ sự tò mò và niềm vui học tập.
+Schlechte Noten machen vielen Kindern Angst, und dann lernen sie nur noch für die Eltern.|Điểm kém làm nhiều em sợ, và khi đó các em chỉ còn học vì bố mẹ.
+In meiner Heimat gab es früher schon in der ersten Klasse Noten. Ich war oft nervös, obwohl ich fleißig war.|Ở quê tôi ngày trước lớp một đã có điểm. Tôi thường hồi hộp dù rất chăm chỉ.
+Natürlich möchten die Eltern wissen, was ihr Kind kann. Dafür würde aber ein Gespräch mit der Lehrerin reichen.|Tất nhiên bố mẹ muốn biết con mình làm được gì. Nhưng một cuộc nói chuyện với cô giáo là đủ.
+Noten sind später noch früh genug wichtig.|Sau này điểm số mới quan trọng cũng chưa muộn.

@@ -1,0 +1,127 @@
+#107|Reisen und Unterwegs|Du lịch và đi lại|Kể về một chuyến đi, giải quyết sự cố và dùng các từ nối thời gian.
+@w
+das Reiseziel, -e|điểm đến|Vietnam ist ein beliebtes Reiseziel.|Việt Nam là điểm đến được ưa thích.
+der Aufenthalt, -e|thời gian lưu lại|Wir wünschen einen angenehmen Aufenthalt.|Chúc quý khách lưu trú vui vẻ.
+die Buchung, -en|việc đặt chỗ|Ich habe die Buchung per E-Mail bekommen.|Tôi đã nhận xác nhận đặt chỗ qua email.
+die Reservierung, -en|việc đặt trước|Die Reservierung läuft auf den Namen Pham.|Đặt trước theo tên Phạm.
+die Grenze, -n|biên giới|An der Grenze wurden wir kontrolliert.|Chúng tôi bị kiểm tra ở biên giới.
+der Reiseführer, -|sách hướng dẫn, hướng dẫn viên|Der Reiseführer empfiehlt dieses Museum.|Sách hướng dẫn khuyên nên đến bảo tàng này.
+die Rundreise, -n|chuyến đi vòng quanh|Wir machen eine Rundreise durch Italien.|Chúng tôi đi một vòng quanh nước Ý.
+die Gegend, -en|vùng|Die Gegend ist sehr ruhig.|Vùng này rất yên tĩnh.
+die Küste, -n|bờ biển|Das Dorf liegt direkt an der Küste.|Ngôi làng nằm ngay bờ biển.
+das Abenteuer, -|cuộc phiêu lưu|Die Wanderung war ein echtes Abenteuer.|Chuyến đi bộ là một cuộc phiêu lưu thật sự.
+die Panne, -n|sự cố hỏng xe|Auf der Autobahn hatten wir eine Panne.|Chúng tôi bị hỏng xe trên đường cao tốc.
+ausgebucht|hết chỗ|Das Hotel ist leider ausgebucht.|Khách sạn tiếc là đã hết chỗ.
+unterwegs|trên đường đi|Wir waren zwei Wochen unterwegs.|Chúng tôi đi đường hai tuần.
+einheimisch|bản địa|Ich esse gern einheimische Gerichte.|Tôi thích ăn món bản địa.
+abenteuerlich|mạo hiểm, ly kỳ|Die Fahrt durch die Berge war abenteuerlich.|Chuyến xe qua núi thật ly kỳ.
+sich erkundigen nach|hỏi thăm thông tin|Ich erkundige mich nach dem nächsten Zug.|Tôi hỏi về chuyến tàu tiếp theo.
+stornieren|hủy đặt chỗ|Kann man die Reise kostenlos stornieren?|Có thể hủy chuyến đi miễn phí không?
+sich verlaufen|đi lạc|In der Altstadt haben wir uns verlaufen.|Chúng tôi bị lạc trong phố cổ.
+landen|hạ cánh|Das Flugzeug ist pünktlich gelandet.|Máy bay đã hạ cánh đúng giờ.
+abfliegen|cất cánh|Wann fliegt ihr ab?|Mấy giờ các bạn bay?
+verreisen|đi du lịch xa|Im August verreisen viele Familien.|Tháng Tám nhiều gia đình đi du lịch.
+genießen|tận hưởng|Wir haben die Ruhe genossen.|Chúng tôi đã tận hưởng sự yên tĩnh.
+der Schaffner, -|người soát vé|Der Schaffner kontrolliert die Fahrkarten.|Người soát vé kiểm tra vé.
+die Rückfahrt, -en|chuyến về|Auf der Rückfahrt schliefen alle.|Trên đường về mọi người đều ngủ.
+die Landschaft, -en|phong cảnh|Die Landschaft war wunderschön.|Phong cảnh thật đẹp.
+die Pension, -en|nhà nghỉ|Wir wohnten in einer kleinen Pension.|Chúng tôi ở một nhà nghỉ nhỏ.
+die Umleitung, -en|đường vòng|Wegen der Baustelle gibt es eine Umleitung.|Vì công trường nên có đường vòng.
+die Ermäßigung, -en|giảm giá vé|Für Schüler gibt es eine Ermäßigung.|Học sinh được giảm giá vé.
+das Andenken, -|quà lưu niệm|Ich habe ein Andenken gekauft.|Tôi đã mua một món quà lưu niệm.
+die Fähre, -n|phà|Die Fähre bringt uns auf die Insel.|Phà đưa chúng tôi ra đảo.
+der Rucksack, "-e|ba lô|Mein Rucksack ist viel zu schwer.|Ba lô của tôi quá nặng.
+entspannt|thư thái|Nach dem Urlaub sind alle entspannt.|Sau kỳ nghỉ mọi người đều thư thái.
+@g Präteritum: kể chuyện bằng văn viết
+Khi viết báo, truyện, email kể chuyện, tiếng Đức thường dùng **Präteritum**.
+: Loại | Ví dụ | ich, er | wir, sie
+: đều | machen | machte | machten
+: bất quy tắc | fahren | fuhr | fuhren
+: hỗn hợp | denken | dachte | dachten
+Cần nhớ: gehen, **ging**; kommen, **kam**; sehen, **sah**; finden, **fand**; bleiben, **blieb**; nehmen, **nahm**; schlafen, **schlief**; geben, **gab**; fliegen, **flog**.
+Ngôi ich và er luôn giống nhau, không có đuôi t.
+> Wir kamen spät an und fanden kein Hotel. | Chúng tôi đến muộn và không tìm được khách sạn.
+@q
+c|Letztes Jahr ___ wir nach Portugal.|flogen;fliegten;fliegen|fliegen là bất quy tắc: flog, flogen.|Năm ngoái chúng tôi bay sang Bồ Đào Nha.
+c|Er ___ drei Tage im Hotel.|blieb;bleibte;bliebt|bleiben, blieb. Ngôi er không có đuôi.|Anh ấy ở khách sạn ba ngày.
+c|Wir ___ lange auf den Bus.|warteten;wartten;wartet|warten có gốc tận cùng là t nên thêm e: warteten.|Chúng tôi đã đợi xe buýt lâu.
+g|Am Abend ___ wir am Strand spazieren. (gehen)|gingen|gehen, ging, wir gingen.|Buổi tối chúng tôi đi dạo ở bãi biển.
+g|Ich ___ den Zug um acht. (nehmen)|nahm|nehmen, nahm.|Tôi đi chuyến tàu lúc tám giờ.
+g|Es ___ leider kein warmes Wasser. (geben)|gab|geben, gab: es gab.|Tiếc là không có nước nóng.
+o|Chúng tôi đến muộn và không tìm được khách sạn.|Wir kamen spät an und fanden kein Hotel.|ankommen tách ra: kamen … an.
+f|Er sieht gestern das Meer zum ersten Mal.|Er sah gestern das Meer zum ersten Mal.|gestern là quá khứ: sah.|Hôm qua anh ấy lần đầu nhìn thấy biển.
+f|Ich denkte oft an die Reise.|Ich dachte oft an die Reise.|denken là động từ hỗn hợp: dachte.|Tôi hay nghĩ đến chuyến đi.
+@g Từ nối thời gian: während, bevor, bis, seitdem, sobald
+Tất cả đều mở đầu **câu phụ**, động từ ở **cuối**.
+: Từ nối | Ý nghĩa
+: während | trong khi
+: bevor | trước khi
+: nachdem | sau khi
+: bis | cho đến khi
+: seitdem, seit | từ khi
+: sobald | ngay khi
+: als | khi (một lần trong quá khứ)
+: wenn | khi (lặp lại hoặc tương lai)
+> Während wir warteten, begann es zu regnen. | Trong khi chúng tôi đợi thì trời bắt đầu mưa.
+> Ruf mich an, sobald du gelandet bist! | Gọi cho tôi ngay khi bạn hạ cánh!
+@q
+c|___ wir abfahren, müssen wir tanken.|Bevor;Während;Bis|Đổ xăng xảy ra trước khi đi: bevor.|Trước khi khởi hành chúng ta phải đổ xăng.
+c|Warte hier, ___ ich zurückkomme.|bis;seitdem;bevor|bis: cho đến khi.|Đợi ở đây cho đến khi tôi quay lại.
+c|___ ich ein Kind war, fuhren wir immer ans Meer.|Als;Wenn;Während|Một giai đoạn trong quá khứ: als.|Khi tôi còn nhỏ, chúng tôi luôn đi biển.
+g|___ sie in Berlin wohnt, geht sie oft ins Museum. (từ khi)|Seitdem;Seit|seitdem hoặc seit: từ khi.|Từ khi sống ở Berlin cô ấy hay đi bảo tàng.
+g|___ er fuhr, schlief ich. (trong khi)|Während|während: hai việc cùng lúc.|Trong khi anh ấy lái xe thì tôi ngủ.
+o|Gọi cho tôi ngay khi bạn hạ cánh!|Ruf mich an, sobald du gelandet bist!|bist đứng cuối câu phụ.
+o|Trước khi đi ngủ, tôi đọc một cuốn sách.|Bevor ich schlafen gehe, lese ich ein Buch.|Câu phụ đứng trước nên động từ chính đứng ngay sau dấu phẩy.
+f|Während ich wartete, ich trank einen Kaffee.|Während ich wartete, trank ich einen Kaffee.|Sau câu phụ, động từ đứng trước chủ ngữ.|Trong khi đợi tôi uống cà phê.
+f|Bevor wir fahren los, essen wir etwas.|Bevor wir losfahren, essen wir etwas.|Trong câu phụ động từ tách viết liền ở cuối.|Trước khi lên đường chúng ta ăn gì đó.
+@l Pech auf der Reise
+M: Na, Linh, wie war euer Urlaub in Kroatien?|Này Linh, kỳ nghỉ của các bạn ở Croatia thế nào?
+F: Am Ende wunderschön, aber der Anfang war eine Katastrophe!|Cuối cùng thì tuyệt đẹp, nhưng lúc đầu là một thảm họa!
+M: Was ist denn passiert?|Chuyện gì đã xảy ra?
+F: Kurz vor der Grenze hatten wir eine Panne. Wir standen zwei Stunden auf der Autobahn, bis endlich Hilfe kam.|Ngay trước biên giới xe bị hỏng. Chúng tôi đứng hai tiếng trên đường cao tốc cho đến khi có người đến giúp.
+M: Und dann?|Rồi sao nữa?
+F: Das Auto musste in die Werkstatt, und wir mussten eine Nacht in einem kleinen Dorf bleiben. Alle Zimmer waren ausgebucht.|Xe phải vào xưởng, và chúng tôi phải ở lại một đêm trong một ngôi làng nhỏ. Mọi phòng đều hết chỗ.
+M: Habt ihr im Auto geschlafen?|Các bạn ngủ trong xe à?
+F: Nein, eine ältere Frau hat uns eingeladen. Sie hat sogar für uns gekocht. Wir schreiben uns heute noch!|Không, một bà lớn tuổi đã mời chúng tôi. Bà còn nấu ăn cho chúng tôi. Đến giờ chúng tôi vẫn viết thư cho nhau!
+M: Das ist ja nett. Und das Meer?|Thật tốt bụng. Còn biển thì sao?
+F: Herrlich! Wir waren jeden Tag schwimmen und haben eine Bootstour zu den Inseln gemacht. Nächstes Jahr fahren wir wieder hin, aber mit dem Zug.|Tuyệt vời! Ngày nào chúng tôi cũng bơi và đi thuyền ra các đảo. Năm sau chúng tôi lại đi, nhưng bằng tàu hỏa.
+@q
+c|Was passierte vor der Grenze?|Das Auto ging kaputt.;Es gab einen Unfall.;Sie verloren ihr Gepäck.|Kurz vor der Grenze hatten wir eine Panne.|Điều gì xảy ra trước biên giới?|Xe bị hỏng.;Có tai nạn.;Họ mất hành lý.
+c|Wo haben sie die erste Nacht geschlafen?|bei einer fremden Frau;im Auto;in einem Hotel|eine ältere Frau hat uns eingeladen.|Đêm đầu họ ngủ ở đâu?|nhà một bà lạ;trong xe;trong khách sạn
+t|Linh hat noch Kontakt zu der Frau.|R|Wir schreiben uns heute noch!|Linh vẫn còn liên lạc với bà.
+t|Am Meer war das Wetter zu schlecht zum Schwimmen.|F|Wir waren jeden Tag schwimmen.|Ở biển thời tiết quá xấu để bơi.
+c|Was wollen sie nächstes Jahr anders machen?|mit dem Zug fahren;in ein anderes Land fahren;länger bleiben|aber mit dem Zug.|Năm sau họ muốn làm khác điều gì?|đi tàu hỏa;đến nước khác;ở lại lâu hơn
+@r Mit dem Rad von Hamburg nach Hanoi
+Als Jonas Reuter seinen Eltern von seinem Plan erzählte, lachten sie. Er wollte mit dem Fahrrad nach Vietnam fahren.|Khi Jonas Reuter kể kế hoạch cho bố mẹ, họ bật cười. Anh muốn đạp xe sang Việt Nam.
+Zwei Jahre später stand der 29-Jährige wirklich am Hoan-Kiem-See, müde, aber glücklich.|Hai năm sau, chàng trai 29 tuổi thật sự đứng bên Hồ Hoàn Kiếm, mệt nhưng hạnh phúc.
+Er hatte vorher lange gespart und seine Wohnung vermietet. Für die 14 000 Kilometer brauchte er elf Monate.|Trước đó anh đã tiết kiệm lâu và cho thuê căn hộ. Anh cần mười một tháng cho 14 000 cây số.
+Unterwegs schlief er meistens im Zelt. Oft luden ihn aber auch Familien zum Essen ein, obwohl sie seine Sprache nicht verstanden.|Trên đường anh chủ yếu ngủ trong lều. Nhưng nhiều gia đình cũng mời anh ăn cơm dù không hiểu tiếng anh.
+„Mit Händen und Fotos kann man fast alles erklären“, sagt er.|„Dùng tay và ảnh có thể giải thích gần như mọi thứ“, anh nói.
+Schwierig wurde es im Winter in den Bergen. Dort wurde er krank und musste drei Wochen in einem Dorf bleiben, bis er wieder gesund war.|Khó khăn đến vào mùa đông trên núi. Ở đó anh bị ốm và phải ở lại một ngôi làng ba tuần cho đến khi khỏe lại.
+Damals dachte er zum ersten und einzigen Mal ans Aufgeben.|Đó là lần đầu tiên và duy nhất anh nghĩ đến việc bỏ cuộc.
+Zurück nach Deutschland nahm er das Flugzeug, denn sein Geld war zu Ende.|Về Đức anh đi máy bay vì đã hết tiền.
+Jetzt schreibt Jonas ein Buch über die Reise. Und seine Eltern? Die haben sich gerade neue Fahrräder gekauft.|Bây giờ Jonas viết sách về chuyến đi. Còn bố mẹ anh? Họ vừa mua xe đạp mới.
+@q
+t|Die Eltern fanden den Plan sofort gut.|F|lachten sie.|Bố mẹ thấy kế hoạch hay ngay lập tức.
+c|Wie lange dauerte die Fahrt nach Hanoi?|elf Monate;zwei Jahre;drei Wochen|brauchte er elf Monate.|Chuyến đi đến Hà Nội kéo dài bao lâu?|mười một tháng;hai năm;ba tuần
+c|Wo übernachtete er meistens?|im Zelt;bei Familien;in Hotels|schlief er meistens im Zelt.|Anh thường ngủ ở đâu?|trong lều;nhà các gia đình;khách sạn
+c|Warum wollte er einmal aufgeben?|Er war krank.;Er hatte kein Geld.;Sein Rad war kaputt.|Dort wurde er krank.|Vì sao có lần anh muốn bỏ cuộc?|Anh bị ốm.;Anh hết tiền.;Xe đạp hỏng.
+t|Er fuhr mit dem Fahrrad nach Hause zurück.|F|nahm er das Flugzeug.|Anh đạp xe về nhà.
+@s Lập kế hoạch với một người bạn cho chuyến đi cuối tuần: đi đâu, đi bằng gì, ngủ ở đâu, mang theo gì.
+Als wir ankamen, war das Hotel schon ausgebucht.|Khi chúng tôi đến, khách sạn đã hết chỗ.
+Wollen wir lieber mit dem Zug fahren?|Hay chúng ta đi tàu hỏa nhé?
+Mein Gepäck ist leider nicht angekommen.|Hành lý của tôi tiếc là chưa đến.
+Während der Fahrt haben wir viel gelacht.|Trong chuyến đi chúng tôi đã cười rất nhiều.
+@sq
+Erzählen Sie von einer Reise, die Sie nicht vergessen haben.|Vor zwei Jahren fuhr ich mit Freunden nach Da Lat. Als wir ankamen, regnete es stark, und wir verliefen uns. Am Ende lachten wir viel, und das Essen war wunderbar.|Hãy kể về một chuyến đi bạn không quên.|Hai năm trước tôi cùng bạn bè đi Đà Lạt. Khi chúng tôi đến, trời mưa to và chúng tôi bị lạc. Cuối cùng chúng tôi cười rất nhiều, và đồ ăn thật tuyệt.
+Reisen Sie lieber allein oder in einer Gruppe?|Ich reise lieber mit einer kleinen Gruppe, weil man die Kosten teilen kann. Allein ist man zwar freier, aber abends fehlt mir jemand zum Reden.|Bạn thích đi du lịch một mình hay theo nhóm hơn?|Tôi thích đi với nhóm nhỏ hơn vì có thể chia chi phí. Đi một mình tuy tự do hơn nhưng buổi tối tôi thiếu người trò chuyện.
+Was machen Sie, bevor Sie verreisen?|Zuerst vergleiche ich Preise und buche die Unterkunft. Dann packe ich meinen Koffer und lasse den Schlüssel bei der Nachbarin, damit sie die Blumen gießt.|Bạn làm gì trước khi đi du lịch?|Đầu tiên tôi so sánh giá và đặt chỗ ở. Sau đó tôi xếp va li và để chìa khóa ở nhà chị hàng xóm để chị tưới hoa.
+@wr Bạn vừa đi du lịch về. Viết email cho bạn Sara (khoảng 80 từ).|Miêu tả chuyến đi thế nào;Kể một sự cố trên đường;Đề nghị cùng đi du lịch lần sau|75|100
+Liebe Sara,|Sara thân mến,
+seit gestern bin ich wieder zu Hause. Die Reise an die Ostsee war wunderschön!|mình về nhà từ hôm qua. Chuyến đi biển Baltic thật tuyệt đẹp!
+Wir wohnten in einem kleinen Haus direkt am Strand und aßen jeden Tag frischen Fisch.|Chúng mình ở một ngôi nhà nhỏ ngay bãi biển và ngày nào cũng ăn cá tươi.
+Nur die Fahrt war schwierig. Unser Zug hatte so viel Verspätung, dass wir den Anschluss verpassten. Deshalb mussten wir drei Stunden am Bahnhof warten.|Chỉ có đường đi là vất vả. Tàu trễ nhiều đến mức chúng mình lỡ chuyến nối. Vì vậy phải đợi ba tiếng ở nhà ga.
+Während wir warteten, spielten wir Karten, und es wurde sogar lustig.|Trong khi đợi chúng mình chơi bài và còn thấy vui nữa.
+Wollen wir nächstes Mal zusammen verreisen? Ich hätte im September Zeit.|Lần sau chúng mình cùng đi du lịch nhé? Tháng Chín mình có thời gian.
+Liebe Grüße|Thân mến
+Thu|Thu

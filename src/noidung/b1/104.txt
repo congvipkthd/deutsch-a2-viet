@@ -1,0 +1,129 @@
+#104|Wohnen und Nachbarschaft|Nhà ở và hàng xóm|Giải quyết rắc rối về nhà ở, nhờ người làm việc gì đó, nói chuyện với hàng xóm.
+@w
+der Eigentümer, -|chủ sở hữu|Der Eigentümer hat das Haus verkauft.|Chủ sở hữu đã bán ngôi nhà.
+die Hausverwaltung, -en|ban quản lý nhà|Rufen Sie bitte die Hausverwaltung an.|Hãy gọi cho ban quản lý nhà.
+der Hausmeister, -|người trông coi nhà|Der Hausmeister repariert die Heizung.|Người trông coi nhà sửa lò sưởi.
+die Hausordnung, -en|nội quy nhà|Die Hausordnung hängt im Treppenhaus.|Nội quy nhà treo ở cầu thang.
+das Treppenhaus, "-er|khu cầu thang|Im Treppenhaus darf man nicht rauchen.|Không được hút thuốc ở khu cầu thang.
+der Lärm|tiếng ồn|Der Lärm von der Straße stört mich.|Tiếng ồn từ đường phố làm phiền tôi.
+die Ruhezeit, -en|giờ yên tĩnh|Ab 22 Uhr ist Ruhezeit.|Từ 22 giờ là giờ yên tĩnh.
+der Schimmel|nấm mốc|Im Bad ist Schimmel an der Decke.|Trong phòng tắm có nấm mốc trên trần.
+der Schaden, "-|thiệt hại, hư hỏng|Den Schaden bezahlt die Versicherung.|Bảo hiểm trả tiền thiệt hại.
+die Wohngemeinschaft, -en|nhà ở ghép|Studenten leben oft in einer Wohngemeinschaft.|Sinh viên thường sống ở nhà ghép.
+der Mitbewohner, -|bạn cùng nhà|Mein Mitbewohner putzt nie.|Bạn cùng nhà của tôi không bao giờ lau dọn.
+die Mülltonne, -n|thùng rác lớn|Die Mülltonnen stehen im Hof.|Các thùng rác để trong sân.
+der Hof, "-e|sân|Die Kinder spielen im Hof.|Bọn trẻ chơi trong sân.
+der Vorort, -e|ngoại ô|Wir wohnen in einem ruhigen Vorort.|Chúng tôi sống ở một vùng ngoại ô yên tĩnh.
+das Stadtviertel, -|khu phố|Das Stadtviertel ist bei jungen Leuten beliebt.|Khu phố này được giới trẻ ưa thích.
+die Quadratmeterzahl|diện tích|Die Quadratmeterzahl steht im Vertrag.|Diện tích ghi trong hợp đồng.
+die Einrichtung, -en|nội thất, cách bài trí|Die Einrichtung ist sehr modern.|Nội thất rất hiện đại.
+das Dach, "-er|mái nhà|Auf dem Dach ist eine Solaranlage.|Trên mái có hệ thống điện mặt trời.
+der Umbau, -ten|việc cải tạo|Der Umbau dauert drei Monate.|Việc cải tạo kéo dài ba tháng.
+barrierefrei|dễ tiếp cận cho người khuyết tật|Das ganze Gebäude ist barrierefrei.|Cả tòa nhà dễ tiếp cận cho người khuyết tật.
+undicht|bị rò, hở|Das Fenster ist undicht.|Cửa sổ bị hở.
+feucht|ẩm|Die Wand im Keller ist feucht.|Bức tường dưới hầm bị ẩm.
+rücksichtsvoll|biết nghĩ cho người khác|Unsere Nachbarn sind sehr rücksichtsvoll.|Hàng xóm của chúng tôi rất biết nghĩ cho người khác.
+bezahlbar|vừa túi tiền|Bezahlbare Wohnungen sind selten.|Căn hộ vừa túi tiền rất hiếm.
+renovieren|sửa sang|Wir renovieren gerade das Bad.|Chúng tôi đang sửa sang phòng tắm.
+stören|làm phiền|Störe ich dich gerade?|Mình có đang làm phiền bạn không?
+klingeln|bấm chuông, reo|Es hat an der Tür geklingelt.|Có chuông cửa.
+sich beklagen|than phiền|Die Mieter beklagen sich über die Kälte.|Người thuê nhà than phiền về cái lạnh.
+gießen|tưới|Könntest du meine Blumen gießen?|Bạn tưới hoa giúp mình được không?
+tropfen|nhỏ giọt|Der Wasserhahn tropft die ganze Nacht.|Vòi nước nhỏ giọt cả đêm.
+sich einleben|làm quen nơi ở mới|Habt ihr euch schon eingelebt?|Các bạn đã quen chỗ ở mới chưa?
+ausleihen|mượn, cho mượn|Kann ich deine Leiter ausleihen?|Mình mượn cái thang của bạn được không?
+die Baustelle, -n|công trường|Vor unserem Haus ist eine Baustelle.|Trước nhà chúng tôi có công trường.
+die Klingel, -n|chuông cửa|Die Klingel funktioniert nicht.|Chuông cửa không hoạt động.
+@g lassen: để ai làm gì, cho phép
+**lassen + Infinitiv** có hai nghĩa thường gặp.
+: Nghĩa | Ví dụ
+: nhờ hoặc thuê người khác làm | Ich lasse mein Auto reparieren.
+: cho phép | Sie lässt die Kinder spielen.
+Chia: ich lasse, du **lässt**, er **lässt**, wir lassen, ihr lasst, sie lassen. Động từ kia đứng cuối, **không có zu**.
+Perfekt dùng hai Infinitiv: Ich habe das Auto reparieren **lassen**.
+> Ich lasse die Heizung reparieren. | Tôi cho người sửa lò sưởi.
+> Lass mich bitte in Ruhe arbeiten! | Để tôi yên mà làm việc!
+> Wir haben die Küche renovieren lassen. | Chúng tôi đã thuê người sửa bếp.
+@q
+c|Er ___ sich die Haare schneiden.|lässt;lasst;lassen|er lässt, có ä.|Anh ấy đi cắt tóc.
+c|Wir lassen die Wohnung ___.|renovieren;zu renovieren;renoviert|Sau lassen là Infinitiv không có zu.|Chúng tôi thuê người sửa căn hộ.
+c|Ich habe die Fenster putzen ___.|lassen;gelassen;lasse|Perfekt với một động từ khác: hai Infinitiv.|Tôi đã thuê người lau cửa sổ.
+g|Meine Eltern ___ mich allein reisen. (lassen)|lassen|sie (họ) lassen: cho phép.|Bố mẹ cho phép tôi đi du lịch một mình.
+g|___ du dein Fahrrad hier stehen? (lassen)|Lässt|du lässt.|Bạn để xe đạp ở đây à?
+g|Ich muss das Dach reparieren ___. (lassen)|lassen|Sau muss là Infinitiv: lassen ở cuối câu.|Tôi phải thuê người sửa mái nhà.
+o|Tôi cho người sửa lò sưởi.|Ich lasse die Heizung reparieren.|reparieren đứng cuối, không có zu.
+f|Ich lasse mein Auto zu reparieren.|Ich lasse mein Auto reparieren.|Sau lassen không dùng zu.|Tôi đưa xe đi sửa.
+f|Sie lasst die Kinder fernsehen.|Sie lässt die Kinder fernsehen.|sie (cô ấy) lässt, có ä.|Cô ấy cho bọn trẻ xem ti vi.
+@g Infinitiv với zu
+**zu + Infinitiv** đứng cuối, thường sau các cụm sau:
+: Loại | Ví dụ
+: Es ist + tính từ | Es ist wichtig, pünktlich zu sein.
+: danh từ + haben | Ich habe Lust, ins Kino zu gehen.
+: động từ | Ich versuche, leise zu sein.
+: nicht brauchen | Du brauchst nicht zu kommen.
+Động từ tách: zu đứng **giữa**: an**zu**rufen. Sau động từ khuyết thiếu, lassen, sehen, hören, gehen **không** có zu.
+> Es ist verboten, im Treppenhaus zu rauchen. | Cấm hút thuốc ở khu cầu thang.
+> Vergiss nicht, den Müll rauszubringen. | Đừng quên mang rác ra ngoài.
+@q
+c|Es ist schwer, eine Wohnung ___.|zu finden;finden;gefunden|Es ist schwer + zu + Infinitiv.|Tìm được một căn hộ thật khó.
+c|Ich kann heute nicht ___.|kommen;zu kommen;gekommen|Sau động từ khuyết thiếu không có zu.|Hôm nay tôi không đến được.
+c|Hast du Lust, uns ___?|zu besuchen;besuchen;besuchst|Lust haben + zu + Infinitiv.|Bạn có muốn đến thăm chúng tôi không?
+g|Vergiss nicht, die Hausverwaltung ___. (anrufen)|anzurufen|Động từ tách: zu ở giữa: anzurufen.|Đừng quên gọi cho ban quản lý nhà.
+g|Sie brauchen heute nicht ___ arbeiten.|zu|nicht brauchen + zu.|Hôm nay bạn không cần làm việc.
+o|Tôi cố gắng giữ yên lặng.|Ich versuche, leise zu sein.|zu sein đứng cuối câu.
+o|Cấm chơi bóng trong sân.|Es ist verboten, im Hof Fußball zu spielen.|Es ist verboten + zu + Infinitiv ở cuối.
+f|Ich habe keine Zeit, die Wohnung putzen.|Ich habe keine Zeit, die Wohnung zu putzen.|Sau keine Zeit haben cần zu.|Tôi không có thời gian lau dọn căn hộ.
+f|Du musst den Müll zu trennen.|Du musst den Müll trennen.|Sau müssen không có zu.|Bạn phải phân loại rác.
+@l Wasser an der Decke
+F: Hausverwaltung Kern, mein Name ist Albrecht.|Ban quản lý nhà Kern, tôi là Albrecht.
+M: Guten Tag, hier spricht Le aus der Gartenstraße 12. In meinem Bad tropft Wasser von der Decke!|Chào chị, tôi là Lê ở Gartenstraße 12. Trong phòng tắm của tôi nước nhỏ từ trần xuống!
+F: Seit wann ist das so?|Từ bao giờ thế ạ?
+M: Seit heute Morgen. Zuerst war nur die Wand feucht, aber jetzt steht das Wasser schon auf dem Boden.|Từ sáng nay. Lúc đầu chỉ tường ẩm, nhưng giờ nước đã đọng trên sàn.
+F: Haben Sie schon mit dem Nachbarn über Ihnen gesprochen?|Anh đã nói chuyện với hàng xóm tầng trên chưa?
+M: Ich habe dreimal geklingelt, aber es ist niemand da. Ich glaube, die Familie ist verreist.|Tôi bấm chuông ba lần nhưng không có ai. Tôi nghĩ gia đình đó đi du lịch.
+F: Gut, dann schicke ich sofort den Hausmeister. Er hat einen Schlüssel und kann das Wasser abstellen.|Vậy tôi cử người trông nhà đến ngay. Anh ấy có chìa khóa và có thể khóa nước.
+M: Und wer repariert die Decke?|Thế ai sửa trần nhà?
+F: Die lassen wir nächste Woche reparieren. Bitte machen Sie Fotos für die Versicherung.|Tuần sau chúng tôi cho người sửa. Anh vui lòng chụp ảnh cho bảo hiểm.
+M: Die habe ich schon gemacht. Muss ich zu Hause bleiben?|Tôi chụp rồi. Tôi có phải ở nhà không?
+F: Ja, bitte. Der Hausmeister ist in etwa zwanzig Minuten bei Ihnen.|Vâng. Khoảng hai mươi phút nữa người trông nhà sẽ đến chỗ anh.
+@q
+c|Was ist das Problem?|Wasser kommt durch die Decke.;Die Heizung ist kaputt.;Der Nachbar ist zu laut.|In meinem Bad tropft Wasser von der Decke.|Vấn đề là gì?|Nước chảy qua trần nhà.;Lò sưởi hỏng.;Hàng xóm quá ồn.
+t|Der Nachbar von oben hat die Tür geöffnet.|F|es ist niemand da.|Hàng xóm tầng trên đã mở cửa.
+c|Wer kommt gleich zu Herrn Le?|der Hausmeister;die Versicherung;Frau Albrecht|dann schicke ich sofort den Hausmeister.|Ai sắp đến chỗ anh Lê?|người trông nhà;bảo hiểm;chị Albrecht
+t|Die Decke wird noch heute repariert.|F|nächste Woche.|Trần nhà được sửa ngay hôm nay.
+c|Was hat Herr Le schon gemacht?|Er hat Fotos gemacht.;Er hat das Wasser abgestellt.;Er hat die Versicherung angerufen.|Die habe ich schon gemacht.|Anh Lê đã làm gì rồi?|Chụp ảnh.;Khóa nước.;Gọi cho bảo hiểm.
+@r Hausordnung Lindenhof 5 bis 9
+Liebe Mieterinnen und Mieter, bitte beachten Sie die folgenden Regeln, damit sich alle im Haus wohlfühlen.|Kính gửi quý khách thuê nhà, xin tuân thủ các quy định sau để mọi người trong nhà đều thoải mái.
+Ruhezeiten: Von 13 bis 15 Uhr und von 22 bis 6 Uhr ist Lärm zu vermeiden. An Sonn- und Feiertagen gilt die Ruhezeit den ganzen Tag.|Giờ yên tĩnh: từ 13 đến 15 giờ và từ 22 đến 6 giờ cần tránh gây ồn. Chủ nhật và ngày lễ giờ yên tĩnh áp dụng cả ngày.
+Musikinstrumente dürfen höchstens zwei Stunden pro Tag gespielt werden.|Nhạc cụ chỉ được chơi tối đa hai tiếng mỗi ngày.
+Treppenhaus: Aus Sicherheitsgründen ist es verboten, Fahrräder oder Möbel im Treppenhaus abzustellen.|Khu cầu thang: vì lý do an toàn, cấm để xe đạp hoặc đồ đạc ở khu cầu thang.
+Kinderwagen dürfen im Erdgeschoss neben dem Aufzug stehen.|Xe đẩy trẻ em được để ở tầng trệt cạnh thang máy.
+Die Haustür muss ab 20 Uhr geschlossen, aber nicht abgeschlossen sein.|Cửa chính phải đóng từ 20 giờ nhưng không được khóa.
+Waschküche: Jede Wohnung hat einen festen Waschtag. Wer tauschen möchte, spricht bitte direkt mit den Nachbarn.|Phòng giặt: mỗi căn hộ có ngày giặt cố định. Ai muốn đổi thì trao đổi trực tiếp với hàng xóm.
+Grillen: Auf den Balkonen ist nur Elektrogrill erlaubt. Im Hof können Sie nach Anmeldung beim Hausmeister auch mit Holzkohle grillen.|Nướng thịt: trên ban công chỉ được dùng bếp nướng điện. Trong sân, sau khi đăng ký với người trông nhà, có thể nướng bằng than.
+Haustiere: Kleine Tiere wie Vögel oder Hamster sind kein Problem. Für Hunde und Katzen brauchen Sie eine schriftliche Erlaubnis.|Thú nuôi: thú nhỏ như chim hoặc chuột hamster không sao. Nuôi chó mèo cần có giấy phép bằng văn bản.
+Schäden melden Sie bitte sofort dem Hausmeister, Herrn Yilmaz, Telefon 0151 234567.|Hư hỏng xin báo ngay cho người trông nhà, ông Yilmaz, điện thoại 0151 234567.
+@q
+c|Wann darf man am Sonntag laut sein?|gar nicht;von 15 bis 22 Uhr;vor 13 Uhr|An Sonntagen gilt die Ruhezeit den ganzen Tag.|Chủ nhật khi nào được gây ồn?|không lúc nào;từ 15 đến 22 giờ;trước 13 giờ
+t|Man darf sein Fahrrad im Treppenhaus abstellen.|F|ist es verboten, Fahrräder im Treppenhaus abzustellen.|Được để xe đạp ở khu cầu thang.
+c|Was gilt für die Waschküche?|Jede Wohnung hat einen eigenen Tag.;Man muss den Hausmeister fragen.;Sie ist sonntags offen.|Jede Wohnung hat einen festen Waschtag.|Quy định nào cho phòng giặt?|Mỗi căn hộ có ngày riêng.;Phải hỏi người trông nhà.;Mở cửa Chủ nhật.
+c|Wo darf man mit Holzkohle grillen?|im Hof;auf dem Balkon;nirgends|Im Hof nach Anmeldung.|Được nướng bằng than ở đâu?|trong sân;trên ban công;không ở đâu cả
+t|Für eine Katze braucht man eine Erlaubnis.|R|Für Hunde und Katzen brauchen Sie eine schriftliche Erlaubnis.|Nuôi mèo cần có giấy phép.
+@s Hàng xóm của bạn hay mở nhạc to vào ban đêm. Hãy nói chuyện lịch sự và cùng tìm giải pháp.
+Könnten Sie bitte etwas leiser sein?|Anh chị có thể nhỏ tiếng hơn một chút không?
+Ich lasse morgen die Waschmaschine reparieren.|Ngày mai tôi gọi người sửa máy giặt.
+Es ist verboten, hier zu parken.|Ở đây cấm đỗ xe.
+Wären Sie so nett, meine Blumen zu gießen?|Anh chị vui lòng tưới hoa giúp tôi được không?
+@sq
+Wie wohnen Sie, und was gefällt Ihnen dort?|Ich wohne mit zwei Mitbewohnern in einer Altbauwohnung. Mir gefällt der große Balkon. Nur die Straße ist leider ziemlich laut.|Bạn sống thế nào và bạn thích gì ở đó?|Tôi sống với hai bạn cùng nhà trong một căn hộ kiểu cũ. Tôi thích ban công rộng. Chỉ tiếc là đường phố khá ồn.
+Welche Probleme kann es mit Nachbarn geben?|Oft gibt es Streit wegen Lärm oder Müll. Dann ist es wichtig, freundlich miteinander zu sprechen. Ich würde nicht sofort die Hausverwaltung anrufen.|Có thể có những vấn đề gì với hàng xóm?|Thường có cãi vã vì tiếng ồn hoặc rác. Khi đó quan trọng là nói chuyện thân thiện với nhau. Tôi sẽ không gọi ngay cho ban quản lý.
+Möchten Sie lieber in der Stadt oder auf dem Land wohnen?|Ich möchte lieber in der Stadt wohnen, weil ich kein Auto habe. Dort ist alles in der Nähe. Auf dem Land wäre es aber ruhiger und billiger.|Bạn thích sống ở thành phố hay nông thôn hơn?|Tôi thích sống ở thành phố hơn vì tôi không có ô tô. Ở đó mọi thứ đều gần. Nhưng ở nông thôn sẽ yên tĩnh và rẻ hơn.
+@wr Bạn vừa chuyển đến căn hộ mới. Viết email cho bạn Jonas (khoảng 80 từ).|Miêu tả căn hộ mới;Kể về một vấn đề và cách bạn giải quyết;Mời Jonas đến thăm|75|100
+Lieber Jonas,|Jonas thân mến,
+endlich bin ich umgezogen! Meine neue Wohnung liegt im dritten Stock und hat zwei helle Zimmer.|cuối cùng mình cũng đã chuyển nhà! Căn hộ mới của mình ở tầng ba và có hai phòng sáng sủa.
+Besonders gefällt mir die große Küche, weil ich so gern koche.|Mình đặc biệt thích căn bếp lớn vì mình rất thích nấu ăn.
+Am ersten Abend gab es leider ein Problem: Die Heizung war kalt. Ich habe den Hausmeister angerufen, und er hat sie am nächsten Tag repariert.|Buổi tối đầu tiên tiếc là có một rắc rối: lò sưởi bị lạnh. Mình đã gọi người trông nhà và hôm sau anh ấy đã sửa.
+Jetzt ist alles gemütlich. Hast du Lust, mich am Samstag zu besuchen? Ich koche etwas Vietnamesisches für uns.|Giờ mọi thứ đã ấm cúng. Bạn có muốn đến thăm mình vào thứ Bảy không? Mình sẽ nấu món Việt cho chúng mình.
+Sag mir bitte kurz Bescheid.|Báo cho mình biết nhé.
+Viele Grüße|Thân mến
+Duc|Đức

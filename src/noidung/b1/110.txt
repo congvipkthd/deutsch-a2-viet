@@ -1,0 +1,125 @@
+#110|Kultur und Geschichte|Văn hóa và lịch sử|Nói về sách, phim, lễ hội và những mốc lịch sử của nước Đức.
+@w
+die Kultur, -en|văn hóa|Ich interessiere mich für fremde Kulturen.|Tôi quan tâm đến các nền văn hóa khác.
+das Jahrhundert, -e|thế kỷ|Die Kirche ist aus dem 13. Jahrhundert.|Nhà thờ có từ thế kỷ 13.
+das Gemälde, -|bức tranh|Das Gemälde ist sehr wertvoll.|Bức tranh rất có giá trị.
+der Künstler, -|nghệ sĩ|Der Künstler lebt in Leipzig.|Nghệ sĩ sống ở Leipzig.
+die Aufführung, -en|buổi diễn|Die Aufführung dauert zwei Stunden.|Buổi diễn kéo dài hai tiếng.
+das Theaterstück, -e|vở kịch|Das Theaterstück ist lustig und traurig.|Vở kịch vừa hài vừa buồn.
+die Bühne, -n|sân khấu|Zwölf Schauspieler stehen auf der Bühne.|Mười hai diễn viên đứng trên sân khấu.
+der Roman, -e|tiểu thuyết|Der Roman wurde verfilmt.|Tiểu thuyết đã được dựng thành phim.
+der Schriftsteller, -|nhà văn|Der Schriftsteller liest aus seinem Buch.|Nhà văn đọc từ sách của mình.
+das Gedicht, -e|bài thơ|Wir lernen ein Gedicht auswendig.|Chúng tôi học thuộc một bài thơ.
+die Tradition, -en|truyền thống|Das Fest hat eine lange Tradition.|Lễ hội có truyền thống lâu đời.
+der Brauch, "-e|phong tục|Dieser Brauch ist sehr alt.|Phong tục này rất cổ.
+das Denkmal, "-er|đài tưởng niệm|Vor dem Rathaus steht ein Denkmal.|Trước tòa thị chính có một đài tưởng niệm.
+der Krieg, -e|chiến tranh|Der Krieg war 1945 zu Ende.|Chiến tranh kết thúc năm 1945.
+der Frieden|hòa bình|Alle wünschen sich Frieden.|Mọi người đều mong hòa bình.
+die Mauer, -n|bức tường|Die Berliner Mauer fiel 1989.|Bức tường Berlin sụp đổ năm 1989.
+die Einheit|sự thống nhất|Am 3. Oktober feiert man die Deutsche Einheit.|Ngày 3 tháng Mười người ta mừng nước Đức thống nhất.
+der Held, -en|anh hùng|Der Held des Films ist ein Polizist.|Nhân vật chính của phim là một cảnh sát.
+der Zeuge, -n|nhân chứng|Ein Zeuge erzählt von früher.|Một nhân chứng kể về ngày xưa.
+die Handlung, -en|cốt truyện|Die Handlung spielt in Wien.|Cốt truyện diễn ra ở Viên.
+berühmt|nổi tiếng|Goethe ist ein berühmter Dichter.|Goethe là một nhà thơ nổi tiếng.
+klassisch|cổ điển|Er hört gern klassische Musik.|Anh ấy thích nghe nhạc cổ điển.
+enttäuschend|gây thất vọng|Das Ende war enttäuschend.|Cái kết gây thất vọng.
+beeindruckend|ấn tượng|Das Schloss ist beeindruckend.|Lâu đài thật ấn tượng.
+gründen|thành lập|Die Stadt wurde vor 800 Jahren gegründet.|Thành phố được thành lập cách đây 800 năm.
+zerstören|phá hủy|Die Brücke wurde im Krieg zerstört.|Cây cầu bị phá hủy trong chiến tranh.
+wiederaufbauen|xây dựng lại|Man hat die Kirche wiederaufgebaut.|Người ta đã xây lại nhà thờ.
+stattfinden|diễn ra|Das Festival findet im Juli statt.|Lễ hội diễn ra vào tháng Bảy.
+auftreten|biểu diễn|Heute tritt eine Band aus Köln auf.|Hôm nay một ban nhạc từ Köln biểu diễn.
+handeln von|nói về|Der Film handelt von einer Freundschaft.|Phim nói về một tình bạn.
+das Orchester, -|dàn nhạc|Das Orchester spielt Beethoven.|Dàn nhạc chơi Beethoven.
+der Dichter, -|nhà thơ|Der Dichter schrieb über die Liebe.|Nhà thơ viết về tình yêu.
+das Publikum|khán giả|Das Publikum klatschte lange.|Khán giả vỗ tay rất lâu.
+vergangen|đã qua|Die vergangenen Jahre waren schwer.|Những năm đã qua thật khó khăn.
+@g n-Deklination
+Một nhóm danh từ **giống đực** thêm **(e)n** ở mọi cách trừ Nominativ số ít.
+: | số ít | số nhiều
+: Nominativ | der Junge | die Jungen
+: Akkusativ | den Jungen | die Jungen
+: Dativ | dem Jungen | den Jungen
+: Genitiv | des Jungen | der Jungen
+Nhóm này gồm: người và vật giống đực tận cùng **e** (der Kollege, der Kunde, der Löwe), các từ **ist, ent, ant** (der Polizist, der Student, der Praktikant) và: der **Herr**, der **Mensch**, der **Nachbar**, der **Held**.
+> Kennst du den neuen Kollegen? | Bạn có biết đồng nghiệp mới không?
+> Ich habe Herrn Weber gesehen. | Tôi đã thấy ông Weber.
+@q
+c|Ich helfe dem ___.|Studenten;Student;Students|der Student thuộc n-Deklination: dem Studenten.|Tôi giúp cậu sinh viên.
+c|Der ___ wohnt im dritten Stock.|Junge;Jungen;Junges|Nominativ số ít không thêm n.|Cậu bé sống ở tầng ba.
+c|Das ist das Auto meines ___.|Nachbarn;Nachbars;Nachbar|Genitiv: meines Nachbarn.|Đó là xe của hàng xóm tôi.
+g|Sprechen Sie bitte mit ___ Schulz. (Herr)|Herrn|mit + Dativ: Herrn.|Xin hãy nói chuyện với ông Schulz.
+g|Der Film handelt von einem jungen ___. (Polizist)|Polizisten|von + Dativ, từ đuôi ist: Polizisten.|Phim nói về một cảnh sát trẻ.
+g|Ich habe den ___ angerufen. (Kunde)|Kunden|Akkusativ: den Kunden.|Tôi đã gọi cho khách hàng.
+o|Bạn có biết đồng nghiệp mới không?|Kennst du den neuen Kollegen?|der Kollege, Akkusativ: den Kollegen.
+f|Ich kenne diesen Mensch nicht.|Ich kenne diesen Menschen nicht.|der Mensch ở Akkusativ: Menschen.|Tôi không biết người này.
+f|Ich habe Herr Meier getroffen.|Ich habe Herrn Meier getroffen.|Akkusativ: Herrn.|Tôi đã gặp ông Meier.
+@g Tính từ và Partizip dùng như danh từ
+Tính từ có thể thành danh từ chỉ người: viết **hoa** nhưng vẫn mang **đuôi tính từ**.
+: | Nam | Nữ | Số nhiều
+: với der, die | der Deutsche | die Deutsche | die Deutschen
+: với ein, eine | ein Deutscher | eine Deutsche | Deutsche
+: với der, die | der Bekannte | die Bekannte | die Bekannten
+: với ein, eine | ein Bekannter | eine Bekannte | Bekannte
+Tương tự: der Verwandte, der Erwachsene, der Jugendliche, der Reisende, der Angestellte, der Kranke, der Arbeitslose.
+Vật và việc: **etwas Neues, nichts Besonderes, viel Gutes**.
+> Ein Bekannter hat mir geholfen. | Một người quen nam đã giúp tôi.
+> Gibt es etwas Neues? | Có gì mới không?
+@q
+c|Mein Mann ist ___.|Deutscher;Deutsche;Deutschen|Nam, không mạo từ: đuôi er.|Chồng tôi là người Đức.
+c|Die ___ warten am Bahnhof.|Reisenden;Reisende;Reisender|die + số nhiều: đuôi en.|Hành khách đợi ở nhà ga.
+c|Ich wünsche dir alles ___!|Gute;Gutes;Guten|Sau alles đuôi e: alles Gute.|Chúc bạn mọi điều tốt lành!
+g|Ich habe etwas ___ gehört. (interessant)|Interessantes|etwas + tính từ viết hoa + es.|Tôi đã nghe một điều thú vị.
+g|Eine ___ von mir wohnt in Bonn. (bekannt)|Bekannte|eine + nữ: Bekannte.|Một người quen nữ của tôi sống ở Bonn.
+o|Có gì mới không?|Gibt es etwas Neues?|Neues viết hoa, đuôi es.
+o|Một người quen nam đã giúp tôi.|Ein Bekannter hat mir geholfen.|ein + nam: Bekannter.
+f|Ein Deutsche hat angerufen.|Ein Deutscher hat angerufen.|ein + nam: đuôi er.|Một người Đức nam đã gọi.
+f|Es gibt nichts besonderes.|Es gibt nichts Besonderes.|Sau nichts tính từ thành danh từ nên viết hoa.|Không có gì đặc biệt.
+@l Führung durch das Stadtmuseum
+M: Herzlich willkommen im Stadtmuseum! Mein Name ist Anton Graf. Die Führung dauert etwa eine Stunde.|Chào mừng quý vị đến bảo tàng thành phố! Tôi là Anton Graf. Buổi tham quan kéo dài khoảng một tiếng.
+M: Bevor wir anfangen, noch drei Hinweise. Bitte lassen Sie große Taschen in der Garderobe. Fotografieren ist erlaubt, aber ohne Blitz.|Trước khi bắt đầu, có ba lưu ý. Xin để túi lớn ở phòng gửi đồ. Được chụp ảnh nhưng không dùng đèn flash.
+M: Und die Räume im zweiten Stock sind heute leider geschlossen, weil dort gerade renoviert wird.|Và các phòng ở tầng hai hôm nay tiếc là đóng cửa vì đang sửa chữa.
+M: Wir beginnen hier im Erdgeschoss mit dem Mittelalter. Dieses Modell zeigt die Stadt im Jahr 1350. Damals lebten hier nur 3000 Menschen.|Chúng ta bắt đầu ở tầng trệt với thời Trung cổ. Mô hình này cho thấy thành phố năm 1350. Khi đó ở đây chỉ có 3000 người sống.
+M: Im ersten Stock sehen Sie später Fotos aus dem Jahr 1945. Mehr als die Hälfte der Häuser wurde im Krieg zerstört.|Ở tầng một lát nữa quý vị sẽ xem ảnh từ năm 1945. Hơn một nửa số nhà bị phá hủy trong chiến tranh.
+M: Besonders stolz sind wir auf Interviews mit Zeitzeugen. Setzen Sie einfach die Kopfhörer auf und hören Sie zu.|Chúng tôi đặc biệt tự hào về các cuộc phỏng vấn nhân chứng thời đó. Quý vị chỉ cần đeo tai nghe và lắng nghe.
+M: Am Ende treffen wir uns im Café. Mit Ihrer Eintrittskarte bekommen Sie dort einen Kaffee zum halben Preis.|Cuối cùng chúng ta gặp nhau ở quán cà phê. Với vé vào cửa, quý vị được mua cà phê nửa giá.
+@q
+c|Was darf man im Museum machen?|ohne Blitz fotografieren;mit Blitz fotografieren;große Taschen mitnehmen|Fotografieren ist erlaubt, aber ohne Blitz.|Trong bảo tàng được làm gì?|chụp ảnh không đèn flash;chụp ảnh có đèn flash;mang túi lớn
+t|Heute kann man alle Räume besichtigen.|F|die Räume im zweiten Stock sind geschlossen.|Hôm nay có thể tham quan mọi phòng.
+c|Was zeigt das Modell im Erdgeschoss?|die Stadt im Mittelalter;die Stadt nach dem Krieg;das neue Museum|zeigt die Stadt im Jahr 1350.|Mô hình ở tầng trệt cho thấy gì?|thành phố thời Trung cổ;thành phố sau chiến tranh;bảo tàng mới
+t|Man kann Interviews mit Zeitzeugen anhören.|R|Setzen Sie einfach die Kopfhörer auf.|Có thể nghe phỏng vấn nhân chứng.
+c|Was bekommt man mit der Eintrittskarte?|einen billigeren Kaffee;ein kostenloses Buch;eine zweite Führung|einen Kaffee zum halben Preis.|Với vé vào cửa được gì?|cà phê rẻ hơn;một cuốn sách miễn phí;buổi tham quan thứ hai
+@r Der Abend, an dem die Mauer fiel
+Renate Vogt war 34 Jahre alt und wohnte in Ostberlin, als am 9. November 1989 etwas Unglaubliches geschah.|Renate Vogt 34 tuổi và sống ở Đông Berlin khi điều không thể tin nổi xảy ra vào ngày 9 tháng Mười một 1989.
+28 Jahre lang hatte die Mauer die Stadt geteilt. Renates Tante lebte nur vier Kilometer entfernt, aber im Westen.|Suốt 28 năm bức tường đã chia cắt thành phố. Dì của Renate sống chỉ cách bốn cây số, nhưng ở phía Tây.
+„Ich hatte sie seit elf Jahren nicht gesehen“, erinnert sich Renate.|„Tôi đã mười một năm không gặp dì“, Renate nhớ lại.
+An diesem Abend bügelte sie gerade, als sie im Fernsehen hörte, dass die Grenzen offen seien.|Tối đó bà đang là quần áo thì nghe trên ti vi rằng biên giới đã mở.
+„Ich dachte zuerst, dass ich etwas falsch verstanden habe.“ Dann klingelte ein Nachbar an der Tür und rief: „Zieh deinen Mantel an, wir gehen rüber!“|„Lúc đầu tôi nghĩ mình hiểu sai.“ Rồi một người hàng xóm bấm chuông và gọi: „Mặc áo khoác vào, chúng ta sang bên kia!“
+An der Grenze standen Tausende. Fremde Menschen umarmten sich, viele weinten vor Freude.|Ở biên giới có hàng nghìn người. Những người xa lạ ôm nhau, nhiều người khóc vì vui sướng.
+Um zwei Uhr nachts klingelte Renate bei ihrer Tante. Diese öffnete im Schlafanzug und konnte kein Wort sagen.|Hai giờ sáng Renate bấm chuông nhà dì. Dì mở cửa trong bộ đồ ngủ và không nói được lời nào.
+Elf Monate später, am 3. Oktober 1990, war Deutschland wieder ein Land.|Mười một tháng sau, ngày 3 tháng Mười 1990, nước Đức lại là một quốc gia.
+Heute besucht Renate Schulen und erzählt Jugendlichen von dieser Nacht. „Sie sollen wissen, dass Freiheit nicht selbstverständlich ist.“|Ngày nay Renate đến các trường và kể cho thanh thiếu niên về đêm đó. „Các em nên biết rằng tự do không phải điều hiển nhiên.“
+@q
+c|Wo wohnte Renate 1989?|in Ostberlin;in Westberlin;bei ihrer Tante|wohnte in Ostberlin.|Năm 1989 Renate sống ở đâu?|Đông Berlin;Tây Berlin;nhà dì
+t|Renate besuchte ihre Tante vor 1989 regelmäßig.|F|seit elf Jahren nicht gesehen.|Trước 1989 Renate thường xuyên thăm dì.
+c|Wie erfuhr sie von der offenen Grenze?|aus dem Fernsehen;von ihrer Tante;aus der Zeitung|als sie im Fernsehen hörte.|Bà biết tin biên giới mở từ đâu?|từ ti vi;từ dì;từ báo
+t|Sie ging noch in derselben Nacht zu ihrer Tante.|R|Um zwei Uhr nachts klingelte Renate.|Ngay đêm đó bà đến nhà dì.
+c|Warum geht Renate heute in Schulen?|um von der Vergangenheit zu erzählen;um Lehrerin zu werden;um ein Buch zu verkaufen|erzählt Jugendlichen von dieser Nacht.|Vì sao ngày nay Renate đến các trường?|để kể về quá khứ;để làm giáo viên;để bán sách
+@s Thuyết trình ngắn: giới thiệu một lễ hội quan trọng ở quê hương bạn, ý nghĩa của nó và ý kiến của bạn.
+Der Film handelt von einem jungen Künstler.|Phim nói về một nghệ sĩ trẻ.
+Die Stadt wurde im Krieg zerstört und wiederaufgebaut.|Thành phố bị phá hủy trong chiến tranh và được xây lại.
+In meiner Präsentation geht es um das Neujahrsfest.|Bài thuyết trình của tôi nói về Tết.
+Ich habe gestern etwas Interessantes gelesen.|Hôm qua tôi đã đọc một điều thú vị.
+@sq
+Welches Fest ist in Ihrer Heimat am wichtigsten?|Am wichtigsten ist das Neujahrsfest Tet. Die ganze Familie kommt zusammen, und die Kinder bekommen Geld in roten Umschlägen. Man isst besondere Kuchen aus Reis.|Lễ nào quan trọng nhất ở quê bạn?|Quan trọng nhất là Tết. Cả gia đình sum họp, và trẻ em nhận tiền trong phong bì đỏ. Người ta ăn bánh chưng làm từ gạo.
+Welches Buch oder welchen Film können Sie empfehlen?|Ich empfehle den Film „Das Leben der Anderen“. Er spielt in der DDR und handelt von einem Polizisten, der einen Schriftsteller beobachtet. Der Film ist spannend und traurig.|Bạn có thể giới thiệu cuốn sách hoặc bộ phim nào?|Tôi giới thiệu phim „Das Leben der Anderen“ (Cuộc sống của những người khác). Phim diễn ra ở Đông Đức và kể về một cảnh sát theo dõi một nhà văn. Phim hồi hộp và buồn.
+Warum sollte man Geschichte lernen?|Wenn man die Vergangenheit kennt, versteht man die Gegenwart besser. Außerdem sollte man die Fehler von früher nicht wiederholen. Mein Großvater hat mir viel vom Krieg erzählt.|Vì sao nên học lịch sử?|Khi biết quá khứ, người ta hiểu hiện tại tốt hơn. Ngoài ra không nên lặp lại sai lầm ngày trước. Ông tôi đã kể cho tôi nhiều về chiến tranh.
+@wr Bạn đã đi xem hòa nhạc cuối tuần trước. Viết email cho bạn Felix (khoảng 80 từ).|Miêu tả buổi hòa nhạc;Nói điều bạn thích nhất và lý do;Đề nghị cùng đi một sự kiện|75|100
+Lieber Felix,|Felix thân mến,
+schade, dass du am Samstag nicht dabei warst! Das Konzert im Park war beeindruckend.|tiếc là thứ Bảy bạn không có mặt! Buổi hòa nhạc trong công viên thật ấn tượng.
+Zuerst trat eine Band aus Köln auf, danach spielte ein junges Orchester bekannte Filmmusik.|Đầu tiên một ban nhạc từ Köln biểu diễn, sau đó một dàn nhạc trẻ chơi nhạc phim nổi tiếng.
+Am besten hat mir das Ende gefallen, weil alle zusammen gesungen haben. Es war warm, und viele tanzten auf der Wiese.|Mình thích nhất đoạn cuối vì mọi người cùng hát. Trời ấm và nhiều người nhảy trên bãi cỏ.
+Im August findet dort das nächste Fest statt, diesmal mit Theater. Hast du Lust, mit mir hinzugehen? Ich könnte die Karten kaufen.|Tháng Tám ở đó có lễ hội tiếp theo, lần này có kịch. Bạn có muốn đi với mình không? Mình có thể mua vé.
+Melde dich bald!|Sớm liên lạc nhé!
+Viele Grüße|Thân mến
+Huong|Hương

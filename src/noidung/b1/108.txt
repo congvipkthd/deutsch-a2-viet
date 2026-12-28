@@ -1,0 +1,121 @@
+#108|Konsum und Geld|Tiêu dùng và tiền bạc|Khiếu nại hàng lỗi, so sánh sản phẩm và nói về chuyện tiền nong.
+@w
+der Verbraucher, -|người tiêu dùng|Verbraucher vergleichen gern Preise.|Người tiêu dùng thích so sánh giá.
+die Quittung, -en|biên lai|Ohne Quittung kein Umtausch.|Không có biên lai thì không đổi hàng.
+der Umtausch|việc đổi hàng|Der Umtausch ist vierzehn Tage lang möglich.|Có thể đổi hàng trong mười bốn ngày.
+die Reklamation, -en|khiếu nại|Für Reklamationen gehen Sie bitte an die Kasse.|Khiếu nại xin đến quầy thu ngân.
+die Lieferung, -en|việc giao hàng|Die Lieferung kommt am Freitag.|Hàng được giao vào thứ Sáu.
+die Bestellung, -en|đơn đặt hàng|Meine Bestellung ist nicht angekommen.|Đơn hàng của tôi chưa đến.
+die Überweisung, -en|chuyển khoản|Die Überweisung dauert einen Tag.|Chuyển khoản mất một ngày.
+der Kredit, -e|khoản vay|Für das Haus brauchen sie einen Kredit.|Để mua nhà họ cần vay tiền.
+die Schulden (Pl.)|nợ|Er hat keine Schulden mehr.|Anh ấy không còn nợ.
+der Rabatt, -e|giảm giá|Studenten bekommen zehn Prozent Rabatt.|Sinh viên được giảm mười phần trăm.
+das Sonderangebot, -e|hàng khuyến mãi|Kaffee ist diese Woche im Sonderangebot.|Tuần này cà phê đang khuyến mãi.
+die Qualität|chất lượng|Die Qualität ist besser als der Preis vermuten lässt.|Chất lượng tốt hơn so với giá.
+die Marke, -n|nhãn hiệu|Die Marke ist mir egal.|Nhãn hiệu với tôi không quan trọng.
+der Flohmarkt, "-e|chợ đồ cũ|Auf dem Flohmarkt findet man alles.|Ở chợ đồ cũ tìm được mọi thứ.
+das Geschäft, -e|cửa hàng, vụ kinh doanh|Das kleine Geschäft musste schließen.|Cửa hàng nhỏ đã phải đóng cửa.
+defekt|bị hỏng|Der Akku ist defekt.|Pin bị hỏng.
+sparsam|tiết kiệm|Meine Großmutter lebt sehr sparsam.|Bà tôi sống rất tiết kiệm.
+großzügig|hào phóng|Das ist ein großzügiges Geschenk.|Đó là một món quà hào phóng.
+preiswert|giá phải chăng|Hier isst man gut und preiswert.|Ở đây ăn ngon và giá phải chăng.
+reklamieren|khiếu nại hàng|Sie hat die kaputte Lampe reklamiert.|Cô ấy đã khiếu nại cái đèn hỏng.
+zurückgeben|trả lại|Kann ich die Schuhe zurückgeben?|Tôi có thể trả lại giày không?
+überweisen|chuyển khoản|Bitte überweisen Sie den Betrag bis Montag.|Xin chuyển số tiền trước thứ Hai.
+sich leisten|đủ tiền mua|Ein neues Auto können wir uns nicht leisten.|Chúng tôi không đủ tiền mua xe mới.
+abheben|rút tiền|Ich hebe schnell Geld ab.|Tôi đi rút tiền nhanh.
+liefern|giao hàng|Wir liefern auch am Samstag.|Chúng tôi giao cả thứ Bảy.
+sich lohnen|đáng, bõ công|Die Reparatur lohnt sich nicht.|Sửa chữa không đáng.
+die Rate, -n|tiền trả góp|Wir bezahlen das Sofa in Raten.|Chúng tôi trả góp cái ghế sofa.
+die Steuer, -n|thuế|Auf Kaffee zahlt man eine Steuer.|Cà phê phải chịu thuế.
+das Einkommen, -|thu nhập|Ihr Einkommen ist gestiegen.|Thu nhập của cô ấy đã tăng.
+das Schaufenster, -|tủ kính cửa hàng|Das Kleid aus dem Schaufenster gefällt mir.|Tôi thích cái váy trong tủ kính.
+sich beraten lassen|được tư vấn|Lassen Sie sich im Geschäft beraten.|Hãy để cửa hàng tư vấn cho bạn.
+verlangen|đòi hỏi, yêu cầu|Der Händler verlangt zu viel Geld.|Người bán đòi quá nhiều tiền.
+@g Đuôi tính từ khi không có mạo từ
+Không có mạo từ thì tính từ mang **đuôi của der, die, das**.
+: | der | die | das | số nhiều
+: Nominativ | guter Kaffee | frische Milch | kaltes Wasser | neue Schuhe
+: Akkusativ | guten Kaffee | frische Milch | kaltes Wasser | neue Schuhe
+: Dativ | gutem Kaffee | frischer Milch | kaltem Wasser | neuen Schuhen
+Hay gặp trong quảng cáo và rao vặt.
+> Verkaufe gebrauchtes Fahrrad in gutem Zustand. | Bán xe đạp cũ, tình trạng tốt.
+> Frische Eier und warmes Brot! | Trứng tươi và bánh mì nóng!
+@q
+c|Ich trinke gern ___ Tee.|schwarzen;schwarzer;schwarze|der Tee, Akkusativ: đuôi en như den.|Tôi thích uống trà đen.
+c|Bei ___ Wetter bleiben wir zu Hause.|schlechtem;schlechten;schlechtes|bei + Dativ, das Wetter: em như dem.|Khi thời tiết xấu chúng tôi ở nhà.
+c|___ Obst ist gesund.|Frisches;Frische;Frischer|das Obst, Nominativ: es như das.|Hoa quả tươi tốt cho sức khỏe.
+g|Suche ___ Wohnung mit Balkon. (hell)|helle|die Wohnung, Akkusativ: e như die.|Tìm căn hộ sáng có ban công.
+g|Kaffee mit ___ Milch, bitte. (warm)|warmer|mit + Dativ, die Milch: er như der.|Cho tôi cà phê với sữa nóng.
+g|Er verkauft ___ Bücher. (alt)|alte|Số nhiều Akkusativ: e như die.|Anh ấy bán sách cũ.
+o|Bán xe đạp cũ, tình trạng tốt.|Verkaufe gebrauchtes Fahrrad in gutem Zustand.|das Fahrrad: gebrauchtes; in + Dativ, der Zustand: gutem.
+f|Ich mag deutscher Käse.|Ich mag deutschen Käse.|der Käse ở Akkusativ: deutschen.|Tôi thích phô mai Đức.
+f|Wir haben kalte Wasser.|Wir haben kaltes Wasser.|das Wasser: kaltes.|Chúng tôi có nước lạnh.
+@g So sánh: je … desto và tính từ so sánh đứng trước danh từ
+**je + so sánh hơn … (động từ cuối), desto + so sánh hơn + động từ …**
+: je | desto
+: Je mehr du kaufst, | desto billiger wird es.
+: Je älter ich werde, | desto sparsamer bin ich.
+So sánh đứng trước danh từ vẫn có đuôi tính từ: ein **billigeres** Handy, das **beste** Angebot, die **größte** Auswahl.
+> Je länger man wartet, desto teurer wird der Flug. | Càng đợi lâu, vé máy bay càng đắt.
+> Haben Sie eine kleinere Größe? | Bạn có cỡ nhỏ hơn không?
+@q
+c|Je früher du buchst, ___ günstiger ist es.|desto;als;so|je đi với desto.|Đặt càng sớm càng rẻ.
+c|Ich suche einen ___ Laptop.|leichteren;leichter;leichtere|einen + der-Wort: đuôi en sau leichter.|Tôi tìm một laptop nhẹ hơn.
+c|Das ist das ___ Angebot der Woche.|beste;besser;besten|das + so sánh nhất: beste.|Đó là ưu đãi tốt nhất tuần.
+g|Je mehr ich lerne, desto ___ verstehe ich. (gut)|besser|gut, besser.|Càng học nhiều tôi càng hiểu tốt hơn.
+g|Haben Sie eine ___ Jacke? (billig, so sánh hơn)|billigere|eine + so sánh hơn: billigere.|Bạn có áo khoác rẻ hơn không?
+o|Càng đợi lâu, vé máy bay càng đắt.|Je länger man wartet, desto teurer wird der Flug.|Phần je: động từ cuối. Phần desto: so sánh hơn rồi đến động từ.
+o|Bạn có cỡ nhỏ hơn không?|Haben Sie eine kleinere Größe?|die Größe: eine kleinere.
+f|Je teurer das Handy ist, desto es ist besser.|Je teurer das Handy ist, desto besser ist es.|Sau desto là so sánh hơn rồi đến động từ.|Điện thoại càng đắt càng tốt.
+f|Ich möchte ein mehr billiges Handy.|Ich möchte ein billigeres Handy.|So sánh hơn thêm er, không dùng mehr.|Tôi muốn một điện thoại rẻ hơn.
+@l Die kaputte Kaffeemaschine
+F: Guten Tag, was kann ich für Sie tun?|Chào anh, tôi giúp gì được anh?
+M: Ich habe vor drei Wochen diese Kaffeemaschine bei Ihnen gekauft. Seit gestern geht sie nicht mehr an.|Ba tuần trước tôi mua máy pha cà phê này ở đây. Từ hôm qua nó không bật lên nữa.
+F: Haben Sie die Quittung dabei?|Anh có mang biên lai không?
+M: Ja, hier. Ich hätte gern mein Geld zurück.|Có, đây. Tôi muốn nhận lại tiền.
+F: Das geht leider nur in den ersten vierzehn Tagen. Aber Sie haben zwei Jahre Garantie. Wir können die Maschine kostenlos reparieren lassen.|Tiếc là chỉ được trong mười bốn ngày đầu. Nhưng anh có bảo hành hai năm. Chúng tôi có thể cho sửa máy miễn phí.
+M: Wie lange dauert das?|Mất bao lâu?
+F: Ungefähr drei Wochen.|Khoảng ba tuần.
+M: So lange ohne Kaffee? Das ist unmöglich! Könnte ich nicht einfach eine neue bekommen?|Lâu thế không có cà phê ư? Không thể được! Tôi không thể nhận luôn máy mới sao?
+F: Moment, ich frage meinen Chef. Ja, ausnahmsweise. Dieses Modell ist aber ausverkauft. Dieses hier ist etwas besser und kostet zwanzig Euro mehr.|Anh đợi chút, tôi hỏi sếp. Được, ngoại lệ một lần. Nhưng mẫu này đã bán hết. Mẫu này tốt hơn chút và đắt hơn hai mươi euro.
+M: Gut, dann zahle ich den Unterschied. Mit Karte, bitte.|Được, vậy tôi trả phần chênh lệch. Cho tôi trả bằng thẻ.
+@q
+c|Wann hat der Mann die Maschine gekauft?|vor drei Wochen;gestern;vor vierzehn Tagen|vor drei Wochen.|Người đàn ông mua máy khi nào?|ba tuần trước;hôm qua;mười bốn ngày trước
+c|Warum bekommt er sein Geld nicht zurück?|Es ist zu spät.;Er hat keine Quittung.;Er hat die Maschine kaputt gemacht.|nur in den ersten vierzehn Tagen.|Vì sao anh không được trả lại tiền?|Đã quá muộn.;Anh không có biên lai.;Anh làm hỏng máy.
+t|Die Reparatur würde nichts kosten.|R|kostenlos reparieren lassen.|Việc sửa chữa sẽ không mất tiền.
+t|Er bekommt genau das gleiche Modell noch einmal.|F|Dieses Modell ist aber ausverkauft.|Anh nhận lại đúng mẫu đó.
+c|Was macht der Mann am Ende?|Er zahlt zwanzig Euro dazu.;Er wartet auf die Reparatur.;Er geht ohne Maschine nach Hause.|dann zahle ich den Unterschied.|Cuối cùng người đàn ông làm gì?|Trả thêm hai mươi euro.;Chờ sửa máy.;Về nhà không có máy.
+@r Reparieren statt wegwerfen
+Jeden ersten Samstag im Monat ist im Gemeindehaus in Kassel viel los.|Mỗi thứ Bảy đầu tháng, nhà cộng đồng ở Kassel rất đông vui.
+An langen Tischen sitzen Menschen vor Toastern, Lampen und alten Radios.|Bên những chiếc bàn dài mọi người ngồi trước máy nướng bánh, đèn và radio cũ.
+Hier findet das „Reparatur-Café“ statt. Freiwillige Helfer zeigen den Besuchern, wie man kaputte Sachen wieder in Ordnung bringt.|Ở đây diễn ra „quán cà phê sửa chữa“. Người tình nguyện chỉ cho khách cách sửa đồ hỏng.
+„Wir sind keine kostenlose Werkstatt“, sagt Gründer Bernd Alt, 71, früher Elektriker. „Die Leute sollen selbst mitmachen und etwas lernen.“|„Chúng tôi không phải xưởng sửa miễn phí“, người sáng lập Bernd Alt, 71 tuổi, trước là thợ điện, nói. „Mọi người nên tự tham gia và học được điều gì đó.“
+Bezahlen muss man nichts, aber es gibt eine Kasse für Spenden. Davon werden Werkzeug und Kuchen gekauft.|Không phải trả tiền, nhưng có hộp quyên góp. Tiền đó dùng mua dụng cụ và bánh.
+Ungefähr zwei von drei Geräten funktionieren danach wieder.|Khoảng hai trong ba thiết bị sau đó hoạt động lại.
+Studentin Mai Hoang hat heute ihren Laptop mitgebracht: „Im Geschäft hat man mir gesagt, dass sich eine Reparatur nicht lohnt. Hier haben wir nur ein kleines Teil für acht Euro gewechselt!“|Sinh viên Mai Hoàng hôm nay mang laptop đến: „Ở cửa hàng người ta nói sửa không đáng. Ở đây chúng tôi chỉ thay một linh kiện nhỏ giá tám euro!“
+Je mehr Menschen kommen, desto länger werden allerdings die Wartezeiten.|Tuy nhiên càng nhiều người đến thì thời gian chờ càng dài.
+Deshalb sucht das Team noch Helfer, vor allem für Kleidung und Computer.|Vì vậy nhóm vẫn tìm người giúp, nhất là cho quần áo và máy tính.
+@q
+c|Wie oft findet das Café statt?|einmal im Monat;jeden Samstag;einmal im Jahr|Jeden ersten Samstag im Monat.|Quán diễn ra bao lâu một lần?|mỗi tháng một lần;mỗi thứ Bảy;mỗi năm một lần
+t|Die Besucher sollen bei der Reparatur mitarbeiten.|R|Die Leute sollen selbst mitmachen.|Khách nên cùng tham gia sửa.
+c|Wofür werden die Spenden benutzt?|für Werkzeug und Kuchen;für das Gehalt der Helfer;für neue Geräte|Davon werden Werkzeug und Kuchen gekauft.|Tiền quyên góp dùng làm gì?|mua dụng cụ và bánh;trả lương người giúp;mua thiết bị mới
+t|Alle Geräte können repariert werden.|F|Ungefähr zwei von drei.|Mọi thiết bị đều sửa được.
+c|Welches Problem gibt es?|Man muss lange warten.;Es kommen zu wenige Leute.;Der Raum ist zu teuer.|desto länger werden die Wartezeiten.|Có vấn đề gì?|Phải chờ lâu.;Quá ít người đến.;Phòng quá đắt.
+@s Bạn mua giày trên mạng nhưng giao sai cỡ. Hãy gọi điện khiếu nại và yêu cầu giải pháp.
+Ich möchte diese Bluse umtauschen.|Tôi muốn đổi chiếc áo này.
+Das Gerät funktioniert leider nicht.|Thiết bị này tiếc là không hoạt động.
+Haben Sie ein günstigeres Modell?|Bạn có mẫu nào rẻ hơn không?
+Je mehr man kauft, desto mehr gibt man aus.|Càng mua nhiều càng tiêu nhiều.
+@sq
+Kaufen Sie lieber im Internet oder im Geschäft ein?|Kleidung kaufe ich lieber im Geschäft, weil ich sie anprobieren kann. Bücher und Technik bestelle ich im Internet. Dort kann man die Preise besser vergleichen.|Bạn thích mua trên mạng hay ở cửa hàng hơn?|Quần áo tôi thích mua ở cửa hàng vì có thể thử. Sách và đồ công nghệ tôi đặt trên mạng. Ở đó dễ so sánh giá hơn.
+Wofür geben Sie am meisten Geld aus?|Das meiste Geld brauche ich für die Miete. Danach kommen Lebensmittel. Für mein Hobby Fotografieren gebe ich nur manchmal etwas aus.|Bạn chi nhiều tiền nhất cho việc gì?|Tôi cần nhiều tiền nhất cho tiền thuê nhà. Sau đó là thực phẩm. Cho sở thích chụp ảnh tôi chỉ thỉnh thoảng chi một ít.
+Was halten Sie von gebrauchten Sachen?|Ich finde gebrauchte Sachen super. Sie sind preiswerter, und man schützt die Umwelt. Nur bei Schuhen und Matratzen wäre ich vorsichtig.|Bạn nghĩ gì về đồ cũ?|Tôi thấy đồ cũ rất hay. Chúng rẻ hơn và bảo vệ môi trường. Chỉ với giày và nệm thì tôi sẽ thận trọng.
+@wr Bạn đặt một cái đèn trên mạng nhưng nhận được đèn vỡ. Viết email khiếu nại cho công ty (khoảng 40 từ).|Nói bạn đã đặt gì và khi nào;Miêu tả vấn đề;Nêu yêu cầu của bạn|35|60
+Sehr geehrte Damen und Herren,|Kính thưa quý vị,
+am 3. Mai habe ich bei Ihnen eine Lampe bestellt.|ngày 3 tháng Năm tôi đã đặt một cái đèn ở chỗ quý vị.
+Gestern ist das Paket gekommen, aber das Glas ist leider kaputt.|Hôm qua gói hàng đến nhưng phần kính tiếc là đã vỡ.
+Bitte schicken Sie mir so bald wie möglich eine neue Lampe, oder überweisen Sie mir das Geld zurück.|Xin gửi cho tôi đèn mới sớm nhất có thể, hoặc chuyển trả tiền cho tôi.
+Ein Foto finden Sie im Anhang.|Ảnh có trong tệp đính kèm.
+Mit freundlichen Grüßen|Trân trọng
+Lan Nguyen|Lan Nguyễn
