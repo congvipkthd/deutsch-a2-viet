@@ -15,19 +15,32 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - name: Chọn máy giả lập
+      - name: Chọn và khởi động máy giả lập
         run: |
           xcodebuild -version
-          xcrun simctl list devices available | grep iPhone
-          ID=$(xcrun simctl list devices available -j | jq -r '[.devices[][]|select(.name|startswith("iPhone 17"))][0].udid // empty')
-          [ -n "$ID" ] || ID=$(xcrun simctl list devices available -j | jq -r '[.devices[][]|select(.name|startswith("iPhone"))][0].udid')
+          xcrun simctl list devices available
+          ID=$(xcrun simctl list devices available -j | jq -r '[.devices|to_entries|map(select(.key|test("iOS")))|sort_by(.key)|reverse[].value[]] as $d|(first($d[]|select(.name=="iPhone 17")) // first($d[]|select(.name|startswith("iPhone")))).udid')
           echo "SIM=$ID" >> "$GITHUB_ENV"
           xcrun simctl boot "$ID"
+      - name: Biên dịch app và bài kiểm tra
+        run: |
+          set -o pipefail
+          xcodebuild build-for-testing -project ios/IgelDeutsch.xcodeproj -scheme IgelDeutsch -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath dd ARCHS=arm64 CODE_SIGNING_ALLOWED=NO 2>&1 | tee bien-dich.log | grep -E "error:|warning: .*\.swift|\*\* " || { tail -60 bien-dich.log; exit 1; }
       - name: Chạy kiểm tra
         run: |
           set -o pipefail
-          xcodebuild test -project ios/IgelDeutsch.xcodeproj -scheme IgelDeutsch -destination "id=$SIM" \
-            -derivedDataPath dd CODE_SIGNING_ALLOWED=NO 2>&1 | tee xcode.log | grep -E "error:|warning: .*\.swift|Test Case|TEST|Executed" || { tail -60 xcode.log; exit 1; }
+          xcrun simctl bootstatus "$SIM" -b
+          # Máy Mac mới bật đôi khi chưa thấy máy giả lập: chỉ thử lại khi gặp đúng lỗi đó
+          for lan in 1 2 3; do
+            if xcodebuild test-without-building -project ios/IgelDeutsch.xcodeproj -scheme IgelDeutsch -destination "id=$SIM" -destination-timeout 120 \
+              -derivedDataPath dd ARCHS=arm64 CODE_SIGNING_ALLOWED=NO > xcode.log 2>&1; then grep -E "Test Case|Executed" xcode.log; exit 0; fi
+            grep -q "Unable to find a device" xcode.log || break
+            xcrun simctl list devices | grep "$SIM" || true
+            sleep 20
+          done
+          grep -E "error:|Test Case|Executed" xcode.log || tail -60 xcode.log
+          exit 1
       - name: Chụp màn hình
         run: |
           mkdir anh
@@ -47,3 +60,4 @@ jobs:
           path: |
             anh
             xcode.log
+            bien-dich.log
