@@ -15,7 +15,7 @@ function q(l,next){const p=l.split('|'),[t]=p;
  if(t=='t'){if(!/^[RF]$/.test(p[2]))E('tf',l);return{t,q:p[1],a:p[2],vi:v,w:p[3]}}
  E('type',l)}
 const units=U.map(u=>{let i=0;const nx=()=>{const v=tr[u.id][i++];if(v===undefined)E('no tr',u.id,i);return v||''};
- const o={id:u.id,de:u.de,vi:u.vi,can:u.can};
+ const o={id:u.id,lv:u.lv||'A2',de:u.de,vi:u.vi,can:u.can};
  o.w=lines(u.w).map((l,j)=>{const p=l.split('|');if(p.length!=4)E('w',l);return{id:u.id+'.'+j,de:p[0],vi:p[1],ex:p[2],ev:p[3]}});
  o.g=u.g.map(g=>({t:g.t,x:lines(g.x),q:lines(g.q).map(l=>q(l,nx))}));
  const comp=x=>lines(x.q).map(l=>q(l,nx));
@@ -36,11 +36,11 @@ const xq=l=>{const p=l.split('|');
  if(p.length!=5)E('xq',l);return{t:p[0],q:p[1],vi:p[2],a:p[3],w:p[4]}};
 const pair=l=>{const p=l.split('|');if(p.length!=2)E('pair',l);return p};
 const dl=l=>{const m=l.match(/^([FMN]): (.*)\|(.*)$/);if(!m)E('xd',l);return m.slice(1)};
-const exams=X.map(x=>({...x,L:x.L.map(t=>({...t,i:pair(t.i),p:lines(t.p).map(pair),q:lines(t.q).map(xq)})),H:x.H.map(t=>({...t,i:pair(t.i),opt:t.opt&&lines(t.opt).map(pair),a:t.a.map(a=>lines(a).map(dl)),q:lines(t.q).map(xq)}))}));
+const exams=X.map(x=>({lv:'A2',...x,L:x.L.map(t=>({...t,i:pair(t.i),p:lines(t.p).map(pair),q:lines(t.q).map(xq)})),H:x.H.map(t=>({...t,i:pair(t.i),opt:t.opt&&lines(t.opt).map(pair),a:t.a.map(a=>lines(a).map(dl)),q:lines(t.q).map(xq)}))}));
 for(const x of exams)for(const t of[...x.L,...x.H])if(t.q.length!=5)E('q5',x.id,t.i);
 module.exports={units,exams,sent,E};
 if(require.main===module){for(const u of units){}
- fs.writeFileSync(__dirname+'/web/course.json',JSON.stringify({units,exams,gl:require('./noidung/bang.js')}));console.log('errors',err)}
+ fs.writeFileSync(__dirname+'/web/course.json',JSON.stringify({units,exams,gl:require('./noidung/bang.js'),dic:Object.fromEntries(fs.readFileSync(D+'tratu.txt','utf8').trim().split(/;(?! )|\n/).map(l=>{const i=l.indexOf('=');if(i<1)E('tratu',l);return[l.slice(0,i),l.slice(i+1)]}))}));console.log('errors',err)}
 /* Đóng gói vào docs/ (thư mục GitHub Pages phục vụ) */
 if(require.main===module){const path=require('path'),cr=require('crypto'),h=b=>cr.createHash('sha1').update(b).digest('hex').slice(0,8),W=__dirname+'/web/',A=__dirname+'/amthanh/',O=__dirname+'/../docs/';
  fs.rmSync(O,{recursive:true,force:true});fs.mkdirSync(O+'audio',{recursive:true});fs.cpSync(W,O,{recursive:true});fs.writeFileSync(O+'.nojekyll','');

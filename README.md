@@ -1,6 +1,6 @@
-# Tiếng Đức A2
+# Igel Deutsch
 
-App học tiếng Đức A2 cho người Việt: 13 bài học, 4 kỹ năng, sửa lỗi có giải thích, kiểm tra sau mỗi bài và 2 đề thi thử theo cấu trúc Goethe A2. App chạy trên iPhone và dùng được khi không có mạng.
+App học tiếng Đức cho người Việt theo cấu trúc Goethe. Hiện có trình độ A2; B1 và B2 đang được soạn. A2 gồm 13 bài học, mỗi bài 6 chặng, 4 kỹ năng, sửa lỗi có giải thích, kiểm tra sau mỗi bài và 2 đề thi thử theo cấu trúc Goethe A2. App chạy trên iPhone và dùng được khi không có mạng.
 
 **Mở app:** https://congvipkthd.github.io/deutsch-a2-viet/
 
@@ -19,6 +19,8 @@ Tiến độ lưu trên máy. Vào **Tiến độ** để lấy mã sao lưu.
 | Thư mục | Nội dung |
 | --- | --- |
 | `src/noidung` | Bài học, bản dịch và đề thi |
+| `src/noidung/tratu.txt` | Nghĩa các từ trong bài đọc, dùng khi chạm vào từ |
+| `src/web/art.js` | Hình vẽ SVG: nhím Igo, biểu tượng, chặng học |
 | `src/web` | Giao diện và chức năng (JavaScript thuần) |
 | `src/amthanh` | Giọng đọc và mã tạo giọng đọc |
 | `src/cai-app` | Trang xem video hướng dẫn cài (không nằm trong phần tải về của app) |
