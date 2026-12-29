@@ -59,7 +59,7 @@ c|Ich putze ___ die Zähne.|mir;mich;sich|Có tân ngữ die Zähne nên dùng D
 g|Er hat ___ sehr geärgert.|sich|er → sich.
 g|Interessiert ihr ___ für Musik?|euch|ihr → euch.
 g|Ich muss ___ beeilen!|mich|ich → mich.
-o|Tôi mong đến cuối tuần.|Ich freue mich auf das Wochenende.|sich freuen auf + Akkusativ.
+o|Tôi mong đến cuối tuần.|Ich freue mich auf das Wochenende. = Auf das Wochenende freue ich mich.|sich freuen auf + Akkusativ.
 f|Ich interessiere für Sport.|Ich interessiere mich für Sport.|sich interessieren cần đại từ phản thân.
 f|Wir haben sich im Kurs kennengelernt.|Wir haben uns im Kurs kennengelernt.|wir → uns.`},
 {t:"als hay wenn; kế hoạch với Infinitiv + zu",x:`**als**: một lần hoặc một giai đoạn trong quá khứ. **wenn**: hiện tại, tương lai, hoặc lặp lại nhiều lần.
@@ -75,7 +75,7 @@ c|___ ich krank bin, trinke ich Tee.|Wenn;Als;Wann|Lặp lại ở hiện tại:
 c|Ich habe vergessen, die Tür ___.|zu schließen;schließen;schließen zu|vergessen + zu + nguyên mẫu.
 g|Es ist schwer, früh ___ (aufstehen).|aufzustehen|Động từ tách: auf-zu-stehen, viết liền.
 g|Er versucht, weniger ___ ___ (rauchen).|zu rauchen|versuchen + zu.
-o|Khi tôi hai mươi tuổi, tôi đến Đức.|Als ich zwanzig war, bin ich nach Deutschland gekommen.|als + động từ cuối; câu chính bắt đầu bằng bin.
+o|Khi tôi hai mươi tuổi, tôi đến Đức.|Als ich zwanzig war, bin ich nach Deutschland gekommen. = Ich bin nach Deutschland gekommen, als ich zwanzig war.|als + động từ cuối; câu chính bắt đầu bằng bin.
 f|Wenn ich gestern nach Hause kam, war niemand da.|Als ich gestern nach Hause kam, war niemand da.|Một lần trong quá khứ dùng als.
 f|Ich kann heute nicht zu kommen.|Ich kann heute nicht kommen.|Sau động từ khuyết thiếu không có zu.
 f|Ich habe keine Lust, kochen.|Ich habe keine Lust zu kochen.|Lust haben + zu + nguyên mẫu.`}],

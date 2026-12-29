@@ -47,8 +47,8 @@ c|___ ich das gewusst, wäre ich gekommen.|Hätte;Wäre;Wenn|Điều không có 
 c|Ich helfe gern, ___, dass ich Zeit habe.|vorausgesetzt;falls;sollte|vorausgesetzt, dass: với điều kiện.|Tôi sẵn lòng giúp, với điều kiện tôi có thời gian.
 g|___ das Wetter schlecht sein, findet das Fest drinnen statt. (sollen, số ít)|Sollte|Sollte das Wetter schlecht sein.|Nếu thời tiết xấu lễ hội sẽ tổ chức trong nhà.
 g|Im ___ eines Brandes benutzen Sie die Treppe.|Falle;Fall|im Falle + Genitiv.|Trong trường hợp hỏa hoạn hãy dùng cầu thang bộ.
-o|Nếu quý vị có câu hỏi, hãy gọi cho chúng tôi.|Sollten Sie Fragen haben, rufen Sie uns an.|Sollten đứng đầu câu, haben cuối vế một.
-o|Nếu có nhiều thời gian hơn tôi sẽ tham gia hoạt động xã hội.|Hätte ich mehr Zeit, würde ich mich engagieren.|Không có wenn nên Hätte đứng đầu.
+o|Nếu quý vị có câu hỏi, hãy gọi cho chúng tôi.|Sollten Sie Fragen haben, rufen Sie uns an. = Rufen Sie uns an, sollten Sie Fragen haben.|Sollten đứng đầu câu, haben cuối vế một.
+o|Nếu có nhiều thời gian hơn tôi sẽ tham gia hoạt động xã hội.|Hätte ich mehr Zeit, würde ich mich engagieren. = Ich würde mich engagieren, hätte ich mehr Zeit.|Không có wenn nên Hätte đứng đầu.
 f|Sollten Sie krank sind, bleiben Sie zu Hause.|Sollten Sie krank sein, bleiben Sie zu Hause.|Sau sollten dùng Infinitiv: sein.|Nếu bị ốm, xin ở nhà.
 f|Wäre ich reich, ich würde spenden viel.|Wäre ich reich, würde ich viel spenden.|Sau vế điều kiện động từ đứng trước, Infinitiv cuối câu.|Nếu giàu tôi sẽ quyên góp nhiều.
 @g Passiv: von, durch và câu không có chủ ngữ
@@ -66,7 +66,7 @@ c|___ alten Menschen muss geholfen werden.|Den;Die;Der|helfen + Dativ, số nhi�
 g|Hier ___ nicht geraucht. (werden)|wird|Bị động không có chủ ngữ: wird.|Ở đây không được hút thuốc.
 g|___ Patientin wurde sofort geholfen. (die, Dativ)|Der|helfen + Dativ: der Patientin.|Nữ bệnh nhân được giúp ngay.
 o|Người ta tranh luận nhiều.|Es wird viel diskutiert.|es đứng ở vị trí 1, diskutiert cuối câu.
-o|Các gia đình cần được giúp đỡ.|Den Familien muss geholfen werden.|Dativ số nhiều: den Familien.
+o|Các gia đình cần được giúp đỡ.|Den Familien muss geholfen werden. = Geholfen werden muss den Familien.|Dativ số nhiều: den Familien.
 f|Die Kinder werden geholfen.|Den Kindern wird geholfen.|helfen giữ Dativ và động từ ở số ít: wird.|Bọn trẻ được giúp đỡ.
 f|Der Baum wurde von den Blitz getroffen.|Der Baum wurde vom Blitz getroffen. = Der Baum wurde von dem Blitz getroffen.|von + Dativ: von dem = vom.|Cái cây bị sét đánh.
 @l Diskussion: Wählen ab sechzehn

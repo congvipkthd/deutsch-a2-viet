@@ -76,8 +76,8 @@ q:`c|Ich gehe zum Arzt, weil ich Fieber ___.|habe;haben;hatten|Động từ chia
 c|Sie kommt nicht, ___ sie ist krank.|denn;weil;dass|Động từ ở vị trí 2 nên dùng denn.
 c|Er ist müde, weil er nicht ___.|geschlafen hat;hat geschlafen;schlafen hat|Trong câu weil: Partizip II rồi hat.
 g|Ich trinke Tee, ___ ich Husten habe.|weil|Động từ habe ở cuối nên là weil.
-o|Tôi ở nhà vì tôi phải học.|Ich bleibe zu Hause, weil ich lernen muss.|weil … lernen muss.
-o|Vì tôi ốm nên tôi không đi làm.|Weil ich krank bin, gehe ich nicht zur Arbeit.|Câu phụ trước, câu chính bắt đầu bằng động từ.
+o|Tôi ở nhà vì tôi phải học.|Ich bleibe zu Hause, weil ich lernen muss. = Weil ich lernen muss, bleibe ich zu Hause.|weil … lernen muss.
+o|Vì tôi ốm nên tôi không đi làm.|Weil ich krank bin, gehe ich nicht zur Arbeit. = Ich gehe nicht zur Arbeit, weil ich krank bin.|Câu phụ trước, câu chính bắt đầu bằng động từ.
 f|Ich bleibe im Bett, weil ich bin krank.|Ich bleibe im Bett, weil ich krank bin.|Sau weil động từ ở cuối câu.
 f|Ich gehe schlafen, denn ich müde bin.|Ich gehe schlafen, denn ich bin müde.|denn giữ trật tự câu thường.`}],
 l:{t:"In der Arztpraxis",d:`F: Guten Morgen, Herr Le. Was fehlt Ihnen?|Chào anh Lê. Anh bị sao vậy?

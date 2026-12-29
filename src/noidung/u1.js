@@ -62,7 +62,7 @@ c|Das ist ___ Auto. (wir)|unser;unsere;euer|wir → unser, das Auto không thêm
 g|Ich liebe ___ (mein) Mann.|meinen|Akkusativ giống đực: meinen Mann.
 g|Wir fahren zu ___ (unser) Großeltern.|unseren|zu + Dativ số nhiều: unseren Großeltern.
 g|Kinder, wo sind ___ (euer) Jacken?|eure|euer bỏ chữ e khi có đuôi: eure Jacken.
-o|Tôi sống với bố mẹ.|Ich wohne bei meinen Eltern.|bei + Dativ số nhiều: meinen Eltern.
+o|Tôi sống với bố mẹ.|Ich wohne bei meinen Eltern. = Bei meinen Eltern wohne ich.|bei + Dativ số nhiều: meinen Eltern.
 f|Lisa telefoniert mit sein Bruder.|Lisa telefoniert mit ihrem Bruder.|Lisa là nữ nên dùng ihr-, và mit + Dativ: ihrem.
 f|Ich besuche mein Onkel.|Ich besuche meinen Onkel.|besuchen + Akkusativ, der Onkel: meinen.`},
 {t:"Perfekt với haben và sein",x:`Kể chuyện đã qua khi nói, tiếng Đức dùng **Perfekt**: haben/sein ở vị trí 2 và **Partizip II ở cuối câu**.
@@ -79,7 +79,7 @@ c|Er ___ zu Hause geblieben.|ist;hat;wird|bleiben luôn đi với sein.
 g|Hast du den Film ___ (sehen)?|gesehen|sehen – gesehen.
 g|Sie haben im Mai ___ (heiraten).|geheiratet|heiraten có gốc kết thúc bằng t nên thêm -et: geheiratet.
 g|Ich ___ um acht Uhr gekommen. (haben/sein)|bin|kommen đi với sein: ich bin gekommen.
-o|Hôm qua tôi đã mua một chiếc áo khoác.|Gestern habe ich eine Jacke gekauft.|habe ở vị trí 2, gekauft ở cuối.
+o|Hôm qua tôi đã mua một chiếc áo khoác.|Gestern habe ich eine Jacke gekauft. = Ich habe gestern eine Jacke gekauft. = Eine Jacke habe ich gestern gekauft.|habe ở vị trí 2, gekauft ở cuối.
 f|Ich habe nach Berlin gefahren.|Ich bin nach Berlin gefahren.|fahren nghĩa là di chuyển: dùng sein.
 f|Wir haben gekauft ein Haus.|Wir haben ein Haus gekauft.|Partizip II phải ở cuối câu.`}],
 l:{t:"Fotos von der Hochzeit",d:`M: Mai, sind das die Fotos von der Hochzeit?|Mai, đây là ảnh đám cưới à?

@@ -48,8 +48,8 @@ c|Es war ___ laut, dass ich nichts verstand.|so;sehr;zu|so + tính từ …, das
 c|Der Zug fiel aus, ___ wir ein Taxi nehmen mussten.|sodass;indem;damit|Hệ quả: sodass.|Tàu bị hủy, thành ra chúng tôi phải đi taxi.
 g|Er entschuldigte sich, ___ er ihr einen Brief schrieb.|indem|Cách thức: indem.|Anh ấy xin lỗi bằng cách viết thư cho cô ấy.
 g|Dadurch, ___ wir uns oft sehen, verstehen wir uns besser.|dass|dadurch đi với dass.|Nhờ việc hay gặp nhau chúng tôi hiểu nhau hơn.
-o|Anh ấy mệt đến mức ngủ ngay.|Er war so müde, dass er sofort einschlief.|so đứng trước tính từ, động từ cuối câu dass.
-o|Người ta giải quyết mâu thuẫn bằng cách nói chuyện cởi mở.|Man löst Konflikte, indem man offen redet.|redet đứng cuối câu phụ.
+o|Anh ấy mệt đến mức ngủ ngay.|Er war so müde, dass er sofort einschlief. = So müde war er, dass er sofort einschlief.|so đứng trước tính từ, động từ cuối câu dass.
+o|Người ta giải quyết mâu thuẫn bằng cách nói chuyện cởi mở.|Man löst Konflikte, indem man offen redet. = Konflikte löst man, indem man offen redet. = Indem man offen redet, löst man Konflikte.|redet đứng cuối câu phụ.
 f|Ich war so nervös, sodass ich zitterte.|Ich war so nervös, dass ich zitterte. = Ich war nervös, sodass ich zitterte.|Đã có so trước tính từ thì chỉ dùng dass.|Tôi lo đến mức run lên.
 f|Sie hilft ihm, indem sie kocht für ihn.|Sie hilft ihm, indem sie für ihn kocht.|indem mở câu phụ nên động từ đứng cuối.|Cô ấy giúp anh bằng cách nấu ăn cho anh.
 @g dennoch, zumal, selbst wenn: nhượng bộ và lý do thêm
@@ -68,8 +68,8 @@ c|Ich mag die Wohnung, ___ sie sehr hell ist.|zumal;dennoch;trotzdem|Lý do thê
 c|___ du dich entschuldigst, bin ich noch traurig.|Selbst wenn;Dennoch;Trotz|Điều kiện nhượng bộ: selbst wenn.|Ngay cả khi bạn xin lỗi tôi vẫn buồn.
 g|Auch ___ wir weit weg wohnen, bleiben wir in Kontakt.|wenn|auch wenn: ngay cả khi.|Ngay cả khi sống xa nhau chúng tôi vẫn giữ liên lạc.
 g|Die Reise war teuer, ___ hat sie sich gelohnt. (tuy vậy)|dennoch;trotzdem|dennoch hoặc trotzdem rồi đến động từ.|Chuyến đi đắt, tuy vậy rất đáng.
-o|Họ hay cãi nhau, tuy vậy vẫn là bạn.|Sie streiten oft, dennoch bleiben sie Freunde.|Sau dennoch là động từ bleiben.
-o|Ngay cả khi anh ấy gọi tôi cũng không nghe máy.|Selbst wenn er anruft, gehe ich nicht ran.|Câu phụ đứng trước nên gehe đứng ngay sau dấu phẩy.
+o|Họ hay cãi nhau, tuy vậy vẫn là bạn.|Sie streiten oft, dennoch bleiben sie Freunde. = Oft streiten sie, dennoch bleiben sie Freunde.|Sau dennoch là động từ bleiben.
+o|Ngay cả khi anh ấy gọi tôi cũng không nghe máy.|Selbst wenn er anruft, gehe ich nicht ran. = Ich gehe nicht ran, selbst wenn er anruft.|Câu phụ đứng trước nên gehe đứng ngay sau dấu phẩy.
 f|Es regnete, dennoch wir gingen spazieren.|Es regnete, dennoch gingen wir spazieren.|Sau dennoch động từ đứng trước chủ ngữ.|Trời mưa, tuy vậy chúng tôi vẫn đi dạo.
 f|Ich komme nicht mit, zumal ich habe Fieber.|Ich komme nicht mit, zumal ich Fieber habe.|zumal mở câu phụ nên động từ đứng cuối.|Tôi không đi cùng, nhất là vì tôi bị sốt.
 @l Freundschaft über Grenzen

@@ -46,8 +46,8 @@ c|Er wird wohl eingeschlafen ___.|sein;haben;werden|einschlafen đi với sein.|
 c|Bis morgen werden wir alles ___ haben.|erledigt;erledigen;zu erledigen|Futur II cần Partizip II: erledigt.|Đến mai chúng tôi sẽ xong mọi việc.
 g|Bis Juni werde ich die Prüfung bestanden ___.|haben|bestehen đi với haben.|Đến tháng Sáu tôi sẽ đã thi đỗ.
 g|Die Gäste ___ schon angekommen sein. (werden)|werden|Số nhiều: werden.|Khách chắc đã đến rồi.
-o|Đến thứ Sáu tôi sẽ viết xong báo cáo.|Bis Freitag werde ich den Bericht geschrieben haben.|geschrieben haben đứng cuối câu.
-o|Có lẽ cô ấy đã về nhà rồi.|Sie wird wohl schon nach Hause gegangen sein.|gegangen sein đứng cuối câu.
+o|Đến thứ Sáu tôi sẽ viết xong báo cáo.|Bis Freitag werde ich den Bericht geschrieben haben. = Ich werde bis Freitag den Bericht geschrieben haben. = Ich werde den Bericht bis Freitag geschrieben haben. = Den Bericht werde ich bis Freitag geschrieben haben.|geschrieben haben đứng cuối câu.
+o|Có lẽ cô ấy đã về nhà rồi.|Sie wird wohl schon nach Hause gegangen sein. = Nach Hause wird sie wohl schon gegangen sein.|gegangen sein đứng cuối câu.
 f|Bis 2040 werden Roboter viele Berufe übernehmen haben.|Bis 2040 werden Roboter viele Berufe übernommen haben.|Futur II cần Partizip II: übernommen.|Đến năm 2040 robot sẽ đã đảm nhận nhiều nghề.
 f|Er wird den Schlüssel vergessen sein.|Er wird den Schlüssel vergessen haben.|vergessen đi với haben.|Chắc anh ấy đã quên chìa khóa.
 @g Dẫn dắt bài nói và bài viết ở mức B2
@@ -66,7 +66,7 @@ c|Im Folgenden möchte ich ___ die Risiken eingehen.|auf;an;für|eingehen auf + 
 c|Wir entscheiden spontan, je ___, ob es regnet.|nachdem;danach;mehr|je nachdem, ob: tùy xem.|Chúng tôi quyết định tùy hứng, tùy xem trời có mưa không.
 g|Alles in ___ überwiegen die Vorteile.|allem|alles in allem: nhìn chung.|Nhìn chung ưu điểm nhiều hơn.
 g|Das kommt ___ an, wer die Daten bekommt.|darauf|ankommen auf + câu phụ: darauf.|Điều đó tùy vào việc ai nhận dữ liệu.
-o|Điều ủng hộ chủ yếu là tiết kiệm được thời gian.|Dafür spricht vor allem, dass Zeit gespart wird.|gespart wird đứng cuối câu phụ.
+o|Điều ủng hộ chủ yếu là tiết kiệm được thời gian.|Dafür spricht vor allem, dass Zeit gespart wird. = Dass Zeit gespart wird, spricht vor allem dafür. = Vor allem spricht dafür, dass Zeit gespart wird.|gespart wird đứng cuối câu phụ.
 o|Điều đó tùy vào cách ta dùng công nghệ.|Das kommt darauf an, wie man die Technik nutzt.|an đứng cuối vế một, nutzt cuối câu phụ.
 f|Es stimmt zwar, dass Roboter teuer sind, dennoch sie lohnen sich.|Es stimmt zwar, dass Roboter teuer sind, dennoch lohnen sie sich.|Sau dennoch động từ đứng trước chủ ngữ.|Đúng là robot đắt, tuy vậy chúng đáng giá.
 f|Ich möchte an dieses Thema eingehen.|Ich möchte auf dieses Thema eingehen.|eingehen đi với auf + Akkusativ.|Tôi muốn đi sâu vào chủ đề này.

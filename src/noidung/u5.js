@@ -80,7 +80,7 @@ c|Die ___ Schuhe sind schön.|braunen;braune;brauner|Số nhiều sau die: -en.
 g|Das ___ (neu) Kleid steht dir gut.|neue|das neue Kleid (Nominativ).
 g|Sie kommt mit der ___ (rot) Tasche.|roten|Dativ luôn -en.
 g|Welch___ Pullover möchten Sie? (der, Akkusativ)|en|Akkusativ của der: welchen Pullover.
-o|Tôi lấy chiếc áo len màu xanh.|Ich nehme den blauen Pullover.|den blauen Pullover.
+o|Tôi lấy chiếc áo len màu xanh.|Ich nehme den blauen Pullover. = Den blauen Pullover nehme ich.|den blauen Pullover.
 f|Der neues Anzug ist teuer.|Der neue Anzug ist teuer.|Sau der (Nominativ) đuôi là -e.
 f|Dieser Kleid gefällt mir.|Dieses Kleid gefällt mir.|das Kleid: dieses Kleid.`}],
 l:{t:"Eine Jacke umtauschen",d:`M: Guten Tag, kann ich Ihnen helfen?|Chào chị, tôi giúp gì được ạ?

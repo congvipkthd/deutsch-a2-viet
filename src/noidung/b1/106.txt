@@ -52,7 +52,7 @@ c|Das Video wird ___ vielen Leuten geteilt.|von;mit;bei|Người làm trong câu
 g|Das Produkt ___ im Internet verkauft. (werden)|wird|das Produkt là số ít: wird.|Sản phẩm được bán trên mạng.
 g|Die Daten werden automatisch ___. (löschen)|gelöscht|Partizip II của löschen: gelöscht.|Dữ liệu được xóa tự động.
 g|Der Artikel wird von ___ Journalistin geschrieben. (eine)|einer|von + Dativ, die Journalistin: einer.|Bài báo do một nữ nhà báo viết.
-o|Báo được in vào ban đêm.|Die Zeitung wird nachts gedruckt.|wird ở vị trí 2, gedruckt ở cuối câu.
+o|Báo được in vào ban đêm.|Die Zeitung wird nachts gedruckt. = Nachts wird die Zeitung gedruckt.|wird ở vị trí 2, gedruckt ở cuối câu.
 f|Die Fotos wird bearbeitet.|Die Fotos werden bearbeitet.|die Fotos là số nhiều: werden.|Các bức ảnh được chỉnh sửa.
 f|Der Film wird heute zeigen.|Der Film wird heute gezeigt.|Bị động cần Partizip II: gezeigt.|Hôm nay phim được chiếu.
 @g Passiv Präteritum và Passiv với động từ khuyết thiếu
@@ -69,8 +69,8 @@ c|Das Passwort muss geändert ___.|werden;worden;wird|Sau động từ khuyết 
 c|Gestern ___ zwei Artikel veröffentlicht.|wurden;wurde;werden|zwei Artikel là số nhiều, quá khứ: wurden.|Hôm qua hai bài báo đã được đăng.
 g|Die Sendung ___ letztes Jahr beendet. (werden, Präteritum)|wurde|die Sendung số ít: wurde.|Chương trình đã bị dừng năm ngoái.
 g|Diese Bilder dürfen nicht geteilt ___.|werden|dürfen + Partizip II + werden.|Những hình này không được chia sẻ.
-o|Dữ liệu phải được bảo vệ.|Die Daten müssen geschützt werden.|geschützt werden đứng cuối câu.
-o|Bộ phim được quay ở Berlin năm 2020.|Der Film wurde 2020 in Berlin gedreht. = Der Film wurde in Berlin 2020 gedreht.|wurde vị trí 2, gedreht cuối câu.
+o|Dữ liệu phải được bảo vệ.|Die Daten müssen geschützt werden. = Geschützt werden müssen die Daten.|geschützt werden đứng cuối câu.
+o|Bộ phim được quay ở Berlin năm 2020.|Der Film wurde 2020 in Berlin gedreht. = Der Film wurde in Berlin 2020 gedreht. = 2020 wurde der Film in Berlin gedreht. = In Berlin wurde der Film 2020 gedreht.|wurde vị trí 2, gedreht cuối câu.
 f|Das Problem kann gelöst sein werden.|Das Problem kann gelöst werden.|Chỉ cần Partizip II + werden.|Vấn đề có thể được giải quyết.
 f|Das Haus würde 1950 gebaut.|Das Haus wurde 1950 gebaut.|Quá khứ là wurde, không có dấu.|Ngôi nhà được xây năm 1950.
 @l Ein Interview im Radio

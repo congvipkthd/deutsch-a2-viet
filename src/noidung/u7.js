@@ -76,7 +76,7 @@ c|Der Zug fährt ___ zehn Minuten ab.|in;vor;seit|Mười phút nữa: in.
 g|Das Büro ist ___ Montag bis Freitag geöffnet.|von|von … bis.
 g|Mein Geburtstag ist ___ August.|im|Tháng: im August.
 g|Wir treffen uns ___ halb acht.|um|Giờ giấc: um.
-o|Tôi làm việc ở đây được hai năm rồi.|Ich arbeite seit zwei Jahren hier. = Ich arbeite hier seit zwei Jahren.|seit + hiện tại, Dativ số nhiều: Jahren.
+o|Tôi làm việc ở đây được hai năm rồi.|Ich arbeite seit zwei Jahren hier. = Ich arbeite hier seit zwei Jahren. = Seit zwei Jahren arbeite ich hier. = Hier arbeite ich seit zwei Jahren.|seit + hiện tại, Dativ số nhiều: Jahren.
 f|Ich habe seit zwei Jahren in Berlin gewohnt und wohne noch dort.|Ich wohne seit zwei Jahren in Berlin. = Seit zwei Jahren wohne ich in Berlin. = Ich wohne in Berlin seit zwei Jahren.|Việc vẫn tiếp diễn dùng hiện tại với seit.
 f|Vor ein Monat war ich in Wien.|Vor einem Monat war ich in Wien.|vor (thời gian) + Dativ: einem Monat.`}],
 l:{t:"Das Vorstellungsgespräch",d:`F: Guten Tag, Herr Vu. Setzen Sie sich bitte. Erzählen Sie kurz von sich.|Chào anh Vũ. Mời anh ngồi. Anh kể ngắn gọn về mình nhé.

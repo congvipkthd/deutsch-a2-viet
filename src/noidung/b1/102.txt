@@ -49,8 +49,8 @@ c|Der Kurs ist teuer. ___ nehme ich teil.|Trotzdem;Obwohl;Deshalb|Động từ n
 c|Obwohl ich keine Zeit ___, lerne ich jeden Abend.|habe;hatte ich;haben|Động từ chia theo ich và đứng cuối: habe.|Mặc dù không có thời gian, tối nào tôi cũng học.
 g|Er hat gute Noten, ___ er wenig lernt.|obwohl|Câu phụ, động từ lernt đứng cuối: obwohl.|Anh ấy có điểm tốt mặc dù học ít.
 g|Es regnet. ___ gehen wir zum Kurs.|Trotzdem|Động từ gehen đứng ngay sau: Trotzdem.|Trời mưa. Tuy vậy chúng tôi vẫn đi học.
-o|Mặc dù mệt, anh ấy vẫn học tiếp.|Obwohl er müde ist, lernt er weiter.|Câu phụ đứng trước nên động từ lernt đứng ngay sau dấu phẩy.
-o|Tuy vậy cô ấy không bỏ cuộc.|Trotzdem gibt sie nicht auf.|trotzdem chiếm vị trí 1, động từ vị trí 2.
+o|Mặc dù mệt, anh ấy vẫn học tiếp.|Obwohl er müde ist, lernt er weiter. = Er lernt weiter, obwohl er müde ist.|Câu phụ đứng trước nên động từ lernt đứng ngay sau dấu phẩy.
+o|Tuy vậy cô ấy không bỏ cuộc.|Trotzdem gibt sie nicht auf. = Sie gibt trotzdem nicht auf.|trotzdem chiếm vị trí 1, động từ vị trí 2.
 f|Obwohl ich bin krank, gehe ich zur Schule.|Obwohl ich krank bin, gehe ich zur Schule.|Trong câu có obwohl, động từ đứng cuối.|Mặc dù ốm, tôi vẫn đi học.
 f|Trotzdem ich habe Angst vor der Prüfung.|Trotzdem habe ich Angst vor der Prüfung. = Ich habe trotzdem Angst vor der Prüfung.|Sau trotzdem là động từ rồi mới đến chủ ngữ.|Tuy vậy tôi vẫn sợ kỳ thi.
 @g Konjunktiv II: ước muốn và lời đề nghị lịch sự
@@ -72,7 +72,7 @@ c|___ Sie mir bitte helfen?|Könnten;Würde;Hätten|Yêu cầu lịch sự với
 g|Ich ___ gern ein besseres Gedächtnis. (haben)|hätte|Ước muốn với haben: hätte.|Tôi muốn có trí nhớ tốt hơn.
 g|Wir ___ gern im Ausland studieren. (werden)|würden|wir: würden.|Chúng tôi muốn học đại học ở nước ngoài.
 g|Du ___ öfter wiederholen. (sollen, Konjunktiv II)|solltest|Lời khuyên cho du: solltest.|Bạn nên ôn lại thường xuyên hơn.
-o|Tôi muốn học ngành y.|Ich würde gern Medizin studieren.|würde ở vị trí 2, studieren ở cuối câu.
+o|Tôi muốn học ngành y.|Ich würde gern Medizin studieren. = Medizin würde ich gern studieren. = Gern würde ich Medizin studieren.|würde ở vị trí 2, studieren ở cuối câu.
 f|Ich würde gern mehr Zeit haben würde.|Ich hätte gern mehr Zeit. = Ich würde gern mehr Zeit haben.|Với haben dùng thẳng hätte gern, không lặp würde.|Tôi muốn có nhiều thời gian hơn.
 f|Wenn ich doch reich bin!|Wenn ich doch reich wäre!|Điều không có thật phải dùng Konjunktiv II: wäre.|Giá mà tôi giàu!
 @l Beratung in der Volkshochschule

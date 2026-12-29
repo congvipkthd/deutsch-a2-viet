@@ -59,7 +59,7 @@ c|Gehört die Tasche ___?|dir;dich;du|gehören + Dativ: dir.
 g|Er hat Geburtstag. Hast du ___ schon gratuliert? (er)|ihm|gratulieren + Dativ: ihm.
 g|Kannst du ___ (ich) das Salz geben?|mir|Người nhận Dativ: mir.
 g|Ich zeige ___ (die) Gästen die Stadt.|den|Dativ số nhiều: den Gästen.
-o|Tôi tặng mẹ tôi một quyển sách.|Ich schenke meiner Mutter ein Buch.|Dativ (người) trước Akkusativ (vật).
+o|Tôi tặng mẹ tôi một quyển sách.|Ich schenke meiner Mutter ein Buch. = Meiner Mutter schenke ich ein Buch. = Ein Buch schenke ich meiner Mutter.|Dativ (người) trước Akkusativ (vật).
 f|Ich danke dich für das Geschenk.|Ich danke dir für das Geschenk.|danken + Dativ: dir.
 f|Kannst du mich helfen?|Kannst du mir helfen?|helfen + Dativ: mir.`},
 {t:"Lời mời, đề nghị và deshalb, trotzdem",x:`Đề nghị lịch sự và gợi ý:

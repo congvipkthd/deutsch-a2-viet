@@ -48,8 +48,8 @@ c|Er geht nicht ans Telefon. Er ___ wohl schlafen.|wird;würde;wurde|werden + wo
 c|Morgen werde ich das Auto ___.|reparieren;repariert;zu reparieren|Tương lai: werden + Infinitiv. werden + repariert là bị động.|Ngày mai tôi sẽ sửa xe.
 g|Ich ___ nie wieder rauchen. (werden)|werde|ich werde: lời hứa.|Tôi sẽ không bao giờ hút thuốc nữa.
 g|In fünfzig Jahren ___ es mehr alte Menschen geben. (werden)|wird|es wird … geben.|Năm mươi năm nữa sẽ có nhiều người già hơn.
-o|Có lẽ cô ấy bị ốm.|Sie wird wohl krank sein.|wird vị trí 2, sein cuối câu.
-o|Tôi sẽ luôn giúp bạn.|Ich werde dir immer helfen.|helfen đứng cuối câu.
+o|Có lẽ cô ấy bị ốm.|Sie wird wohl krank sein. = Krank wird sie wohl sein.|wird vị trí 2, sein cuối câu.
+o|Tôi sẽ luôn giúp bạn.|Ich werde dir immer helfen. = Dir werde ich immer helfen. = Immer werde ich dir helfen.|helfen đứng cuối câu.
 f|Wir werden nächstes Jahr heiraten werden.|Wir werden nächstes Jahr heiraten.|Chỉ cần một werden.|Năm sau chúng tôi sẽ cưới.
 f|Es will morgen bestimmt regnen.|Es wird morgen bestimmt regnen.|Dự đoán dùng werden. wollen chỉ ý muốn của người.|Ngày mai chắc chắn sẽ mưa.
 @g Cân nhắc hai mặt: einerseits … andererseits, zwar … aber, während
@@ -68,7 +68,7 @@ c|Das Gerät ist nicht nur klein, ___ auch leicht.|sondern;aber;oder|nicht nur �
 c|Mein Bruder liebt Technik, ich ___ lese lieber.|dagegen;zwar;einerseits|dagegen: ngược lại.|Anh tôi mê công nghệ, ngược lại tôi thích đọc hơn.
 g|Homeoffice ist ___ bequem, aber manchmal einsam.|zwar|zwar … aber.|Làm việc ở nhà tuy thoải mái nhưng đôi khi cô đơn.
 g|___ die Preise steigen, bleiben die Löhne gleich. (trong khi)|Während|während chỉ sự đối lập.|Trong khi giá tăng thì lương giữ nguyên.
-o|Trong khi người này sợ thì người kia vui mừng.|Während die einen Angst haben, freuen sich die anderen.|haben cuối câu phụ, freuen ngay sau dấu phẩy.
+o|Trong khi người này sợ thì người kia vui mừng.|Während die einen Angst haben, freuen sich die anderen. = Während die einen Angst haben, freuen die anderen sich. = Die anderen freuen sich, während die einen Angst haben.|haben cuối câu phụ, freuen ngay sau dấu phẩy.
 f|Einerseits ich finde es gut, andererseits es ist gefährlich.|Einerseits finde ich es gut, andererseits ist es gefährlich.|Sau einerseits và andererseits là động từ.|Một mặt tôi thấy tốt, mặt khác nó nguy hiểm.
 f|Das Handy ist nicht nur teuer, aber auch schlecht.|Das Handy ist nicht nur teuer, sondern auch schlecht.|nicht nur luôn đi với sondern auch.|Điện thoại không chỉ đắt mà còn kém.
 o|Thiết bị không chỉ nhỏ mà còn nhẹ.|Das Gerät ist nicht nur klein, sondern auch leicht.|nicht nur … sondern auch, có dấu phẩy trước sondern.

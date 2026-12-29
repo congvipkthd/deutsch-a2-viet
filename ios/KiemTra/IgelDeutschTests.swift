@@ -45,7 +45,7 @@ final class IgelDeutschTests: XCTestCase {
     func testMoiManHinhMoDuoc() async throws {
         let bad = try await js("""
         const errs=[];addEventListener('error',e=>errs.push(e.message));
-        const R=['hoc','lt','tv','gt','nghe','doc','np','so','lich','on','sua','thi','td',...C.exams.map(x=>'thi-'+x.id)];
+        const R=['hoc','lt','tv','gt','nghe','doc','np','so','lich','on','sua','thi','td','choi','choi-ghep','choi-dat','choi-cau','choi-nghe','choi-cao','bando','bando-0-ghep','bando-101-ghep','bando-201-ghep',...C.exams.map(x=>'thi-'+x.id)];
         for(const u of C.units)for(const k of['','-x0','-x1','-w','-g0','-g1','-l','-r','-s','-wr','-t'])R.push('bai-'+u.id+k);
         const main=document.getElementById('main');
         for(const r of R){location.hash=r;render();if(main.scrollWidth>main.clientWidth+1)errs.push(r+' tràn ngang');if(main.innerText.length<20)errs.push(r+' trống')}

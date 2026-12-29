@@ -81,7 +81,7 @@ c|___ wartest du? – Auf den Bus.|Worauf;Auf wen;Wofür|Hỏi vật với auf: 
 g|Sie freut sich ___ das Geschenk, das sie bekommen hat.|über|Đã nhận rồi: sich freuen über.
 g|Denkst du oft ___ deine Familie?|an|denken an + Akkusativ.
 g|Er hat Angst vor ___ (der) Hund.|dem|Angst haben vor + Dativ.
-o|Chúng tôi nói về bộ phim.|Wir sprechen über den Film.|sprechen über + Akkusativ.
+o|Chúng tôi nói về bộ phim.|Wir sprechen über den Film. = Über den Film sprechen wir.|sprechen über + Akkusativ.
 f|Ich warte für dich.|Ich warte auf dich.|warten auf, không phải für.
 f|Ich denke von meiner Mutter.|Ich denke an meine Mutter.|denken an + Akkusativ.`}],
 l:{t:"Anruf beim Kundenservice",d:`M: Technik-Welt, Kundenservice, mein Name ist Brandt. Was kann ich für Sie tun?|Technik-Welt, chăm sóc khách hàng, tôi là Brandt. Tôi giúp gì được ạ?

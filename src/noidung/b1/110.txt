@@ -72,7 +72,7 @@ c|Ich wünsche dir alles ___!|Gute;Gutes;Guten|Sau alles đuôi e: alles Gute.|C
 g|Ich habe etwas ___ gehört. (interessant)|Interessantes|etwas + tính từ viết hoa + es.|Tôi đã nghe một điều thú vị.
 g|Eine ___ von mir wohnt in Bonn. (bekannt)|Bekannte|eine + nữ: Bekannte.|Một người quen nữ của tôi sống ở Bonn.
 o|Có gì mới không?|Gibt es etwas Neues?|Neues viết hoa, đuôi es.
-o|Một người quen nam đã giúp tôi.|Ein Bekannter hat mir geholfen.|ein + nam: Bekannter.
+o|Một người quen nam đã giúp tôi.|Ein Bekannter hat mir geholfen. = Mir hat ein Bekannter geholfen. = Geholfen hat mir ein Bekannter.|ein + nam: Bekannter.
 f|Ein Deutsche hat angerufen.|Ein Deutscher hat angerufen.|ein + nam: đuôi er.|Một người Đức nam đã gọi.
 f|Es gibt nichts besonderes.|Es gibt nichts Besonderes.|Sau nichts tính từ thành danh từ nên viết hoa.|Không có gì đặc biệt.
 @l Führung durch das Stadtmuseum

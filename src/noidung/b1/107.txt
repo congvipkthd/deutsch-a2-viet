@@ -70,8 +70,8 @@ c|Warte hier, ___ ich zurückkomme.|bis;seitdem;bevor|bis: cho đến khi.|Đợ
 c|___ ich ein Kind war, fuhren wir immer ans Meer.|Als;Wenn;Während|Một giai đoạn trong quá khứ: als.|Khi tôi còn nhỏ, chúng tôi luôn đi biển.
 g|___ sie in Berlin wohnt, geht sie oft ins Museum. (từ khi)|Seitdem;Seit|seitdem hoặc seit: từ khi.|Từ khi sống ở Berlin cô ấy hay đi bảo tàng.
 g|___ er fuhr, schlief ich. (trong khi)|Während|während: hai việc cùng lúc.|Trong khi anh ấy lái xe thì tôi ngủ.
-o|Gọi cho tôi ngay khi bạn hạ cánh!|Ruf mich an, sobald du gelandet bist!|bist đứng cuối câu phụ.
-o|Trước khi đi ngủ, tôi đọc một cuốn sách.|Bevor ich schlafen gehe, lese ich ein Buch.|Câu phụ đứng trước nên động từ chính đứng ngay sau dấu phẩy.
+o|Gọi cho tôi ngay khi bạn hạ cánh!|Ruf mich an, sobald du gelandet bist! = Sobald du gelandet bist, ruf mich an!|bist đứng cuối câu phụ.
+o|Trước khi đi ngủ, tôi đọc một cuốn sách.|Bevor ich schlafen gehe, lese ich ein Buch. = Ich lese ein Buch, bevor ich schlafen gehe.|Câu phụ đứng trước nên động từ chính đứng ngay sau dấu phẩy.
 f|Während ich wartete, ich trank einen Kaffee.|Während ich wartete, trank ich einen Kaffee.|Sau câu phụ, động từ đứng trước chủ ngữ.|Trong khi đợi tôi uống cà phê.
 f|Bevor wir fahren los, essen wir etwas.|Bevor wir losfahren, essen wir etwas.|Trong câu phụ động từ tách viết liền ở cuối.|Trước khi lên đường chúng ta ăn gì đó.
 @l Pech auf der Reise

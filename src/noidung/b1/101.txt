@@ -54,7 +54,7 @@ c|Nachdem er geheiratet hatte, ___ er nach Köln.|zog;ist gezogen worden;zieht|C
 g|Wir ___ uns schon vorher kennengelernt. (haben)|hatten|wir + Plusquamperfekt: hatten.|Trước đó chúng tôi đã quen nhau rồi.
 g|Nachdem ich aufgestanden ___, rief ich dich an. (sein)|war|aufstehen đi với sein: war.|Sau khi thức dậy, tôi gọi cho bạn.
 g|Nachdem sie das Studium ___ hatte, bekam sie ein Kind. (beenden)|beendet|Partizip II của beenden là beendet, không có ge-.|Sau khi học xong đại học, cô ấy sinh con.
-o|Sau khi ăn xong chúng tôi đi dạo.|Nachdem wir gegessen hatten, gingen wir spazieren.|Động từ hatten đứng cuối câu phụ, gingen đứng ngay sau dấu phẩy.
+o|Sau khi ăn xong chúng tôi đi dạo.|Nachdem wir gegessen hatten, gingen wir spazieren. = Wir gingen spazieren, nachdem wir gegessen hatten.|Động từ hatten đứng cuối câu phụ, gingen đứng ngay sau dấu phẩy.
 f|Nachdem ich habe gegessen, ging ich ins Bett.|Nachdem ich gegessen hatte, ging ich ins Bett.|Câu phụ dùng Plusquamperfekt và động từ chia đứng cuối.|Sau khi ăn xong tôi đi ngủ.
 f|Der Film hatte schon angefangen, als wir kamen an.|Der Film hatte schon angefangen, als wir ankamen.|Trong câu phụ, động từ tách nhập lại: ankamen.|Phim đã bắt đầu rồi khi chúng tôi đến.
 @g Genitiv: sở hữu

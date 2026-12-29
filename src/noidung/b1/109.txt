@@ -52,7 +52,7 @@ c|Während ___ Ferien arbeite ich im Zoo.|der;des;die|die Ferien số nhiều, G
 g|Statt ___ Autos nehmen wir den Bus. (das)|des|das Auto, Genitiv: des Autos.|Thay vì ô tô chúng tôi đi xe buýt.
 g|Wegen ___ Hitze ist die Schule geschlossen. (die)|der|die Hitze, Genitiv: der.|Vì nóng nên trường đóng cửa.
 g|Trotz des ___ kamen alle. (der Regen)|Regens|Danh từ giống đực ở Genitiv thêm s: Regens.|Mặc dù mưa mọi người vẫn đến.
-o|Mặc dù lạnh cô ấy vẫn đi xe đạp.|Trotz der Kälte fährt sie Rad.|trotz + Genitiv, động từ vị trí 2.
+o|Mặc dù lạnh cô ấy vẫn đi xe đạp.|Trotz der Kälte fährt sie Rad. = Sie fährt trotz der Kälte Rad.|trotz + Genitiv, động từ vị trí 2.
 f|Wegen der Regen bleiben wir zu Hause.|Wegen des Regens bleiben wir zu Hause.|der Regen ở Genitiv: des Regens.|Vì mưa chúng tôi ở nhà.
 f|Trotz es regnet, fahren wir Rad.|Obwohl es regnet, fahren wir Rad. = Trotz des Regens fahren wir Rad. = Trotz Regen fahren wir Rad.|trotz là giới từ, đi với danh từ. Trước cả câu phải dùng obwohl.|Mặc dù trời mưa chúng tôi vẫn đi xe đạp.
 @g ohne … zu, statt … zu, um … zu
@@ -69,8 +69,8 @@ c|Wir trennen den Müll, ___ die Umwelt zu schützen.|um;ohne;statt|um … zu: m
 c|___ alles wegzuwerfen, repariert er es.|Statt;Um;Ohne dass|statt … zu: thay vì.|Thay vì vứt hết anh ấy sửa lại.
 g|Er duscht kurz, um Wasser ___ sparen.|zu|um … zu + Infinitiv.|Anh ấy tắm nhanh để tiết kiệm nước.
 g|Sie ging weg, ohne die Heizung ___. (ausmachen)|auszumachen|Động từ tách: zu ở giữa.|Cô ấy đi mà không tắt lò sưởi.
-o|Anh ấy đi mà không tắt đèn.|Er ging, ohne das Licht auszumachen.|auszumachen đứng cuối.
-o|Tôi đi xe đạp để bảo vệ môi trường.|Ich fahre Rad, um die Umwelt zu schützen.|um … zu với cùng chủ ngữ ich.
+o|Anh ấy đi mà không tắt đèn.|Er ging, ohne das Licht auszumachen. = Ohne das Licht auszumachen, ging er.|auszumachen đứng cuối.
+o|Tôi đi xe đạp để bảo vệ môi trường.|Ich fahre Rad, um die Umwelt zu schützen. = Um die Umwelt zu schützen, fahre ich Rad.|um … zu với cùng chủ ngữ ich.
 f|Ich fahre Bus, für die Umwelt zu schützen.|Ich fahre Bus, um die Umwelt zu schützen.|Mục đích với động từ dùng um … zu, không dùng für.|Tôi đi xe buýt để bảo vệ môi trường.
 f|Er geht, ohne zu sagen etwas.|Er geht, ohne etwas zu sagen.|zu + Infinitiv đứng cuối.|Anh ấy đi mà không nói gì.
 @l Eine autofreie Innenstadt?

@@ -30,6 +30,7 @@ NODE_PATH=$(npm root -g) node test/manHinh.js      # mọi màn hình trên 11 c
 node test/suaLoi.js                                # độ chính xác của bộ sửa lỗi
 NODE_PATH=$(npm root -g) node test/chayThu.js      # chạy thử toàn app, cần Playwright và Chrome
 NODE_PATH=$(npm root -g) node test/capDo.js B1     # (hoặc B2) mọi bài và đề thi của một trình độ
+NODE_PATH=$(npm root -g) node test/troChoi.js      # 5 trò chơi và 185 màn trên bản đồ
 ```
 
 `src/amthanh/jobs.js` và `gen.py` chỉ cần khi đổi câu tiếng Đức có giọng đọc. Chúng dùng `sherpa-onnx<2`, `ffmpeg` và các giọng Piper đặt trong `~/tts/dl`.

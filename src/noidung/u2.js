@@ -57,7 +57,7 @@ c|Ich habe meine Tasche ___.|vergessen;gevergessen;vergesst|ver- không có ge: 
 g|Wann bist du heute ___ (aufstehen)?|aufgestanden|auf + ge + standen.
 g|Oma hat uns eine Geschichte ___ (erzählen).|erzählt|er- không thêm ge.
 g|Der Kurs hat um neun ___ (anfangen).|angefangen|an + ge + fangen.
-o|Tôi đã làm mất chìa khóa của tôi.|Ich habe meinen Schlüssel verloren.|verlieren – verloren.
+o|Tôi đã làm mất chìa khóa của tôi.|Ich habe meinen Schlüssel verloren. = Meinen Schlüssel habe ich verloren.|verlieren – verloren.
 f|Ich habe um sieben Uhr aufgestanden.|Ich bin um sieben Uhr aufgestanden.|aufstehen là đổi trạng thái: dùng sein.
 f|Wir haben unsere Oma gebesucht.|Wir haben unsere Oma besucht.|be- không có ge.`},
 {t:"Präteritum: war, hatte, konnte, musste …",x:`Với **sein, haben** và **động từ khuyết thiếu**, người Đức thường dùng Präteritum thay cho Perfekt, kể cả khi nói.
@@ -76,7 +76,7 @@ c|Als Kind ___ er nicht allein ins Kino gehen.|durfte;dürfte;darf|dürfen quá 
 g|Ich ___ (müssen) gestern lange arbeiten.|musste|müssen – musste.
 g|___ (sein) du am Wochenende zu Hause?|Warst|du warst.
 g|Meine Eltern ___ (wollen) nicht umziehen.|wollten|sie wollten.
-o|Hồi nhỏ tôi không biết bơi.|Als Kind konnte ich nicht schwimmen.|konnte ở vị trí 2, nguyên mẫu cuối câu.
+o|Hồi nhỏ tôi không biết bơi.|Als Kind konnte ich nicht schwimmen. = Ich konnte als Kind nicht schwimmen.|konnte ở vị trí 2, nguyên mẫu cuối câu.
 f|Gestern ich war müde.|Gestern war ich müde. = Ich war gestern müde.|Động từ ở vị trí 2.
 f|Er musst gestern arbeiten.|Er musste gestern arbeiten.|Präteritum của er: musste.`}],
 l:{t:"Zu spät zur Arbeit",d:`F: Guten Morgen, Herr Pham. Es ist schon halb zehn!|Chào anh Phạm. Đã chín rưỡi rồi đấy!

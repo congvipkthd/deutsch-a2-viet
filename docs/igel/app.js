@@ -50,6 +50,7 @@ function home(){const lv=lvNow(),u=nowUnit(),st=nextStep(u),L=unitsOf(lv),np=L.f
  <div class="in up"><div class="offl home"></div>
  <a class="card goal" href="#td"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="33"/><circle cx="40" cy="40" r="33" pathLength="100" stroke-dasharray="${Math.min(100,100*m/g)} 100"/></svg><span class="gn"><b>${m}</b>/${g} phút</span><dl><div><dt>Bài đã đạt</dt><dd>${np}/${L.length}</dd></div><div><dt>Từ đã học</dt><dd>${nWords()}</dd></div><div><dt>Cần ôn</dt><dd>${n+e}</dd></div></dl></a>
  <div class="quick">${quick.map(([h,t,i,c,b])=>`<a href="${h}" class="q-${c}"><span>${ic(P[i])}${b?`<em>${b>99?'99+':b}</em>`:''}</span>${t}</a>`).join('')}</div>
+ <a class="card play" href="#choi">${igo('wave')}<span><strong>Chơi 3 phút để nhớ lâu</strong><span class="vi">${e>=5?`Cáo đang giữ ${e} câu bạn từng sai`:'5 trò ngắn với từ và câu bạn đang học'}</span></span>${ic(P.next)}</a>
  <div class="h2"><h2>Lịch hôm nay</h2><a href="#lich">Xem lịch</a></div><div class="card" id="plan">${planHtml(day())}</div>
  <h2>Từ trong ngày</h2><div class="card wod"><div class="word"><p class="de ${artCls(w.de)}" lang="de">${esc(bare(w.de))}</p><span class="two">${markBtn(w.id)}${sayBtn(bare(w.de))}</span><p class="vi" style="margin:0">${esc(w.vi)}</p><div class="ex"><p class="de" lang="de">${esc(w.ex)}</p><p class="vi" style="margin:0">${esc(w.ev)}</p></div>${sayBtn(w.ex)}</div></div>
  <h2>Trình độ</h2><div class="cities">${Object.keys(LV).map(l=>{const a=unitsOf(l),k=a.reduce((x,y)=>x+y.w.length,0);return`<button type="button" class="ct ct-${l}" data-lv="${l}" ${a.length?'':'disabled'}>${city(l)}<b>${l}</b><span>${LV[l]}</span><small>${a.length?`${a.length} bài, ${k} từ`:'Đang soạn'}</small></button>`}).join('')}</div>
@@ -58,7 +59,7 @@ function home(){const lv=lvNow(),u=nowUnit(),st=nextStep(u),L=unitsOf(lv),np=L.f
  $$('[data-th]').forEach(b=>b.onclick=()=>{conf('theme',b.dataset.th);theme();$$('[data-th]').forEach(x=>{x.classList.toggle('sel',x===b);x.setAttribute('aria-pressed',x===b)})})}
 
 /* ===== Lịch học ===== */
-const KD={w:['Từ vựng','book',u=>'bai-'+u.id+'-w'],g:['Ngữ pháp','gram',u=>'bai-'+u.id+'-g0'],l:['Luyện nghe','ear',u=>'bai-'+u.id+'-l'],r:['Luyện đọc','text',u=>'bai-'+u.id+'-r'],s:['Luyện nói','mic',u=>'bai-'+u.id+'-s'],wr:['Luyện viết','pen',u=>'bai-'+u.id+'-wr'],on:['Ôn tập','redo',()=>'on'],thi:['Thi thử','cap',()=>'thi']};
+const KD={w:['Từ vựng','book',u=>'bai-'+u.id+'-w'],g:['Ngữ pháp','gram',u=>'bai-'+u.id+'-g0'],l:['Luyện nghe','ear',u=>'bai-'+u.id+'-l'],r:['Luyện đọc','text',u=>'bai-'+u.id+'-r'],s:['Luyện nói','mic',u=>'bai-'+u.id+'-s'],wr:['Luyện viết','pen',u=>'bai-'+u.id+'-wr'],on:['Ôn tập','redo',()=>'on'],choi:['Trò chơi','game',()=>'choi'],thi:['Thi thử','cap',()=>'thi']};
 const tasks=d=>Object.entries(S.p).filter(([,t])=>t.d===d&&!t.del&&KD[t.k]).sort((a,b)=>a[1].tm<b[1].tm?-1:1);
 const addTask=(d,k,tm,min,i=0)=>{S.p[Date.now().toString(36)+i+Math.random().toString(36).slice(2,5)]={d,k,tm,min,ok:0,t:Date.now()}};
 const planHtml=(d,edit)=>{const T=tasks(d),u=nowUnit();return T.length?T.map(([id,t])=>`<div class="tk ${t.ok?'ok':''}"><time>${esc(t.tm)}</time><a href="#${KD[t.k][2](u)}">${ic(P[KD[t.k][1]])}<span>${KD[t.k][0]}<small>${+t.min} phút</small></span></a>${edit?`<button type="button" class="ib" data-del="${id}" aria-label="Xóa ${KD[t.k][0]}">${ic(P.bin)}</button>`:''}<button type="button" class="ck" data-ok="${id}" aria-pressed="${!!t.ok}" aria-label="Đánh dấu xong ${KD[t.k][0]}">${ic(P.ok)}</button></div>`).join(''):`<p style="margin:4px 0 10px">Chưa có việc nào. Để app xếp sẵn 4 việc, tổng cộng ${goal()} phút.</p><button type="button" class="btn o" data-sug>Xếp lịch giúp tôi</button>`};
@@ -360,7 +361,7 @@ function render(keep){if(!C)return;clearInterval(clk);const y=M.scrollTop;snd.bu
  const h=location.hash.slice(1)||'hoc',p=h.split('-');let tab=p[0];
  if(p[0]==='bai'&&U(+p[1])){tab='lt';const u=U(+p[1]);conf('lv')!==u.lv&&conf('lv',u.lv);({x0:()=>grammar(u,0,1),x1:()=>grammar(u,1,1),w:()=>vocab(u),g0:()=>grammar(u,0),g1:()=>grammar(u,1),l:()=>listen(u),r:()=>read(u),s:()=>speak(u),wr:()=>write(u),t:()=>utest(u)}[p[2]]||(()=>unit(u)))()}
  else if(p[0]==='thi'){const x=C.exams.find(x=>x.id==p[1]);x?(SECS.A2[p[2]]?examRev(x,p[2]):examHome(x)):exams()}
- else{const f={on:review,sua:fixer,td:progress,lt:roadmap,tv:vocabHub,gt:speakHub,nghe:listenHub,doc:readHub,np:gramHub,so:notebook,lich:planner}[p[0]];if(!['lt','tv','gt'].includes(p[0]))tab=p[0]==='so'?'tv':'hoc';(f||home)()}
+ else{const f={on:review,sua:fixer,td:progress,lt:roadmap,tv:vocabHub,gt:speakHub,nghe:listenHub,doc:readHub,np:gramHub,so:notebook,lich:planner,choi:()=>games(p[1]),bando:()=>advMap(p[1],p[2])}[p[0]];if(!['lt','tv','gt'].includes(p[0]))tab=p[0]==='so'?'tv':'hoc';(f||home)()}
  nav(tab);M.scrollTop=keep===true?y:0}
 window.render=render;addEventListener('hashchange',()=>render());
 document.addEventListener('click',e=>{const s=e.target.closest('[data-same]');if(s&&s.getAttribute('href')===location.hash){e.preventDefault();render()}

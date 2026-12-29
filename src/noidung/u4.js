@@ -58,7 +58,7 @@ c|Wir essen in einem ___ Restaurant.|kleinen;kleines;kleinem|Dativ luôn đuôi 
 g|Sie nimmt eine ___ (heiß) Suppe.|heiße|die Suppe: eine heiße Suppe.
 g|Ich möchte einen ___ (grün) Tee.|grünen|der Tee, Akkusativ: einen grünen Tee.
 g|Er kauft ___ (frisch) Eier.|frische|Số nhiều không mạo từ: frische Eier.
-o|Tôi muốn một ly cà phê lớn.|Ich möchte einen großen Kaffee.|der Kaffee, Akkusativ: einen großen.
+o|Tôi muốn một ly cà phê lớn.|Ich möchte einen großen Kaffee. = Einen großen Kaffee möchte ich.|der Kaffee, Akkusativ: einen großen.
 f|Das ist ein gut Restaurant.|Das ist ein gutes Restaurant.|das Restaurant: ein gutes Restaurant.
 f|Ich habe keine frischer Tomaten.|Ich habe keine frischen Tomaten.|Sau keine (số nhiều) đuôi là -en.`},
 {t:"Lượng, sở thích: gern, lieber, am liebsten; jemandem schmecken",x:`Nói lượng, tiếng Đức **không dùng von**: ein Kilo Kartoffeln, eine Flasche Wasser, ein Stück Käse.
@@ -76,7 +76,7 @@ c|Schmeckt ___ der Fisch, Herr Müller?|Ihnen;Sie;Ihr|schmecken + Dativ, lịch 
 c|Ich hätte gern ein Kilo ___.|Tomaten;von Tomaten;der Tomaten|Lượng + danh từ, không cần von.
 g|Der Kuchen schmeckt ___ (wir) sehr gut.|uns|Dativ của wir là uns.
 g|Von allen Speisen esse ich ___ ___ Pizza. (gern, bậc nhất)|am liebsten|gern – lieber – am liebsten.
-o|Tôi thích uống cà phê hơn trà.|Ich trinke lieber Kaffee als Tee.|lieber … als.
+o|Tôi thích uống cà phê hơn trà.|Ich trinke lieber Kaffee als Tee. = Kaffee trinke ich lieber als Tee. = Lieber trinke ich Kaffee als Tee.|lieber … als.
 f|Die Suppe schmeckt mich gut.|Die Suppe schmeckt mir gut.|schmecken đi với Dativ: mir.
 f|Ich möchte eine Flasche von Wasser.|Ich möchte eine Flasche Wasser.|Lượng không dùng von.`}],
 l:{t:"Im Restaurant",d:`M: Guten Abend, haben Sie reserviert?|Chào quý khách, quý khách đã đặt bàn chưa?

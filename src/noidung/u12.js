@@ -75,7 +75,7 @@ c|Morgen ___ es sonnig sein.|wird;werden;will|es wird.
 g|Ich gehe zum Amt, um meinen Pass ___ verlängern.|zu|um … zu + nguyên mẫu.
 g|Wir ___ (werden) dich bald besuchen.|werden|wir werden.
 g|Im Herbst ___ (werden) es kühler.|wird|es wird kühler: trời mát hơn.
-o|Tôi học tiếng Đức để làm việc ở Đức.|Ich lerne Deutsch, um in Deutschland zu arbeiten.|um … zu arbeiten.
+o|Tôi học tiếng Đức để làm việc ở Đức.|Ich lerne Deutsch, um in Deutschland zu arbeiten. = Um in Deutschland zu arbeiten, lerne ich Deutsch.|um … zu arbeiten.
 f|Ich fahre nach Bonn für meine Tante besuchen.|Ich fahre nach Bonn, um meine Tante zu besuchen.|Để làm gì: um … zu, không dùng für + động từ.
 f|Er wird morgen kommt.|Er wird morgen kommen.|werden + nguyên mẫu.`}],
 l:{t:"Im Bürgeramt",d:`F: Nummer 47, bitte. Guten Morgen! Was kann ich für Sie tun?|Mời số 47. Chào anh! Tôi giúp gì được ạ?

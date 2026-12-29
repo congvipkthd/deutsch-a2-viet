@@ -60,7 +60,7 @@ c|Das Bild hängt an ___ Wand.|der;die;dem|Wo? + Dativ, die Wand: der.
 g|Ich stelle den Stuhl neben ___ Schrank. (der)|den|Wohin? + Akkusativ: den Schrank.
 g|Die Lampe steht auf ___ Regal. (das)|dem|Wo? + Dativ: dem Regal.
 g|Zwischen ___ Fenstern steht ein Sofa. (die, Pl.)|den|Dativ số nhiều: den Fenstern.
-o|Bức tranh treo trên tường.|Das Bild hängt an der Wand.|Wo? + Dativ.
+o|Bức tranh treo trên tường.|Das Bild hängt an der Wand. = An der Wand hängt das Bild.|Wo? + Dativ.
 f|Ich gehe in der Küche.|Ich gehe in die Küche.|Đi vào bếp là Wohin?, nên dùng Akkusativ: die Küche.
 f|Das Auto steht vor das Haus.|Das Auto steht vor dem Haus.|stehen là đứng yên, Wo? + Dativ: dem Haus.`},
 {t:"stehen/stellen, liegen/legen, hängen",x:`Mỗi cặp có một động từ chỉ **vị trí** và một động từ chỉ **hành động đặt**.
@@ -77,8 +77,8 @@ c|Das Handy ___ auf dem Tisch.|liegt;legt;stellt|Vị trí của vật nằm: li
 c|Sie ___ das Baby ins Bett.|legt;liegt;steht|Hành động đặt nằm: legt.
 g|Die Bücher ___ (stehen/stellen) im Regal.|stehen|Vị trí, Wo?: stehen.
 g|Er hat den Teppich vor das Sofa ___ (legen).|gelegt|legen – gelegt.
-o|Tôi đặt cái đèn lên bàn.|Ich stelle die Lampe auf den Tisch.|stellen + Akkusativ.
-o|Cái chai ở trong tủ lạnh.|Die Flasche steht im Kühlschrank.|stehen + Dativ.
+o|Tôi đặt cái đèn lên bàn.|Ich stelle die Lampe auf den Tisch. = Die Lampe stelle ich auf den Tisch. = Auf den Tisch stelle ich die Lampe.|stellen + Akkusativ.
+o|Cái chai ở trong tủ lạnh.|Die Flasche steht im Kühlschrank. = Im Kühlschrank steht die Flasche.|stehen + Dativ.
 f|Ich lege auf dem Sofa.|Ich liege auf dem Sofa.|Tôi đang nằm là liegen. legen cần có một vật để đặt.
 f|Ich stehe die Vase auf den Tisch.|Ich stelle die Vase auf den Tisch.|Hành động đặt vật: stellen.`}],
 l:{t:"Eine Wohnung besichtigen",d:`F: Berger, guten Tag.|Berger xin nghe.

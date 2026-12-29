@@ -45,8 +45,8 @@ c|Er hätte weniger arbeiten ___.|sollen;gesollt;sollte|Hai động từ nguyên
 c|Beinahe ___ ich im Zug eingeschlafen.|wäre;hätte;würde|einschlafen đi với sein.|Suýt nữa tôi ngủ quên trên tàu.
 g|Wir ___ früher losfahren müssen. (đáng lẽ phải)|hätten|hätten + Infinitiv + müssen.|Đáng lẽ chúng ta phải đi sớm hơn.
 g|Ohne dich ___ ich hingefallen. (hinfallen)|wäre|hinfallen đi với sein.|Không có bạn thì tôi đã ngã.
-o|Đáng lẽ bạn nên đi bác sĩ sớm hơn.|Du hättest früher zum Arzt gehen sollen.|gehen sollen đứng cuối câu.
-o|Không có cô ấy giúp thì tôi đã không làm được.|Ohne ihre Hilfe hätte ich es nicht geschafft.|hätte ở vị trí 2, geschafft cuối câu.
+o|Đáng lẽ bạn nên đi bác sĩ sớm hơn.|Du hättest früher zum Arzt gehen sollen. = Zum Arzt hättest du früher gehen sollen. = Früher hättest du zum Arzt gehen sollen.|gehen sollen đứng cuối câu.
+o|Không có cô ấy giúp thì tôi đã không làm được.|Ohne ihre Hilfe hätte ich es nicht geschafft. = Ich hätte es ohne ihre Hilfe nicht geschafft. = Ich hätte es nicht ohne ihre Hilfe geschafft.|hätte ở vị trí 2, geschafft cuối câu.
 f|Du hättest das sagen gesollt.|Du hättest das sagen sollen.|Sau một Infinitiv dùng sollen, không dùng gesollt.|Đáng lẽ bạn nên nói điều đó.
 f|Ich hätte gern mitgekommen.|Ich wäre gern mitgekommen.|mitkommen đi với sein: wäre.|Giá mà tôi được đi cùng.
 @g Phỏng đoán: müssen, dürfte, könnte, kann nicht
@@ -64,7 +64,7 @@ c|Das ___ nicht wahr sein! Ich habe sie gerade gesehen.|kann;muss;will|Loại tr
 c|Das Medikament ___ in etwa einer Stunde wirken. (rất có thể)|dürfte;will;mag nicht|Khả năng cao: dürfte.|Thuốc có lẽ sẽ có tác dụng sau khoảng một giờ.
 g|Sie muss den Termin vergessen ___.|haben|vergessen đi với haben.|Hẳn là cô ấy đã quên lịch hẹn.
 g|Es ___ sein, dass er schläft. (có thể)|kann;könnte;mag|kann hoặc könnte: có thể.|Có thể là anh ấy đang ngủ.
-o|Tàu có lẽ sắp đến.|Der Zug dürfte bald ankommen.|dürfte ở vị trí 2, ankommen cuối câu.
+o|Tàu có lẽ sắp đến.|Der Zug dürfte bald ankommen. = Bald dürfte der Zug ankommen.|dürfte ở vị trí 2, ankommen cuối câu.
 o|Đèn sáng, hẳn là cô ấy ở nhà.|Das Licht brennt, sie muss zu Hause sein.|sein đứng cuối câu.
 f|Er muss schon gegangen haben.|Er muss schon gegangen sein.|gehen đi với sein.|Hẳn là anh ấy đã đi rồi.
 f|Das muss nicht stimmen, es ist unmöglich.|Das kann nicht stimmen, es ist unmöglich.|Loại trừ dùng kann nicht; muss nicht nghĩa là không nhất thiết.|Điều đó không thể đúng, không thể nào.

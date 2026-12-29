@@ -51,7 +51,7 @@ c|Ich habe die Fenster putzen ___.|lassen;gelassen;lasse|Perfekt với một đ�
 g|Meine Eltern ___ mich allein reisen. (lassen)|lassen|sie (họ) lassen: cho phép.|Bố mẹ cho phép tôi đi du lịch một mình.
 g|___ du dein Fahrrad hier stehen? (lassen)|Lässt|du lässt.|Bạn để xe đạp ở đây à?
 g|Ich muss das Dach reparieren ___. (lassen)|lassen|Sau muss là Infinitiv: lassen ở cuối câu.|Tôi phải thuê người sửa mái nhà.
-o|Tôi cho người sửa lò sưởi.|Ich lasse die Heizung reparieren.|reparieren đứng cuối, không có zu.
+o|Tôi cho người sửa lò sưởi.|Ich lasse die Heizung reparieren. = Die Heizung lasse ich reparieren.|reparieren đứng cuối, không có zu.
 f|Ich lasse mein Auto zu reparieren.|Ich lasse mein Auto reparieren.|Sau lassen không dùng zu.|Tôi đưa xe đi sửa.
 f|Sie lasst die Kinder fernsehen.|Sie lässt die Kinder fernsehen.|sie (cô ấy) lässt, có ä.|Cô ấy cho bọn trẻ xem ti vi.
 @g Infinitiv với zu

@@ -67,7 +67,7 @@ c|Die Firma soll 200 Leute ___ haben.|entlassen;entließ;zu entlassen|Quá khứ
 g|Die Diebe ___ nach Spanien geflohen sein. (nghe nói)|sollen|Số nhiều: sollen.|Nghe nói bọn trộm đã trốn sang Tây Ban Nha.
 g|Sie soll nach Kanada gezogen ___.|sein|ziehen (chuyển đến) đi với sein.|Nghe nói cô ấy đã chuyển sang Canada.
 o|Nghe nói ca sĩ bị bệnh nặng.|Der Sänger soll schwer krank sein.|soll ở vị trí 2, sein cuối câu.
-o|Cô ấy nói là mình không biết gì về việc đó.|Sie will davon nichts gewusst haben.|gewusst haben đứng cuối câu.
+o|Cô ấy nói là mình không biết gì về việc đó.|Sie will davon nichts gewusst haben. = Davon will sie nichts gewusst haben. = Sie will nichts davon gewusst haben.|gewusst haben đứng cuối câu.
 f|Er soll gestern angekommen haben.|Er soll gestern angekommen sein.|ankommen đi với sein.|Nghe nói hôm qua anh ấy đã đến.
 f|Der Zeuge will nichts sehen haben.|Der Zeuge will nichts gesehen haben.|Chuyện đã qua cần Partizip II: gesehen.|Nhân chứng nói là không thấy gì.
 @l Interview: Auf der Jagd nach Falschmeldungen

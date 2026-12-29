@@ -49,7 +49,7 @@ c|Wenn ich du ___, würde ich zum Arzt gehen.|wäre;bin;würde|Điều không c�
 g|Ihr ___ euch mehr bewegen. (sollen)|solltet|ihr solltet.|Các bạn nên vận động nhiều hơn.
 g|Sie ___ einen Yogakurs machen. (können, Sie)|könnten|Gợi ý lịch sự: Sie könnten.|Ông có thể học một khóa yoga.
 g|An seiner Stelle würde ich auf Zucker ___. (verzichten)|verzichten|Infinitiv ở cuối câu.|Nếu là anh ấy, tôi sẽ kiêng đường.
-o|Nếu là bạn, tôi sẽ đi bác sĩ.|An deiner Stelle würde ich zum Arzt gehen.|Sau An deiner Stelle là würde rồi đến ich.
+o|Nếu là bạn, tôi sẽ đi bác sĩ.|An deiner Stelle würde ich zum Arzt gehen. = Ich würde an deiner Stelle zum Arzt gehen.|Sau An deiner Stelle là würde rồi đến ich.
 f|An deiner Stelle ich würde mehr schlafen.|An deiner Stelle würde ich mehr schlafen. = Ich würde an deiner Stelle mehr schlafen.|Động từ đứng vị trí 2, trước ich.|Nếu là bạn, tôi sẽ ngủ nhiều hơn.
 f|Du solltest zum Arzt zu gehen.|Du solltest zum Arzt gehen.|Sau sollte không có zu.|Bạn nên đi bác sĩ.
 @g Động từ phản thân với Dativ
@@ -71,7 +71,7 @@ c|Was wünschst du ___ zum Geburtstag?|dir;dich;sich|sich etwas wünschen + Dati
 g|Ich habe ___ das Bein gebrochen.|mir|das Bein là Akkusativ, vậy phản thân là Dativ: mir.|Tôi bị gãy chân.
 g|Kannst du ___ das vorstellen?|dir|sich etwas vorstellen + Dativ: dir.|Bạn có tưởng tượng được điều đó không?
 o|Đừng lo!|Mach dir keine Sorgen!|sich Sorgen machen, phản thân Dativ: dir.
-o|Tôi không nhớ được tên đó.|Ich kann mir den Namen nicht merken.|sich etwas merken + Dativ: mir.
+o|Tôi không nhớ được tên đó.|Ich kann mir den Namen nicht merken. = Den Namen kann ich mir nicht merken.|sich etwas merken + Dativ: mir.
 f|Ich putze mich die Zähne.|Ich putze mir die Zähne.|Đã có die Zähne nên phải dùng mir.|Tôi đánh răng.
 f|Er hat ihm den Arm gebrochen und liegt im Krankenhaus.|Er hat sich den Arm gebrochen und liegt im Krankenhaus.|Phản thân ngôi thứ ba là sich. ihm nghĩa là gãy tay người khác.|Anh ấy bị gãy tay và nằm viện.
 @l Beim Hausarzt

@@ -59,7 +59,7 @@ c|Ich muss heute ___ Arzt.|zum;nach dem;in den|Đến gặp người: zu + dem =
 g|Kommst du mit ___ Meer? (an + das)|ans|an + das = ans.
 g|Um sechs gehe ich ___ Hause.|nach|Về nhà: nach Hause.
 g|Sie ist gerade ___ Friseur. (Wo?)|beim|bei + dem = beim.
-o|Tôi đi tàu đến Hamburg.|Ich fahre mit dem Zug nach Hamburg.|Thời gian – cách thức – nơi chốn.
+o|Tôi đi tàu đến Hamburg.|Ich fahre mit dem Zug nach Hamburg. = Mit dem Zug fahre ich nach Hamburg. = Nach Hamburg fahre ich mit dem Zug. = Ich fahre nach Hamburg mit dem Zug.|Thời gian – cách thức – nơi chốn.
 f|Ich gehe zu Hause.|Ich gehe nach Hause.|Đi về nhà: nach Hause. zu Hause là đang ở nhà.
 f|Wir fahren nach die Türkei.|Wir fahren in die Türkei.|Nước có mạo từ dùng in + Akkusativ.`},
 {t:"Chỉ đường và câu có wenn",x:`Chỉ đường: **durch** (xuyên qua), **über** (qua), **bis zu** (đến tận), **an … vorbei** (đi ngang), **entlang** (dọc theo), **gegenüber von** (đối diện).
@@ -74,8 +74,8 @@ c|Wir gehen ___ den Park.|durch;über;an|Xuyên qua công viên: durch + Akkusat
 c|Wenn es morgen ___, bleiben wir im Hotel.|regnet;regnen;es regnet|Động từ chia ở cuối câu wenn.
 g|Gehen Sie bis ___ Kreuzung. (zu + der)|zur|zu + der = zur.
 g|Gehen Sie am Rathaus ___ .|vorbei|an … vorbei: đi ngang qua.
-o|Nếu bạn có thời gian, chúng ta đi biển.|Wenn du Zeit hast, fahren wir ans Meer.|Sau câu phụ, động từ câu chính đứng trước chủ ngữ.
-o|Gọi cho tôi khi bạn đến nơi.|Ruf mich an, wenn du ankommst.|ankommst nhập lại ở cuối câu.
+o|Nếu bạn có thời gian, chúng ta đi biển.|Wenn du Zeit hast, fahren wir ans Meer. = Wir fahren ans Meer, wenn du Zeit hast.|Sau câu phụ, động từ câu chính đứng trước chủ ngữ.
+o|Gọi cho tôi khi bạn đến nơi.|Ruf mich an, wenn du ankommst. = Wenn du ankommst, ruf mich an.|ankommst nhập lại ở cuối câu.
 f|Wenn du kommst an, ruf mich an.|Wenn du ankommst, ruf mich an.|Trong câu phụ động từ tách nhập lại.
 f|Wenn ich habe Urlaub, reise ich.|Wenn ich Urlaub habe, reise ich.|Động từ ở cuối câu wenn.`}],
 l:{t:"Am Fahrkartenschalter",d:`F: Guten Tag. Ich möchte morgen nach Freiburg fahren.|Chào anh. Ngày mai tôi muốn đi Freiburg.

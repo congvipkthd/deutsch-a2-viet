@@ -51,7 +51,7 @@ c|___ Lernen höre ich keine Musik.|Beim;Seit;Nach|wenn ich lerne = beim Lernen.
 g|Trotz seiner ___ kam er zur Vorlesung. (krank, danh từ)|Krankheit|obwohl er krank war = trotz seiner Krankheit.|Mặc dù bị bệnh anh ấy vẫn đến nghe giảng.
 g|Nach ___ Ankunft rief sie sofort an. (sie, Dativ)|ihrer|nach + Dativ, die Ankunft: ihrer.|Sau khi đến nơi cô ấy gọi điện ngay.
 g|Zum ___ braucht man Geduld. (lernen)|Lernen|um zu lernen = zum Lernen, viết hoa.|Để học cần sự kiên nhẫn.
-o|Khi phân tích dữ liệu đã có lỗi.|Bei der Auswertung der Daten gab es Fehler.|bei + Dativ, sau đó Genitiv: der Daten.
+o|Khi phân tích dữ liệu đã có lỗi.|Bei der Auswertung der Daten gab es Fehler. = Es gab Fehler bei der Auswertung der Daten. = Es gab bei der Auswertung der Daten Fehler. = Fehler gab es bei der Auswertung der Daten.|bei + Dativ, sau đó Genitiv: der Daten.
 f|Nach dem Abschluss das Studium suchte er Arbeit.|Nach dem Abschluss des Studiums suchte er Arbeit.|Bổ nghĩa cho danh từ dùng Genitiv: des Studiums.|Sau khi tốt nghiệp đại học anh ấy tìm việc.
 f|Beim lernen brauche ich Ruhe.|Beim Lernen brauche ich Ruhe.|Động từ thành danh từ phải viết hoa.|Khi học tôi cần yên tĩnh.
 @g Giới từ của văn viết: aufgrund, infolge, mithilfe, anhand, hinsichtlich
@@ -71,8 +71,8 @@ c|___ einer App lerne ich neue Wörter.|Mithilfe;Infolge;Angesichts|Phương ti�
 c|Er erklärte den Begriff ___ einer Zeichnung.|anhand;infolge;aufgrund|Dựa vào vật minh họa: anhand.|Anh ấy giải thích khái niệm dựa vào một hình vẽ.
 g|Infolge ___ Streiks blieben viele zu Hause. (der)|des|infolge + Genitiv, der Streik: des.|Do đình công nhiều người ở nhà.
 g|Aufgrund ___ Krankheit bleibt die Bibliothek geschlossen. (giới từ, không dùng mạo từ)|von|Không có mạo từ: aufgrund von + Dativ.|Vì có người ốm nên thư viện đóng cửa.
-o|Dựa vào một ví dụ cô ấy giải thích quy tắc.|Anhand eines Beispiels erklärt sie die Regel.|anhand + Genitiv: eines Beispiels.
-o|Do được quan tâm nhiều nên có khóa thứ hai.|Aufgrund des großen Interesses gibt es einen zweiten Kurs.|aufgrund + Genitiv, động từ gibt ở vị trí 2.
+o|Dựa vào một ví dụ cô ấy giải thích quy tắc.|Anhand eines Beispiels erklärt sie die Regel. = Sie erklärt die Regel anhand eines Beispiels. = Sie erklärt anhand eines Beispiels die Regel. = Die Regel erklärt sie anhand eines Beispiels.|anhand + Genitiv: eines Beispiels.
+o|Do được quan tâm nhiều nên có khóa thứ hai.|Aufgrund des großen Interesses gibt es einen zweiten Kurs. = Es gibt aufgrund des großen Interesses einen zweiten Kurs. = Es gibt einen zweiten Kurs aufgrund des großen Interesses. = Einen zweiten Kurs gibt es aufgrund des großen Interesses.|aufgrund + Genitiv, động từ gibt ở vị trí 2.
 f|Aufgrund dem Regen sind wir geblieben.|Aufgrund des Regens sind wir geblieben. = Aufgrund von Regen sind wir geblieben.|aufgrund đi với Genitiv.|Do mưa chúng tôi đã ở lại.
 f|Mithilfe des Lehrerin fand sie die Lösung.|Mithilfe der Lehrerin fand sie die Lösung.|die Lehrerin ở Genitiv: der Lehrerin.|Nhờ cô giáo cô ấy tìm ra lời giải.
 @l Vortrag: Was beim Lernen wirklich hilft

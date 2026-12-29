@@ -51,7 +51,7 @@ c|Für Fragen steht Ihnen Herr Lang zur ___.|Verfügung;Frage;Rolle|zur Verfügu
 g|Viele übten Kritik ___ dem Film.|an|Kritik üben an + Dativ.|Nhiều người phê bình bộ phim.
 g|Bitte nehmen Sie Rücksicht ___ die anderen Besucher.|auf|Rücksicht nehmen auf + Akkusativ.|Xin để ý đến các khách khác.
 g|Ein Umzug kommt nicht in ___. (không thể được)|Frage|in Frage kommen.|Chuyển nhà là điều không thể.
-o|Ban giám khảo đã đưa ra quyết định.|Die Jury hat eine Entscheidung getroffen.|getroffen đứng cuối câu.
+o|Ban giám khảo đã đưa ra quyết định.|Die Jury hat eine Entscheidung getroffen. = Eine Entscheidung hat die Jury getroffen.|getroffen đứng cuối câu.
 f|Ich habe eine Entscheidung gemacht.|Ich habe eine Entscheidung getroffen.|Cụm cố định là eine Entscheidung treffen.|Tôi đã đưa ra quyết định.
 f|Das Wetter macht eine große Rolle.|Das Wetter spielt eine große Rolle.|Cụm cố định là eine Rolle spielen.|Thời tiết đóng vai trò lớn.
 @g Trật tự từ giữa câu (Mittelfeld)
@@ -68,8 +68,8 @@ c|Kannst du ___ erklären? (es, mir)|es mir;mir es;das mir es|Hai đại từ: A
 c|Er schenkt ___.|seiner Frau ein Buch;ein Buch seiner Frau es;es seiner|Hai danh từ: Dativ trước Akkusativ.|Anh ấy tặng vợ một cuốn sách.
 c|Wir gehen ___ ins Museum.|am Sonntag mit den Kindern;mit den Kindern am Sonntag oft;ins Kino am Sonntag|Thời gian trước cách thức.|Chủ nhật chúng tôi đi bảo tàng với bọn trẻ.
 g|Das Bild gefällt mir. Ich kaufe ___ meiner Schwester. (Bild, đại từ)|es|das Bild: es; đại từ đứng trước danh từ.|Tôi thích bức tranh. Tôi mua nó cho em gái.
-o|Hôm qua cô ấy đi tàu đến Bonn vì buổi hòa nhạc.|Sie fuhr gestern wegen des Konzerts mit dem Zug nach Bonn.|Thời gian, lý do, cách thức, nơi chốn.
-o|Tôi đã giải thích điều đó cho anh ấy rồi.|Ich habe es ihm schon erklärt.|es (Akkusativ) đứng trước ihm (Dativ).
+o|Hôm qua cô ấy đi tàu đến Bonn vì buổi hòa nhạc.|Sie fuhr gestern wegen des Konzerts mit dem Zug nach Bonn. = Gestern fuhr sie wegen des Konzerts mit dem Zug nach Bonn. = Wegen des Konzerts fuhr sie gestern mit dem Zug nach Bonn. = Sie fuhr wegen des Konzerts gestern mit dem Zug nach Bonn. = Sie fuhr gestern mit dem Zug wegen des Konzerts nach Bonn. = Mit dem Zug fuhr sie gestern wegen des Konzerts nach Bonn.|Thời gian, lý do, cách thức, nơi chốn.
+o|Tôi đã giải thích điều đó cho anh ấy rồi.|Ich habe es ihm schon erklärt. = Ihm habe ich es schon erklärt.|es (Akkusativ) đứng trước ihm (Dativ).
 f|Ich habe ihm es gegeben.|Ich habe es ihm gegeben.|Hai đại từ: Akkusativ trước Dativ.|Tôi đã đưa nó cho anh ấy.
 f|Wir fahren nach Berlin morgen.|Wir fahren morgen nach Berlin. = Morgen fahren wir nach Berlin.|Thời gian đứng trước nơi chốn.|Ngày mai chúng tôi đi Berlin.
 f|Ich nicht verstehe das Bild.|Ich verstehe das Bild nicht.|Động từ ở vị trí 2, nicht gần cuối câu.|Tôi không hiểu bức tranh.

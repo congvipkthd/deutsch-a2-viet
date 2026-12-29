@@ -69,7 +69,7 @@ c|Sie ist vor zwei Jahren ___.|umgezogen;umzogen;geumzogen|umziehen tách đư�
 c|Ich ___ morgen den Vertrag.|unterschreibe;schreibe unter;unter schreibe|unterschreiben không tách.|Ngày mai tôi ký hợp đồng.
 g|Er hat mich leider ___. (missverstehen)|missverstanden|miss không tách, không có ge.|Tiếc là anh ấy đã hiểu lầm tôi.
 g|Meine Tante ist nach Australien ___. (auswandern)|ausgewandert|auswandern tách được: aus + ge + wandert.|Cô tôi đã di cư sang Úc.
-o|Cô ấy đã dịch cuốn tiểu thuyết sang tiếng Việt.|Sie hat den Roman ins Vietnamesische übersetzt.|übersetzt không có ge, đứng cuối câu.
+o|Cô ấy đã dịch cuốn tiểu thuyết sang tiếng Việt.|Sie hat den Roman ins Vietnamesische übersetzt. = Den Roman hat sie ins Vietnamesische übersetzt. = Ins Vietnamesische hat sie den Roman übersetzt.|übersetzt không có ge, đứng cuối câu.
 f|Ich habe den Text übergesetzt.|Ich habe den Text übersetzt.|Nghĩa dịch thì không tách: übersetzt.|Tôi đã dịch bài.
 f|Wir haben eine Wohnung geaussucht.|Wir haben eine Wohnung ausgesucht.|aussuchen tách được: ge đứng giữa aus và sucht.|Chúng tôi đã chọn được một căn hộ.
 f|Er umgeht gut mit Kindern.|Er geht gut mit Kindern um.|umgehen mit (cư xử) tách được: geht … um.|Anh ấy cư xử giỏi với trẻ con.

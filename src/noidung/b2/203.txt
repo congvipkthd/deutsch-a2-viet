@@ -48,7 +48,7 @@ c|Ihre Schrift ist kaum ___.|lesbar;lesen;gelesen|đuôi bar: có thể đọc �
 g|Diese Aufgabe ist allein nicht ___ schaffen.|zu|sein + zu + Infinitiv.|Nhiệm vụ này một mình không làm nổi.
 g|Alte Geräte ___ sich oft reparieren. (lassen)|lassen|Geräte số nhiều: lassen.|Thiết bị cũ thường có thể sửa được.
 g|Das Wasser kann man trinken. Es ist ___.|trinkbar|trinken + bar.|Nước này uống được.
-o|Vấn đề có thể giải quyết dễ dàng.|Das Problem lässt sich leicht lösen.|lässt sich ở giữa, lösen cuối câu.
+o|Vấn đề có thể giải quyết dễ dàng.|Das Problem lässt sich leicht lösen. = Leicht lässt sich das Problem lösen.|lässt sich ở giữa, lösen cuối câu.
 f|Das Fenster lässt nicht öffnen.|Das Fenster lässt sich nicht öffnen.|Thiếu sich: sich öffnen lassen.|Cửa sổ không mở được.
 f|Die Rechnung ist bis Freitag bezahlen.|Die Rechnung ist bis Freitag zu bezahlen.|sein cần zu trước động từ.|Hóa đơn phải được thanh toán chậm nhất vào thứ Sáu.
 @g Passiv Perfekt, Plusquamperfekt và Zustandspassiv
@@ -65,8 +65,8 @@ c|Das Büro ___ letzte Woche renoviert worden.|ist;hat;wird|Bị động Perfekt
 c|Komm rein, die Tür ist ___.|geöffnet;geöffnet worden sein;öffnen|Trạng thái: sein + Partizip II.|Vào đi, cửa đang mở.
 g|Zwei Mitarbeiter ___ eingestellt worden. (Perfekt)|sind|Số nhiều: sind … worden.|Hai nhân viên đã được tuyển.
 g|Nachdem alles besprochen ___ war, gingen wir.|worden|Plusquamperfekt bị động: besprochen worden war.|Sau khi mọi thứ đã được bàn xong chúng tôi ra về.
-o|Hợp đồng đã được ký hôm qua.|Der Vertrag ist gestern unterschrieben worden.|unterschrieben worden đứng cuối câu.
-o|Hợp đồng đã ký rồi.|Der Vertrag ist schon unterschrieben.|Kết quả nên không có worden.
+o|Hợp đồng đã được ký hôm qua.|Der Vertrag ist gestern unterschrieben worden. = Gestern ist der Vertrag unterschrieben worden.|unterschrieben worden đứng cuối câu.
+o|Hợp đồng đã ký rồi.|Der Vertrag ist schon unterschrieben. = Unterschrieben ist der Vertrag schon.|Kết quả nên không có worden.
 f|Das Projekt ist verschoben geworden.|Das Projekt ist verschoben worden.|Trong câu bị động dùng worden.|Dự án đã bị dời lại.
 f|Er hat gestern entlassen worden.|Er ist gestern entlassen worden.|Bị động Perfekt đi với sein.|Hôm qua anh ấy bị cho nghỉ việc.
 @l Radiogespräch: Die Vier-Tage-Woche

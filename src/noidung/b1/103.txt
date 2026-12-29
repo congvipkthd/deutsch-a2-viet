@@ -67,8 +67,8 @@ c|Er kann weder kochen ___ backen.|noch;oder;und|weder … noch.|Anh ấy không
 c|Das Gehalt ist ___ niedrig, aber das Team ist super.|zwar;weder;sowohl|zwar … aber: tuy … nhưng.|Lương tuy thấp nhưng nhóm làm việc rất tuyệt.
 g|Sie ist nicht nur fleißig, ___ auch zuverlässig.|sondern|nicht nur … sondern auch.|Cô ấy không chỉ chăm chỉ mà còn đáng tin cậy.
 g|Wir suchen sowohl Köche ___ auch Kellner.|als|sowohl … als auch.|Chúng tôi tìm cả đầu bếp lẫn bồi bàn.
-o|Anh ấy không có thời gian cũng không có tiền.|Er hat weder Zeit noch Geld.|weder đứng trước phần thứ nhất, noch trước phần thứ hai.
-o|Cô ấy nói được cả tiếng Đức lẫn tiếng Anh.|Sie spricht sowohl Deutsch als auch Englisch.|sowohl … als auch nối hai phần ngang nhau.
+o|Anh ấy không có thời gian cũng không có tiền.|Er hat weder Zeit noch Geld. = Weder Zeit noch Geld hat er.|weder đứng trước phần thứ nhất, noch trước phần thứ hai.
+o|Cô ấy nói được cả tiếng Đức lẫn tiếng Anh.|Sie spricht sowohl Deutsch als auch Englisch. = Sowohl Deutsch als auch Englisch spricht sie.|sowohl … als auch nối hai phần ngang nhau.
 f|Ich habe weder keine Zeit noch Lust.|Ich habe weder Zeit noch Lust.|weder đã là phủ định nên bỏ keine.|Tôi không có thời gian cũng không có hứng.
 f|Entweder kommst du heute und morgen.|Entweder kommst du heute oder morgen. = Du kommst entweder heute oder morgen.|entweder luôn đi với oder.|Hoặc hôm nay hoặc ngày mai bạn đến.
 @l Im Vorstellungsgespräch

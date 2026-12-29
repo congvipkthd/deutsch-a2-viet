@@ -48,8 +48,8 @@ c|Wann ___ du morgens auf?|stehst;steht;aufstehst|aufstehen là động từ tá
 g|Meine Mutter ___ (fahren) mit dem Bus.|fährt|fahren đổi a thành ä ở ngôi er/sie/es.
 g|Ihr ___ (sein) heute sehr müde.|seid|ihr seid. Đừng nhầm với seit (từ khi).
 g|Das Kind ___ (schlafen) schon.|schläft|schlafen: er/sie/es schläft.
-o|Hôm nay tôi phải làm việc lâu.|Heute muss ich lange arbeiten.|Động từ khuyết thiếu ở vị trí 2, nguyên mẫu ở cuối.
-o|Cô ấy gọi cho mẹ vào buổi tối.|Sie ruft am Abend ihre Mutter an. = Sie ruft ihre Mutter am Abend an.|anrufen tách ra: ruft … an.
+o|Hôm nay tôi phải làm việc lâu.|Heute muss ich lange arbeiten. = Ich muss heute lange arbeiten.|Động từ khuyết thiếu ở vị trí 2, nguyên mẫu ở cuối.
+o|Cô ấy gọi cho mẹ vào buổi tối.|Sie ruft am Abend ihre Mutter an. = Sie ruft ihre Mutter am Abend an. = Am Abend ruft sie ihre Mutter an. = Ihre Mutter ruft sie am Abend an.|anrufen tách ra: ruft … an.
 f|Heute ich gehe in die Schule.|Heute gehe ich in die Schule. = Ich gehe heute in die Schule.|Động từ phải ở vị trí số 2. Heute đứng đầu thì chủ ngữ ra sau động từ.
 f|Ich kann spreche Deutsch.|Ich kann Deutsch sprechen.|Sau động từ khuyết thiếu dùng nguyên mẫu ở cuối câu.`},
 {t:"Mạo từ, Akkusativ và phủ định",x:`Mỗi danh từ có giống: **der** (đực), **die** (cái), **das** (trung). Hãy học từ cùng mạo từ. Tân ngữ trực tiếp dùng **Akkusativ**, và chỉ giống đực đổi hình thức.
