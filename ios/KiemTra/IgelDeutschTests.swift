@@ -48,7 +48,7 @@ final class IgelDeutschTests: XCTestCase {
         const R=['hoc','lt','tv','gt','nghe','doc','np','so','lich','on','sua','thi','td','choi','choi-ghep','choi-dat','choi-cau','choi-nghe','choi-cao','bando','bando-0-ghep','bando-101-ghep','bando-201-ghep',...C.exams.map(x=>'thi-'+x.id)];
         for(const u of C.units)for(const k of['','-x0','-x1','-w','-g0','-g1','-l','-r','-s','-wr','-t'])R.push('bai-'+u.id+k);
         const main=document.getElementById('main');
-        for(const r of R){location.hash=r;render();if(main.scrollWidth>main.clientWidth+1)errs.push(r+' tràn ngang');if(main.innerText.length<20)errs.push(r+' trống')}
+        for(const r of R){location.hash=r;render();if(main.scrollWidth>main.clientWidth+1)errs.push(r+' tràn ngang');if(main.innerText.length<20)errs.push(r+' trống');for(const s of main.querySelectorAll('svg.igo,svg.fox'))if(s.getBoundingClientRect().width>152)errs.push(r+' hình vẽ quá to '+Math.round(s.getBoundingClientRect().width))}
         location.hash='hoc';await new Promise(r=>setTimeout(r,300));
         return R.length<400?'chỉ có '+R.length+' màn hình':errs.slice(0,8).join('; ')
         """) as? String
