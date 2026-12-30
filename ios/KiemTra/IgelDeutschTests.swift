@@ -45,7 +45,7 @@ final class IgelDeutschTests: XCTestCase {
     func testMoiManHinhMoDuoc() async throws {
         let bad = try await js("""
         const errs=[];addEventListener('error',e=>errs.push(e.message));
-        const R=['hoc','lt','tv','gt','nghe','doc','np','so','lich','on','sua','thi','td','choi','choi-ghep','choi-dat','choi-cau','choi-nghe','choi-cao','bando','bando-0-ghep','bando-101-ghep','bando-201-ghep',...C.exams.map(x=>'thi-'+x.id)];
+        const R=['hoc','tap','viet','cd','lt','tv','gt','nghe','doc','np','so','lich','on','sua','thi','td','choi','choi-ghep','choi-dat','choi-cau','choi-nghe','choi-cao','bando','bando-0-ghep','bando-101-ghep','bando-201-ghep',...C.exams.map(x=>'thi-'+x.id)];
         for(const u of C.units)for(const k of['','-x0','-x1','-w','-g0','-g1','-l','-r','-s','-wr','-t'])R.push('bai-'+u.id+k);
         const main=document.getElementById('main');
         for(const r of R){location.hash=r;render();if(main.scrollWidth>main.clientWidth+1)errs.push(r+' tràn ngang');if(main.innerText.length<20)errs.push(r+' trống');for(const s of main.querySelectorAll('svg.igo,svg.fox'))if(s.getBoundingClientRect().width>152)errs.push(r+' hình vẽ quá to '+Math.round(s.getBoundingClientRect().width))}
@@ -53,6 +53,17 @@ final class IgelDeutschTests: XCTestCase {
         return R.length<400?'chỉ có '+R.length+' màn hình':errs.slice(0,8).join('; ')
         """) as? String
         XCTAssertEqual(bad, "")
+    }
+
+    /// Lưu ảnh các trang do chính WebKit vẽ, để xem lại bằng mắt.
+    func testChupCacTrangChinh() async throws {
+        let folder = URL(fileURLWithPath: "/tmp/igel-trang", isDirectory: true)
+        try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        for page in ["hoc", "lt", "bai-3", "tap", "choi", "bando", "thi", "thi-1", "td", "cd", "choi-cau", "choi-ghep"] {
+            _ = try await js("location.hash='\(page)';await new Promise(r=>setTimeout(r,500));return 1")
+            let image = try await screen.web.takeSnapshot(configuration: nil)
+            try XCTUnwrap(image.pngData()).write(to: folder.appendingPathComponent(page + ".png"))
+        }
     }
 
     func testMoiGoiAmThanhDocDuoc() async throws {

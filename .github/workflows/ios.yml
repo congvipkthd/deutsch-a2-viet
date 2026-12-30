@@ -30,6 +30,7 @@ jobs:
       - name: Chạy kiểm tra
         run: |
           set -o pipefail
+          trap 'mkdir -p anh; cp -R /tmp/igel-trang anh/trang || true' EXIT
           xcrun simctl bootstatus "$SIM" -b
           # Máy Mac mới bật đôi khi chưa thấy máy giả lập: chỉ thử lại khi gặp đúng lỗi đó
           for lan in 1 2 3; do
@@ -43,7 +44,7 @@ jobs:
           exit 1
       - name: Chụp trên nhiều cỡ iPhone
         run: |
-          mkdir anh
+          mkdir -p anh
           APP=dd/Build/Products/Debug-iphonesimulator/IgelDeutsch.app
           xcrun simctl shutdown "$SIM"
           for ten in "iPhone SE (3rd generation)" "iPhone 17e" "iPhone 18 Pro Max" "iPhone Duo"; do

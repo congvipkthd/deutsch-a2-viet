@@ -81,6 +81,6 @@ function quiz(box,items,{mode='learn',title,back,pack,onDone,fixing,game}={}){
   onDone?.(p,res);store.save();const bad=res.filter(x=>!x.r.ok);
   box.innerHTML=`<div class="top"><div class="in"><a class="back" href="${back}">${I.back}${esc(title)}</a><p class="score">${p}%</p><p><strong>${ok}/${items.length} câu đúng.</strong> ${mode==='test'?(p>=80?'Bạn đã đạt bài kiểm tra.':'Cần 80% để đạt. Xem lại lỗi rồi làm lại.'):p>=80?'Bạn đã nắm phần này.':'Xem lại lỗi rồi luyện thêm một lượt.'}</p></div></div>
   <div class="in"><div class="stk"><a class="btn" href="${back}" data-same>Xong</a><button class="btn o" id="again" type="button">Làm lại</button></div>
-  ${bad.length?`<h2>Các câu cần sửa</h2><p class="vi">Đã lưu vào Sổ lỗi sai trong mục Ôn tập.</p>`+bad.map(x=>`<div class="rev"><p class="kind">${KIND[x.it.t]}</p>${x.it.t==='v2'?`<p class="de">${esc(x.it.vi)}</p>`:x.it.t==='o'?`<p class="de">${esc(x.it.vi)}</p>`:x.it.t==='d'?'':dv(x.it.q,x.it.vi)}${feedback(x.it,x.r)}</div>`).join(''):''}</div>`;
+  ${bad.length?`<h2>Các câu cần sửa</h2><p class="vi">Đã lưu vào Sổ lỗi sai, xem ở Luyện tập rồi Ôn tập.</p>`+bad.map(x=>`<div class="rev"><p class="kind">${KIND[x.it.t]}</p>${x.it.t==='v2'?`<p class="de">${esc(x.it.vi)}</p>`:x.it.t==='o'?`<p class="de">${esc(x.it.vi)}</p>`:x.it.t==='d'?'':dv(x.it.q,x.it.vi)}${feedback(x.it,x.r)}</div>`).join(''):''}</div>`;
   box.scrollTop=0;$('#again',box).onclick=()=>{i=0;res=[];document.body.classList.add('focus');items=rnd(items);show()}};
  if(pack)snd.warm(pack);show()}

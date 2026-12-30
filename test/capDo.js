@@ -9,7 +9,7 @@ let fail=0;const ok=(c,m)=>{console.log(c?'ĐẠT ':'HỎNG',LV,m);if(!c)fail++}
  const ctx=await br.newContext({viewport:{width:402,height:874},deviceScaleFactor:2,hasTouch:true,isMobile:true});const p=await ctx.newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message+' '+(e.stack||'').split('\n')[1]));
  const shot=n=>OUT&&p.screenshot({path:OUT+'/'+LV+'-'+n+'.png'});
  const go=async h=>{await p.evaluate(h=>{if(location.hash==='#'+h)render();else location.hash=h},h);await p.waitForTimeout(30)};
- await p.goto('http://localhost:'+PORT+'/');await p.waitForSelector('.prog');await go('lt');await p.click(`[data-lv="${LV}"]`);ok(await p.evaluate(()=>lvNow())===LV,'chọn được cấp độ');await shot('lotrinh');
+ await p.goto('http://localhost:'+PORT+'/');await p.waitForSelector('.prog');await go('lt');await p.selectOption('#lvp',LV);ok(await p.evaluate(()=>lvNow())===LV,'chọn được cấp độ');await shot('lotrinh');
  const ids=await p.evaluate(l=>unitsOf(l).map(u=>u.id),LV),xs=await p.evaluate(l=>examsOf(l).map(x=>x.id),LV);ok(ids.length>=10&&xs.length===2,ids.length+' bài, '+xs.length+' đề');
  const solve=async(right=()=>true)=>{for(let n=0;n<60;n++){const s=await p.evaluate(r=>{const it=quiz.cur;const go=document.querySelector('#go');if(!go||document.querySelector('.score'))return'end';
    if(document.querySelector('#main').dataset.lock){go.click();return'next'}

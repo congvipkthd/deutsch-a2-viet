@@ -3,11 +3,11 @@ Object.assign(P,{game:'M8 7h8a5 5 0 0 1 5 5v1a4 4 0 0 1-7 2.700h-4A4 4 0 0 1 3 1
 /* Cáo Fuchs, đối thủ. down: đã thua */
 const fox=down=>`<svg class="fox" width="64" viewBox="0 0 120 116" aria-hidden="true"><path d="M16 8 20 58 54 34zM104 8 100 58 66 34z" fill="#d9641c"/><path d="M24 24l2 24 16-12zM96 24l-2 24-16-12z" fill="#5a2a12"/><path d="M60 26C34 26 14 46 12 66c10 4 22 16 30 30 6 10 12 14 18 14s12-4 18-14c8-14 20-26 30-30-2-20-22-40-48-40z" fill="#ef7d2c"/><path d="M12 66c14-4 32 2 40 18 3 6 5 8 8 8s5-2 8-8c8-16 26-22 40-18-10 4-22 16-30 30-6 10-12 14-18 14s-12-4-18-14C34 82 22 70 12 66z" fill="#fff3e4"/>${down?'<path d="M34 60l12 8M46 60l-12 8M74 60l12 8M86 60l-12 8" stroke="#2c1f1a" stroke-width="4.500" stroke-linecap="round"/>':'<path d="M32 58l16 6M88 58l-16 6" stroke="#2c1f1a" stroke-width="4" stroke-linecap="round"/><ellipse cx="41" cy="68" rx="5" ry="6" fill="#2c1f1a"/><ellipse cx="79" cy="68" rx="5" ry="6" fill="#2c1f1a"/>'}<ellipse cx="60" cy="97" rx="8" ry="6" fill="#2c1f1a"/></svg>`;
 
-const GAMES={ghep:['Ghép cặp','Nối từ tiếng Đức với nghĩa tiếng Việt','90 giây','link','a','cặp',()=>pairs()],
- dat:['Der, die hay das','Chọn mạo từ, kèm mẹo nhớ khi sai','60 giây','tri','e','từ',()=>arts()],
- cau:['Qua suối','Đặt từng từ đúng thứ tự để nhím qua suối','5 câu','stone','c','câu không sai',()=>bridge()],
- nghe:['Tai thính','Nghe rồi chọn hoặc viết đúng từ','10 lượt','ear','b','lượt đúng',()=>ears()],
- cao:['Đấu với Cáo','Đánh bại Cáo bằng những câu bạn từng sai','10 câu','redo','d','tim còn lại',()=>boss()]};
+const GAMES={ghep:['Ghép cặp','Nối từ Đức với nghĩa Việt','90 giây','link','a','cặp',()=>pairs()],
+ dat:['Der, die hay das','Chọn mạo từ, có mẹo nhớ','60 giây','tri','e','từ',()=>arts()],
+ cau:['Qua suối','Xếp từ thành câu đúng','5 câu','stone','c','câu không sai',()=>bridge()],
+ nghe:['Tai thính','Nghe rồi chọn đúng từ','10 lượt','ear','b','lượt đúng',()=>ears()],
+ cao:['Đấu với Cáo','Ôn những câu bạn từng sai','10 câu','redo','d','tim còn lại',()=>boss()]};
 /* MAP: đang chơi một màn trên bản đồ {u: bài, k: trò}; null khi chơi tự do */
 let MAP=null;const GOAL=15,gback=()=>MAP?'#bando':'#choi';
 const bestOf=k=>conf('ky.'+k+'.'+lvNow());
@@ -38,11 +38,10 @@ const oneArt=w=>artCls(w.de)&&!/\(Pl\.\)/.test(w.de)&&!/^der (Erwachsene|Bekannt
 
 /* ===== Trang chọn trò ===== */
 function games(k){MAP=null;if(GAMES[k])return GAMES[k][6]();const e=openErr().length,s=gsrc(),lv=lvNow(),nl=lvWords().filter(w=>S.w[w.id]).length,ks=Object.keys(GAMES),pick=e>=5?'cao':ks[Math.floor(Date.now()/864e5)%4];
- M.innerHTML=head('Trò chơi','Mỗi trò 2 đến 3 phút, dùng chính từ và câu trong bài học','#hoc','Trang chủ')+`<div class="in">${lvSeg()}
- ${mapCard()}<h2>Trò ngắn</h2><div class="games">${[pick,...ks.filter(x=>x!==pick)].map(k=>{const[t,d,n,i,c,un]=GAMES[k],b=bestOf(k);return`<a class="gm q-${c} ${k===pick?'big':''}" href="#choi-${k}"><span>${ic(P[i])}</span><span class="tx"><strong>${t}</strong><small class="vi">${k==='cao'&&e?`Trong sổ đang có ${e} câu cần sửa`:d}</small><small class="vi">${n}${b?`, kỷ lục ${b} ${un}`:''}</small></span>${k===pick?`<em>${k==='cao'?'Nên chơi':'Hôm nay'}</em>${k==='cao'?fox():igo('wave')}`:''}</a>`}).join('')}</div>
- <h2>Cài đặt</h2><div class="card form"><label>Từ trong trò chơi<select id="gsrc"><option value="hoc">Từ bạn đã học${nl?` (${nl} từ)`:''}</option><option value="lv">Cả trình độ ${lv}</option>${unitsOf(lv).map(u=>`<option value="${u.id}">Bài ${no(u)}: ${esc(u.vi)}</option>`).join('')}</select></label>
- <label class="tog"><input type="checkbox" id="gfree" ${conf('gfree')?'checked':''}>Chơi không tính giờ</label></div>
- <p class="sm" style="margin-top:12px">Khi chưa đủ từ đã học, trò chơi lấy thêm từ bài đang học. Câu sai được lưu vào Sổ lỗi sai để ôn lại.</p></div>`;
+ const sel=`<label>Từ trong trò chơi<select id="gsrc"><option value="hoc">Từ bạn đã học${nl?` (${nl} từ)`:''}</option><option value="lv">Cả trình độ ${lv}</option>${unitsOf(lv).map(u=>`<option value="${u.id}">Bài ${no(u)}: ${esc(u.vi)}</option>`).join('')}</select></label>`,m=mapNow();
+ M.innerHTML=head('Trò chơi','','#tap','Luyện tập',1)+`<div class="in"><a class="card play" href="#bando">${fox(!m)}<span><strong>Bản đồ phiêu lưu</strong><span class="vi">${m?`Chặng ${no(m.u)}: ${esc(m.u.vi)}`:'Bạn đã đi hết bản đồ này'}</span></span>${ic(P.next)}</a>
+ <h2>Trò ngắn</h2><div class="list">${[pick,...ks.filter(x=>x!==pick)].map(k=>{const[t,d,n,i,c,un]=GAMES[k],b=bestOf(k);return go2('#choi-'+k,i,c,t+(k===pick?' <em>Nên chơi</em>':''),b?`${n}, kỷ lục ${b} ${un}`:k==='cao'&&e?`${e} câu sai đang chờ bạn`:d)}).join('')}</div>
+ <details class="card" style="margin-top:14px"><summary>Cài đặt trò chơi</summary><div class="form" style="padding-bottom:10px">${sel}<label class="tog"><input type="checkbox" id="gfree" ${conf('gfree')?'checked':''}>Chơi không tính giờ</label></div></details></div>`;
  bindLv();$('#gsrc').value=s;$('#gsrc').onchange=e=>conf('gsrc',e.target.value);$('#gfree').onchange=e=>conf('gfree',e.target.checked?1:0)}
 
 const hearts=(n,all)=>`<span class="hp" role="img" aria-label="Còn ${n} trên ${all} tim">${[...Array(all)].map((_,i)=>ic(P.heart,i<n?'f':'no')).join('')}</span>`;
@@ -134,12 +133,11 @@ const openU=u=>{const L=unitsOf(u.lv),i=L.indexOf(u);return i===0||i<=L.indexOf(
 const openM=(u,k)=>openU(u)&&MK.slice(0,MK.indexOf(k)).every(x=>star(u,x)>0);
 const mapNow=(l=lvNow())=>{const L=unitsOf(l),u=L.find(u=>openU(u)&&!cleared(u));return u?{u,k:MK.find(k=>!star(u,k))}:null};
 const sts=n=>`<span class="sts" role="img" aria-label="${n} trên 3 sao">${[0,1,2].map(i=>ic(P.star,i<n?'f':'no')).join('')}</span>`;
-function mapCard(){const lv=lvNow(),L=unitsOf(lv),m=mapNow();return`<a class="card play" href="#bando" style="margin-top:14px">${fox(!m)}<span><strong>Bản đồ phiêu lưu ${lv}</strong><span class="vi">${m?`Đang ở chặng ${no(m.u)}, ${esc(m.u.vi)}`:'Bạn đã đi hết bản đồ này'}, đã thắng ${L.filter(cleared).length}/${L.length} trùm</span></span>${ic(P.next)}</a>`}
 /* Cảnh nền thay nhau theo chặng: rừng, núi, hồ, phố */
 const SCENE=['<path d="M8 80 22 40l14 40zM40 80l12-32 12 32zM292 80l16-44 16 44zM328 80l10-28 10 28zM180 80l9-24 9 24z"/>','<path d="M0 80 50 22l34 40 24-24 42 42zM220 80l46-52 30 32 20-18 44 38z"/>','<path d="M0 58q22-12 45 0t45 0 45 0 45 0 45 0 45 0 45 0 45 0v22H0z"/><path d="M250 50h40l-8 10h-24zM268 20v28h16z"/>','<path d="M0 80V50h22V36l12-12 12 12v44zM56 80V54h26v26zM250 80V40h24v40zM280 80V52l14-14 14 14v28zM316 80V30h20v50z"/>'];
 function advMap(id,k){const u=U(+id);MAP=null;if(u){conf('lv')!==u.lv&&conf('lv',u.lv);if(GAMES[k]&&openM(u,k)){MAP={u,k};return GAMES[k][6]()}}
  const lv=lvNow(),L=unitsOf(lv),m=mapNow(),X=[10,30,50,70,89],Y=[66,34,62,32,58];
- M.innerHTML=head('Bản đồ phiêu lưu',`${lv}, ${L.reduce((a,u)=>a+stars(u),0)}/${L.length*15} sao, đã thắng ${L.filter(cleared).length}/${L.length} trùm`,'#choi','Trò chơi')+`<div class="in">${lvSeg()}<p class="vi" style="margin-top:14px">Mỗi bài học là một chặng năm màn. Thắng Cáo ở màn cuối thì chặng sau mở ra.</p><div class="map">${L.map((u,i)=>{const op=openU(u),rev=i%2,x=j=>rev?100-X[j]:X[j];
+ M.innerHTML=head('Bản đồ phiêu lưu',`${L.reduce((a,u)=>a+stars(u),0)}/${L.length*15} sao. Thắng Cáo ở cuối chặng để mở chặng sau.`,'#choi','Trò chơi',1)+`<div class="in"><div class="map">${L.map((u,i)=>{const op=openU(u),rev=i%2,x=j=>rev?100-X[j]:X[j];
   return`<section class="land s${i%4} ${op?'':'shut'}" id="land-${u.id}"><header><a href="#bai-${u.id}"><strong lang="de">${esc(u.de)}</strong><span class="vi">Chặng ${no(u)}: ${esc(u.vi)}</span></a><span class="cnt">${op?`${stars(u)}/15 ${ic(P.star,'f')}`:'Chưa mở'}</span></header>${op?`<div class="way2"><svg class="sc" viewBox="0 0 360 80" preserveAspectRatio="none" aria-hidden="true">${SCENE[i%4]}</svg><svg class="tr" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M${x(0)} ${Y[0]}${[1,2,3,4].map(j=>{const c=(x(j-1)+x(j))/2;return`C${c} ${Y[j-1]} ${c} ${Y[j]} ${x(j)} ${Y[j]}`}).join('')}"/></svg>${MK.map((k,j)=>{const s=star(u,k),o=openM(u,k),now=m&&m.u===u&&m.k===k,t=GAMES[k][0];return`<${o?`a href="#bando-${u.id}-${k}"`:'span role="img"'} class="nd ${s?'won':''} ${now?'now':''} ${k==='cao'?'boss':''} ${o?'':'shut'}" style="left:${x(j)}%;top:${Y[j]}%" aria-label="${t}, ${s?s+' sao':o?'chưa thắng':'chưa mở'}">${now?igo('wave'):''}<i>${k==='cao'?fox(s>0):ic(P[GAMES[k][3]])}</i>${s?sts(s):''}</${o?'a':'span'}>`}).join('')}</div>`:`<p class="vi">Thắng Cáo ở chặng ${no(L[i-1])} hoặc học tới bài này để mở.</p>`}</section>`}).join('')}</div></div>`;
  bindLv();const at=u||m?.u;if(at)setTimeout(()=>{const e=$('#land-'+at.id);if(e&&at!==L[0])M.scrollTop=e.offsetTop-M.offsetTop-12})}
 function mapEnd(k,n,{of,lose,miss,err}){document.body.classList.remove('focus');const u=MAP.u,s=lose?0:err<=LIM[k][0]?3:err<=LIM[k][1]?2:1,old=star(u,k),L=unitsOf(u.lv);if(s>old)conf(`bd.${u.id}.${k}`,s);store.save();
